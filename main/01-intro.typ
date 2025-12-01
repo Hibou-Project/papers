@@ -7,15 +7,15 @@
 
 == Summary
 
-The Hibou Project is passive drone detection system designed by Adrien DERACHE, Pierre GOUBAUD and Nicolas BADIN (2025-2026).
-The project has originally started in 2022 and has been improved over the years.
+The Hibou Project is a passive drone detection system designed by Adrien DERACHE, Pierre GOUBAUD and Nicolas BADIN
+(2025-2026). The project originally started in 2022 and has been improved over the years.
 
-The goal of the project is to detect, locate and indentify UAV/FPV drones. To achieve this task we are using high
+The goal of the project is to detect, locate and identify UAV/FPV drones. To achieve this task, we are using high
 quality parabolic microphones to be able to get the sound produced by the brushless motors. Audios are then internally
-amplified then converted into a digital signal to be analysed by an AI designed to detect drones.
+amplified, then converted into a digital signal to be analyzed by an AI designed to detect drones.
 
-Once a drone has been detected, an angle is given by the system and the PTZ camera checks the drone and gives a real-time video
-feedback to the user. The drone is automatically tracked by the PTZ camera thanks to an AI.
+Once a drone has been detected, an angle is given by the system, and the PTZ camera checks the drone and gives real-time
+video feedback to the user. The drone is automatically tracked by the PTZ camera thanks to an AI.
 
 == History
 
@@ -24,9 +24,9 @@ feedback to the user. The drone is automatically tracked by the PTZ camera thank
 
 == Hands on the project
 
-Make the system working again was a complicated task due to the lack of documentation and reliable information. The
-microphones were partially working along with the Hasseb ADC. Unlike written on the official documentation, it was
-technically impossible to make the microphones working with the AVIO-I2 ADC.
+Make the system work again was a complicated task due to the lack of documentation and reliable information. The
+microphones were partially working along with the Hasseb ADC. Unlike what was written on the official documentation, it
+was technically impossible to make the microphones work with the AVIO-I2 ADC.
 
 We were unable to run the given software that has been developed to work only on Windows.
 
@@ -34,5 +34,5 @@ We have finally been able to run the software after heavy study and code rewrite
 
 == Team organisation
 
-For the year 2025-2026, the team is made of three hard-working engineers. To work with efficiency, we have integrated
-an ice-breaker and other "agile" methods in our daily routine.
+For the year 2025-2026, the team is made up of three hard-working engineers. To work with efficiency, we have integrated
+an ice-breaker and other "agile" methods into our daily routine.
