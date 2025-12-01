@@ -80,7 +80,7 @@
 // Settings
 //
 #let tableof = (
-  toc: true,
+  toc: false,
   tof: false,
   tot: false,
   tol: false,

@@ -18,12 +18,19 @@
 //-------------------------------------
 // Content
 //
+
+#include "/main/thanks.typ"
+#include "/main/summary.typ"
+
+#toc()
+
 #include "/main/01-intro.typ"
 #include "/main/02-specification.typ"
 #include "/main/03-design.typ"
 #include "/main/04-implementation.typ"
 #include "/main/05-validation.typ"
 #include "/main/06-conclusion.typ"
+#include "/main/07-annexes.typ"
 
 #heading(numbering: none, outlined: false)[] <sec:end>
 
