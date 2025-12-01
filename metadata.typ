@@ -89,6 +89,7 @@
 )
 
 #let gloss = true
+#let annex = false
 #let appendix = false
 #let bib = (
   display: true,

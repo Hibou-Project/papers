@@ -30,7 +30,6 @@
 #include "/main/04-implementation.typ"
 #include "/main/05-validation.typ"
 #include "/main/06-conclusion.typ"
-#include "/main/07-annexes.typ"
 
 #heading(numbering: none, outlined: false)[] <sec:end>
 
@@ -45,7 +44,20 @@
 #make_bibliography(bib: bib, title: i18n("bib-title"))
 
 //-------------------------------------
-// Appendix
+// Annexes
+//
+#if appendix == true {
+  [
+    #pagebreak()
+    #counter(heading).update(0)
+    #set heading(numbering: "A")
+    = #i18n("annex-title") <sec:appendix>
+    //#include "/tail/a-annex.typ"
+  ]
+}
+
+//-------------------------------------
+// Appendices
 //
 #if appendix == true {
   [
@@ -53,6 +65,6 @@
     #counter(heading).update(0)
     #set heading(numbering: "A")
     = #i18n("appendix-title") <sec:appendix>
-    //#include "tail/a-appendix.typ"
+    //#include "/tail/a-appendix.typ"
   ]
 }
