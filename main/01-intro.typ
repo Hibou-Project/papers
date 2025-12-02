@@ -5,22 +5,16 @@
 
 = Introduction
 
-== History
-
-- First work in 2022
-- First prototype in 2023, ability to detect drones up to 500m in a noisy environment (according to previous reports).
-
-== Hands on the project
-
-Make the system work again was a complicated task due to the lack of documentation and reliable information. The
-microphones were partially working along with the Hasseb ADC. Unlike what was written on the official documentation, it
-was technically impossible to make the microphones work with the AVIO-I2 ADC.
-
-We were unable to run the given software that has been developed to work only on Windows.
-
-We have finally been able to run the software after heavy study and code rewrite.
-
-== Team organisation
-
-For the year 2025-2026, the team is made up of three hard-working engineers. To work with efficiency, we have integrated
-an ice-breaker and other "agile" methods into our daily routine.
+Tis project is the continuation and enhancement of a drone detection system initially developed at ESIEA. The system
+utilises an array of microphones to capture and process environmental sounds, enabling the detection of drones within a
+specified range. \
+The project originates back to 2022, with a first prototype achieved in 2023, capable of detecting drones up to 500m.
+However, resuming the development presented some challenges: incomplete documentation, unreliable information, and
+software compatibility issues. More specifically, the microphones and Hasseb ADC were partially functional, contrary to
+the provided documentation. Moreover, the original software was designed exclusively for Windows, which was incompatible
+with our team's workstation setups. \
+After study and code rewrites, we successfully ran the software. Our current focus is on a complete codebase
+modernisation aiming to enhance reliability and introduce new features. \
+For the 2025-2026 academic year, our team consists of three dedicated engineers. For purposes of efficiency, we have
+integrated an ice-breaker, the well-known Niko Niko board in our STP room, along with other "agile" methodologies into
+our daily workflow.
