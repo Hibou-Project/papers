@@ -64,10 +64,10 @@
     url: "https://esiea.fr",
   ),
   course: (
-    name: "PST 4A",
+    name: "PST",
     url: "https://course.hevs.io/did/eda-docs/",
     prof: "REY Richard",
-    class: [S1f$alpha$],
+    class: [4A],
     semester: "Fall Semester 2025",
   ),
   keywords: ("Typst", "ESIEA", "Cyber", "security", "drone Engineering", ""),
