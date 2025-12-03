@@ -80,7 +80,7 @@
 // Settings
 //
 #let tableof = (
-  toc: true,
+  toc: false,
   tof: false,
   tot: false,
   tol: false,
@@ -89,6 +89,7 @@
 )
 
 #let gloss = true
+#let annex = false
 #let appendix = false
 #let bib = (
   display: true,

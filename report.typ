@@ -18,6 +18,12 @@
 //-------------------------------------
 // Content
 //
+
+#include "/main/thanks.typ"
+#include "/main/summary.typ"
+
+#toc()
+
 #include "/main/01-intro.typ"
 #include "/main/02-specification.typ"
 #include "/main/03-design.typ"
@@ -38,7 +44,20 @@
 #make_bibliography(bib: bib, title: i18n("bib-title"))
 
 //-------------------------------------
-// Appendix
+// Annexes
+//
+#if appendix == true {
+  [
+    #pagebreak()
+    #counter(heading).update(0)
+    #set heading(numbering: "A")
+    = #i18n("annex-title") <sec:appendix>
+    //#include "/tail/a-annex.typ"
+  ]
+}
+
+//-------------------------------------
+// Appendices
 //
 #if appendix == true {
   [
@@ -46,6 +65,6 @@
     #counter(heading).update(0)
     #set heading(numbering: "A")
     = #i18n("appendix-title") <sec:appendix>
-    //#include "tail/a-appendix.typ"
+    //#include "/tail/a-appendix.typ"
   ]
 }
