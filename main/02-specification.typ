@@ -1,21 +1,54 @@
 #import "@preview/hei-synd-report:0.1.1": *
 #import "/metadata.typ": *
+#show link: underline
 #pagebreak()
 
-= Achieved work
 
+= Work Tracking Progress
 
+This section shows the work that has been achieved or in progress since the beginning of the year.
 
+#set table(
+  stroke: 0.01em,
+  gutter: 0em,
+  fill: (x, y) => if x == 0 or y == 0 { white },
+  inset: (right: 1.5em),
+)
 
+#show table.cell: it => {
+  if it.x < 2 and it.y == 0 {
+    strong(it)
+  } else if it.body == [] {
+    // Replace empty cells with 'N/A'
+    pad(..it.inset)[_N/A_]
+  } else {
+    it
+  }
+}
 
-// #option-style(type:option.type)[
-//   This chapter defines the project requirements and presents the theoretical background. If applicable, it should also include a *State of the art* review to compare existing solutions and justify the chosen approach.
+#let done = table.cell(
+  fill: green.lighten(60%),
+)[Done]
+#let wip = table.cell(
+  fill: orange.lighten(60%),
+)[WIP]
 
-//   Key elements:
-//   - *Define the requirements* – What must the system/process be able to do?
-//   - *Describe the architecture* – What are the key components of the solution?
-//   - *Review existing solutions* – What approaches already exist? How does yours compare?
-//   - *Explain design choices* – Why did you choose this approach? What alternatives were considered?
-// ]
+#table(
+  columns: (3fr, 1fr),
+  [Task], [Status],
+  [Set up Github repository], done,
+  [Set up Bitwarden vault], done,
+  [Set up Documentation: #link("https://pst4hibou.github.io/documentation/")[Hibou-Documentation] ], done,
+  [Write main code base structure], done,
+  [Integration of AVIO-I2 Dante], done,
+  [Read audio stream], done,
+  [Set up debug env], done,
+  [Added cli to the Hibou-Server], done,
+  [Integration of Hikevision PTZ into the project], done,
+  [Audio AI drone recognition], wip,
+  [Computer Vision], wip,
+  [Drone tracking by camera], wip,
+  [Dataset creation for computer vision], wip,
+  [Dataset for audio AI], wip,
+)
 
-// #lorem(200)
