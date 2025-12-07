@@ -3,7 +3,7 @@
 //
 #let option = (
   // type: "final",
-  type: "intermediate",
+  type: "Intermediate",
   lang: "en",
   //lang : "de",
   //lang : "fr",
@@ -30,7 +30,7 @@
 //
 #let doc = (
   title: [*Hibou Project*],
-  subtitle: [_Detect, Locate, Identify UAV_],
+  subtitle: [_Detect, Locate, Identify UAV Drones_],
   url: "https://synd.hevs.io",
   logos: (
     tp_topleft: image("resources/img/Esiea_noir.png", height: 2.5cm),

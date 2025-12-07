@@ -4,12 +4,14 @@
 #pagebreak()
 
 
-= Work Tracking Progress
+= Work Status
 
-This section shows the work that has been achieved or in progress since the beginning of the year.
+This section shows the work that has been achieved or is in progress since the beginning of the year. Status written as
+"Done" means that the feature has been developed/added successfully and only minor changes could occur. Otherwise it's
+written "WIP", Work in Progress, the feature is under heavy development.
 
 #set table(
-  stroke: 0.01em,
+  stroke: 0.1em,
   gutter: 0em,
   fill: (x, y) => if x == 0 or y == 0 { white },
   inset: (right: 1.5em),
@@ -32,6 +34,9 @@ This section shows the work that has been achieved or in progress since the begi
 #let wip = table.cell(
   fill: orange.lighten(60%),
 )[WIP]
+#let later = table.cell(
+  fill: red.lighten(60%),
+)[Later]
 
 #table(
   columns: (3fr, 1fr),

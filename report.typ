@@ -19,13 +19,12 @@
 // Content
 //
 
-#include "/main/thanks.typ"
-#include "/main/summary.typ"
+#include "/head/summary.typ"
 
 #toc()
 
 #include "/main/01-intro.typ"
-#include "/main/02-specification.typ"
+#include "/main/02-work-status.typ"
 #include "/main/03-design.typ"
 #include "/main/04-implementation.typ"
 #include "/main/05-validation.typ"
@@ -36,12 +35,12 @@
 //-------------------------------------
 // Glossary
 //
-#make_glossary(gloss: gloss, title: i18n("gloss-title"))
+// #make_glossary(gloss: gloss, title: i18n("gloss-title"))
 
 //-------------------------------------
 // Bibliography
 //
-#make_bibliography(bib: bib, title: i18n("bib-title"))
+// #make_bibliography(bib: bib, title: i18n("bib-title"))
 
 //-------------------------------------
 // Annexes
