@@ -43,6 +43,7 @@ written "WIP", Work in Progress, the feature is under heavy development.
   [Task], [Status],
   [Set up #link("https://github.com/PST4Hibou")[Github] repository for the Hibou Project], done,
   [Set up #link("https://bw.esiea.fr")[Bitwarden] vault], done,
+  [Set up #link("https://huggingface.co/Hibou-Foundation")[Hugging Face] profile], done,
   [Set up Documentation: #link("https://pst4hibou.github.io/documentation/")[Hibou-Documentation] ], done,
   [Write main code base structure (server part)], done,
   [Integration of AVIO-I2 Dante], done,

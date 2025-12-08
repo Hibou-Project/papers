@@ -18,3 +18,22 @@ modernisation aiming to enhance reliability and introduce new features. \
 For the 2025-2026 academic year, our team consists of three dedicated engineers. For purposes of efficiency, we have
 integrated an ice-breaker, the well-known Niko Niko board in our STP room, along with other "agile" methodologies into
 our daily workflow.
+
+== Motivation and goal
+
+Drones have always been in the military field since the beginning of the 2000s. Most of them were designed to operate
+thousand kilometers away from the remote control. The drones were relatively large and operated at a high altitude in a
+clear field. Since the war in Ukraine, the face of battelfield has entirely changed. Instead of relying on military
+drones, the differents armies are using thousands commercial drones that can be build in few hours by a child of ten
+years old at low cost. While before drones were mainly used for recognition or for high-precision strikes at high
+altitude, they are now used as kamikazes, either controled remotely few hundred meters away or with full offline
+capabilities thanks to AI or predefined path fly based on GPS.
+
+Even though those drones don't match any military grade, they are still powerful, beginning with their abality to be
+relatively quiet and very fast at changing direction in second.
+
+With the fast-changing rules of war, one major concern is to locate the drones and destroy them before they can kill
+you. With this project, we hope to give a solution that would lead to an efficient system to save life/buildings on
+battefieleds.
+
+It can also be used for a non-military usage, for example, in high sensitive area like airport or port...

@@ -25,7 +25,7 @@
         radius: 15%,
         width: 100pt,
         height: 100pt,
-        stroke: 0.15em,
+        stroke: 0.1em,
       )[
         #image(img_path, width: 100%, height: 100%)
       ],
