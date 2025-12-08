@@ -36,7 +36,7 @@ and reuse them on different platforms (locally, ESIEA's JupyterLab, etc.).
 
 == Hardware
 
-== Sofware
+== Software
 
 The very first day of the project, we established an overall design of the software, as we
 were thinking about the different components that would be needed to achieve the goals of the
