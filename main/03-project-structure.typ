@@ -9,7 +9,7 @@ have defined an overall structure for the project.
 
 == External Tools
 
-=== Github
+=== GitHub
 
 GitHub is a powerful, collaborative platform designed to streamline software development and code sharing. It provides
 developers with a centralized space to host, review, and manage code repositories using Git, the industry-standard
