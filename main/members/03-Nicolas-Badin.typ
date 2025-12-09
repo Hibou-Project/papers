@@ -3,9 +3,10 @@
 
 #show: conf.with(
   name: "Nicolas BADIN",
-  short_description: "Rochonchon n: 2",
-  email: "n.badin@et.esiea.fr",
+  short_description: "Someone always taking it's time.",
+  email: "nbadin@et.esiea.fr",
   img_path: "../../resources/img/members/nicolas.jpg",
 )
 
-#lorem(200)
+The guy who does all the debug of GStreamer pipelines, because although very
+powerful, I seem to be the only one understanding them.
