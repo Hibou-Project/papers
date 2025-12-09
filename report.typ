@@ -25,7 +25,7 @@
 
 #include "/main/01-intro.typ"
 #include "/main/02-work-status.typ"
-#include "/main/03-design.typ"
+#include "/main/03-project-structure.typ"
 #include "main/members/01-Adrien-Derache.typ"
 #include "main/members/02-Pierre-Goubaud.typ"
 #include "main/members/03-Nicolas-Badin.typ"
