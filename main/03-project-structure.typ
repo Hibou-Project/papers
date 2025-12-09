@@ -2,7 +2,10 @@
 #import "/metadata.typ": *
 #pagebreak()
 
-= Project structures
+= Project's structure
+
+To keep a consistent pace, as well as a good quality of work for the people that may be taking on the project later, we
+have defined an overall structure for the project.
 
 == External Tools
 
@@ -23,11 +26,8 @@ practices and customize its features as needed. Its robust encryption and zero-k
 sensitive credentials—such as passwords, API keys, and access tokens—remain secure and accessible only to authorized
 team members.
 
-Bitwarden’s collaborative features, like secure password sharing and role-based access control, streamline team
-workflows while maintaining strict security protocols. The platform’s cross-device compatibility ensures seamless access
-for all team members, regardless of their location or device. By integrating Bitwarden into our project, we’ve not only
-enhanced our security posture but also simplified credential management, reducing the risk of breaches and improving
-overall productivity.
+Bitwarden is the platform we used to store general secrets, such as IDs and passwords for various services (i.e.:
+HikVision, Dante...).
 
 *Link:* #link("https://bw.esiea.fr/#/login")[Bitwarden ESIEA]
 
@@ -37,8 +37,11 @@ For our project, we selected Hugging Face as our platform for storing and managi
 Hugging Face’s robust infrastructure and user-friendly interface provide a seamless experience for hosting, versioning,
 and deploying models at scale.
 
-By leveraging Hugging Face, we ensure that our models are not only securely stored and easily accessible but also
-optimized for collaboration and scalability, aligning perfectly with our project goals.
+Hugging Face has proven to be very reliable, while being free and offering a large storage for datasets and models
+hosting. Thanks to its usage, we were able to easily share datasets,
+
+
+and reuse them on different platforms (locally, ESIEA's JupyterLab, etc.).
 
 *Link:* #link("https://huggingface.co/Hibou-Foundation")[Hugging Face]
 
@@ -55,4 +58,9 @@ making it easier to track model performance, hyperparameters, and training metri
 == Hardware
 
 == Sofware
+
+The very first day of the project, we established an overall design of the software, as we were thinking about the
+different components that would be needed to achieve the goals of the project. Deciding what would be the different
+parts of the software, and their overall interactions, helped us efficiently split the work between the different team
+members, and have a quick start. Here is the basic design that we came up with:
 
