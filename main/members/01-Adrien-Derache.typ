@@ -6,7 +6,7 @@
   name: "Adrien DERACHE",
   short_description: "Student at ESIEA loving open-source world.",
   email: "aderache@et.esiea.fr",
-  img_path: "../../resources/img/members/adrien.jpg",
+  img_path: "../../resources/img/members/adrien.png",
 )
 
 Listed below are my contributions to the Hibou-Project from September to December 2025:

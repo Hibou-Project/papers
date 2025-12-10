@@ -8,5 +8,5 @@
   img_path: "../../resources/img/members/nicolas.jpg",
 )
 
-The guy who does all the debug of GStreamer pipelines, because although very
-powerful, I seem to be the only one understanding them.
+The guy who does all the debug of GStreamer pipelines, because although very powerful, I seem to be the only one
+understanding them.
