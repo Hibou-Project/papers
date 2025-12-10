@@ -43,7 +43,7 @@
           par()[ *Email*: #link("mailto:" + email)[#email] ],
         ),
         grid.cell(
-          par()[ #short_description ],
+          par()[ #emph(short_description) ],
         ),
       ),
     ),
