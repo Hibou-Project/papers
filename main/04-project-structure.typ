@@ -60,12 +60,12 @@ For our project, we integrated Weights & Biases (Wandb) as our experiment tracki
 Wandb’s intuitive interface and powerful features allow us to log, visualize, and compare experiments in real time,
 making it easier to track model performance, hyperparameters, and training metrics.
 
-*Link:* #link("https://wandb.ai/cqsv20ajs")[WanDB]
+*Link:* #link("https://wandb.ai/cqsv20ajs")[Wandb]
 
 
 == Hardware
 
-#image("../resources/img/hardware.png", width: 100%)")
+#image("../resources/img/hardware.png", width: 100%)
 
 == Software
 
@@ -74,3 +74,4 @@ different components that would be needed to achieve the goals of the project. D
 parts of the software, and their overall interactions, helped us efficiently split the work between the different team
 members, and have a quick start. Here is the basic design that we came up with:
 
+#image("../resources/svg/SW_Chain_Schema.svg", width: 100%)
