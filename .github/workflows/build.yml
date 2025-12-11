@@ -1,12 +1,23 @@
-name: Render report.pdf
+name: Export Report
 on: push
 jobs:
   render-paper:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Install draw\.io and Inkscape
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y inkscape libfuse2
+          curl -L -o /tmp/drawio.AppImage https://github.com/jgraph/drawio-desktop/releases/latest/download/drawio-x86_64.AppImage
+          chmod +x /tmp/drawio.AppImage
+          sudo mv /tmp/drawio.AppImage /usr/local/bin/drawio
+
       - uses: typst-community/setup-typst@v4
-      - run: typst compile report.typ Hibou-Project_report.pdf
+
+      - name: Run export script
+        run: ./export.sh
 
       - name: Upload PDF
         uses: actions/upload-artifact@v4
