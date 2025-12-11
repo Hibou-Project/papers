@@ -48,13 +48,12 @@ written "WIP", Work in Progress, the feature is under heavy development.
   [Write main code base structure (server part)], done,
   [Integration of AVIO-I2 Dante], done,
   [Read audio stream over ethernet with GStreamer], done,
-  [Set up debug env for development], done,
-  [Added cli to the Hibou-Server], done,
-  [Integration of Hikevision PTZ into the project], done,
-  [Audio AI drone recognition], wip,
-  [Computer Vision], wip,
+  [Set up debug environment for development], done,
+  [Added CLI to the Hibou-Server], done,
+  [Integration of Hikvision PTZ camera into the project], done,
+  [Audio drone recognition AI], wip,
+  [Computer vision], wip,
   [Drone tracking by camera], wip,
   [Dataset creation for computer vision], wip,
   [Dataset for audio AI], wip,
 )
-

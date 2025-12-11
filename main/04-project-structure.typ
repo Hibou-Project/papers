@@ -18,28 +18,28 @@ project boards—make it easier for teams to collaborate, track changes, and mai
 
 Here are listed the repos:
 
-- *Hibou-Server*: Main repo that controls the PTZs and ADC devices and runs AI inferences.
+- *Hibou-Server*: Main repository that controls the PTZs and ADC devices and runs AI inferences.
 - *Hibou-Client*: Software used by the operator to manage the system.
 - *AI*: AI notebooks for training.
-- *documentation*: Repo for the documentation.
-- *.github*: GitHub repo configuration.
+- *documentation*: Repository for the documentation.
+- *.github*: GitHub repository configuration.
 - *guignol*: The Guignol.
 - *papers*: Where this document is tracked.
 
 *Link:* #link("https://github.com/PST4Hibou")[Hibou-Project]
 
-=== Bitwarden
+=== Vaultwarden
 
 For our project, we selected Bitwarden as our password management solution to ensure both security and efficiency.
-Bitwarden’s open-source nature aligns with our commitment to transparency and trust, allowing us to verify its security
+Vaultwarden’s open-source nature aligns with our commitment to transparency and trust, allowing us to verify its security
 practices and customize its features as needed. Its robust encryption and zero-knowledge architecture guarantee that
 sensitive credentials—such as passwords, API keys, and access tokens—remain secure and accessible only to authorized
 team members.
 
-Bitwarden is the platform we used to store general secrets, such as IDs and passwords for various services (i.e.:
+Vaultwarden is the platform we used to store general secrets, such as IDs and passwords for various services (i.e.:
 HikVision, Dante...).
 
-*Link:* #link("https://bw.esiea.fr/#/login")[Bitwarden ESIEA]
+*Link:* #link("https://bw.esiea.fr/#/login")[Vaultwarden ESIEA]
 
 === Hugging Face
 
@@ -48,18 +48,16 @@ Hugging Face’s robust infrastructure and user-friendly interface provide a sea
 and deploying models at scale.
 
 Hugging Face has proven to be very reliable, while being free and offering a large storage for datasets and models
-hosting. Thanks to its usage, we were able to easily share datasets,
-
-
-and reuse them on different platforms (locally, ESIEA's JupyterLab, etc.).
+hosting. Thanks to its usage, we were able to easily share datasets, and reuse them on different platforms (locally,
+ESIEA's JupyterLab, etc.).
 
 *Link:* #link("https://huggingface.co/Hibou-Foundation")[Hugging Face]
 
 
-=== WandDB
+=== Wandb
 
-For our project, we integrated Weights & Biases (WanDB) as our experiment tracking and model monitoring platform.
-WanDB’s intuitive interface and powerful features allow us to log, visualize, and compare experiments in real time,
+For our project, we integrated Weights & Biases (Wandb) as our experiment tracking and model monitoring platform.
+Wandb’s intuitive interface and powerful features allow us to log, visualize, and compare experiments in real time,
 making it easier to track model performance, hyperparameters, and training metrics.
 
 *Link:* #link("https://wandb.ai/cqsv20ajs")[WanDB]
@@ -69,7 +67,7 @@ making it easier to track model performance, hyperparameters, and training metri
 
 #image("../resources/img/hardware.png", width: 100%)")
 
-== Sofware
+== Software
 
 The very first day of the project, we established an overall design of the software, as we were thinking about the
 different components that would be needed to achieve the goals of the project. Deciding what would be the different
