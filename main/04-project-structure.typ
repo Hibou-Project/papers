@@ -16,6 +16,16 @@ developers with a centralized space to host, review, and manage code repositorie
 version control system. GitHub’s intuitive interface and robust features—such as pull requests, issue tracking, and
 project boards—make it easier for teams to collaborate, track changes, and maintain high-quality codebases.
 
+Here are listed the repos:
+
+- *Hibou-Server*: Main repo that controls the PTZs and ADC devices and runs AI inferences.
+- *Hibou-Client*: Software used by the operator to manage the system.
+- *AI*: AI notebooks for training.
+- *documentation*: Repo for the documentation.
+- *.github*: GitHub repo configuration.
+- *guignol*: The Guignol.
+- *papers*: Where this document is tracked.
+
 *Link:* #link("https://github.com/PST4Hibou")[Hibou-Project]
 
 === Bitwarden
@@ -56,6 +66,8 @@ making it easier to track model performance, hyperparameters, and training metri
 
 
 == Hardware
+
+#image("../resources/img/hardware.png", width: 100%)")
 
 == Sofware
 
