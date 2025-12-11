@@ -11,7 +11,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y inkscape libfuse2
           curl -L -o /tmp/drawio.deb https://github.com/jgraph/drawio-desktop/releases/download/v29.0.3/drawio-amd64-29.0.3.deb
-          apt-get install -y /tmp/drawio.deb
+          sudo apt-get install -y /tmp/drawio.deb
           echo "/opt/drawio" >> $GITHUB_PATH
 
       - uses: typst-community/setup-typst@v4
