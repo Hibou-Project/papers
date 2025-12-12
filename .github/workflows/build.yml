@@ -1,4 +1,4 @@
-# yaml
+yaml
 name: Export Report
 on: push
 jobs:
@@ -10,8 +10,9 @@ jobs:
       - name: Install draw.io, Inkscape, Xvfb and fonts
         run: |
           sudo apt-get update
-          sudo apt-get install -y inkscape libfuse2 xvfb fonts-libertinus curl file
+          sudo apt-get install -y inkscape libfuse2 xvfb curl file
           curl -fL -o /tmp/drawio.deb https://github.com/jgraph/drawio-desktop/releases/download/v29.0.3/drawio-amd64-29.0.3.deb
+          dpkg-deb --info /tmp/drawio.deb >/dev/null 2>&1 || { echo "drawio .deb invalid"; exit 1; }
           sudo apt-get install /tmp/drawio.deb -y
           echo "/opt/drawio" >> $GITHUB_PATH
 
@@ -21,8 +22,13 @@ jobs:
           sudo curl -fL -o /usr/local/share/fonts/trusted/FiraSans-Italic.ttf   https://github.com/google/fonts/raw/main/ofl/firasans/FiraSans-Italic.ttf
           sudo curl -fL -o /usr/local/share/fonts/trusted/FiraSans-BoldItalic.ttf https://github.com/google/fonts/raw/main/ofl/firasans/FiraSans-BoldItalic.ttf
 
-          # rebuild font cache
+          curl -fL -o /tmp/libertinus.zip https://github.com/Libertinus-fonts/libertinus/archive/refs/heads/master.zip
+          unzip -q /tmp/libertinus.zip -d /tmp
+          sudo find /tmp -maxdepth 3 -type f -iname '*.otf' -path '*/OTF/*' -exec cp -v {} /usr/local/share/fonts/trusted/ \;
           sudo fc-cache -f -v
+
+          fc-list : family | grep -i "Fira Sans" || true
+          fc-list : family | grep -i "Libertinus" || true
 
       - uses: typst-community/setup-typst@v4
 
