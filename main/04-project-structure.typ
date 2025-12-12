@@ -53,7 +53,6 @@ ESIEA's JupyterLab, etc.).
 
 *Link:* #link("https://huggingface.co/Hibou-Foundation")[Hugging Face]
 
-
 === Wandb
 
 For our project, we integrated Weights & Biases (Wandb) as our experiment tracking and model monitoring platform.
@@ -62,10 +61,18 @@ making it easier to track model performance, hyperparameters, and training metri
 
 *Link:* #link("https://wandb.ai/cqsv20ajs")[Wandb]
 
+=== Discord
+
+Discord is a chat platform to communicate, used by a lot of users. In our school, everyone use it due to the possibility
+to create servers for different projects or clubs, in an organized fashion. We used to discuss ideas, share files, and
+links in a more structured way, rather than long conversation.
+
+*Link:* #link("https://discord.com/app")[Discord]
+
 
 == Hardware
 
-#image("../resources/img/hardware.png", width: 100%)
+#image("../resources/svg/HW_Chain_Schema.svg", width: 100%)
 
 == Software
 
