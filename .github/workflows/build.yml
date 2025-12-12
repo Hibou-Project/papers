@@ -1,4 +1,3 @@
-yaml
 name: Export Report
 on: push
 jobs:
