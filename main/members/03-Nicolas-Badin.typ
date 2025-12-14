@@ -28,3 +28,4 @@ Listed below are my contributions to the Hibou Project from September to Decembe
 - Read research papers about audio recognition with AI/ML.
 - Read research papers about drone recognition architectures.
 - Test AI/ML research architectures for audio recognition.
+- Try to setup the school's RIG for AI/ML training purposes.
