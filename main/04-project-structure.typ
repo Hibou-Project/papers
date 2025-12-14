@@ -72,7 +72,13 @@ links in a more structured way, rather than long conversation.
 
 == Hardware
 
-#image("../resources/svg/HW_Chain_Schema.svg", width: 100%)
+We inherited the hardware used in previous years. We kept the microphones but replaced the ADCs with a single one for
+simplicity and practicality. The current hardware setup is as follows:
+
+#align(center)[
+    #image("../resources/svg/HW_Chain_Schema.svg", width: 70%)
+]
+
 
 == Software
 
