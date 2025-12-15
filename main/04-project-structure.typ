@@ -31,10 +31,10 @@ Here are listed the repos:
 === Vaultwarden
 
 For our project, we selected Bitwarden as our password management solution to ensure both security and efficiency.
-Vaultwarden’s open-source nature aligns with our commitment to transparency and trust, allowing us to verify its security
-practices and customize its features as needed. Its robust encryption and zero-knowledge architecture guarantee that
-sensitive credentials—such as passwords, API keys, and access tokens—remain secure and accessible only to authorized
-team members.
+Vaultwarden’s open-source nature aligns with our commitment to transparency and trust, allowing us to verify its
+security practices and customize its features as needed. Its robust encryption and zero-knowledge architecture guarantee
+that sensitive credentials—such as passwords, API keys, and access tokens—remain secure and accessible only to
+authorized team members.
 
 Vaultwarden is the platform we used to store general secrets, such as IDs and passwords for various services (i.e.:
 HikVision, Dante...).
@@ -76,7 +76,7 @@ We inherited the hardware used in previous years. We kept the microphones but re
 simplicity and practicality. The current hardware setup is as follows:
 
 #align(center)[
-    #image("../resources/svg/HW_Chain_Schema.svg", width: 70%)
+  #image("../resources/svg/HW_Chain_Schema.svg", width: 90%)
 ]
 
 
