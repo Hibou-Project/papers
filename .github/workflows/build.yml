@@ -35,6 +35,22 @@ jobs:
         run: |
           chmod +x ./export.sh
           xvfb-run --auto-servernum --server-args='-screen 0 1920x1080x24' ./export.sh
+      
+      - name: Commit and push exported SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          # Stage SVG files (adjust path if they live in a subdirectory)
+          git add './resources/svg/*.svg' || true
+
+          # Commit only if there are changes
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update draw.io exported SVGs"
+            git push
+          else
+            echo "No SVG changes to commit"
+          fi
 
       - name: Upload PDF
         uses: actions/upload-artifact@v4
