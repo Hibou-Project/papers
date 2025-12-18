@@ -1581,17 +1581,17 @@
           <text
              xml:space="preserve"
              transform="translate(62,506)"
-             style="font-variant:normal;font-weight:normal;font-size:9px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#ff8000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             style="font-variant:normal;font-weight:bold;font-size:10px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans-Bold;writing-mode:lr-tb;fill:#ff8000;fill-opacity:1;fill-rule:nonzero;stroke:none"
              id="text772"><tspan
-               x="0 6.4995117 11.504883 16.510254 21.515625 26.520996 31.020996 33.521484 36.021973 38.021484 43.026855 48.032227"
+               x="0 7.2216797 13.330078 19.438477 25.546875 31.108398 36.669922 40 43.330078 46.108398 52.216797 58.325195"
                y="0"
                id="tspan770">Connecttique</tspan></text>
           <text
              xml:space="preserve"
              transform="translate(142.01562,506)"
-             style="font-variant:normal;font-weight:normal;font-size:9px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#009900;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             style="font-variant:normal;font-weight:bold;font-size:10px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans-Bold;writing-mode:lr-tb;fill:#009900;fill-opacity:1;fill-rule:nonzero;stroke:none"
              id="text776"><tspan
-               x="0 6.0029297 9 14.005371 16.505859 21.51123 26.01123 31.016602 33.016113"
+               x="0 6.6699219 10.561523 16.669922 20 26.108398 31.669922 37.77832 40.556641"
                y="0"
                id="tspan774">Protocole</tspan></text>
         </g>
