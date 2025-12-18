@@ -21,7 +21,9 @@ Here are listed the repos:
 - *Hibou-Server*: Main repository that controls the PTZs and ADC devices and runs AI inferences.
 - *Hibou-Client*: Software used by the operator to manage the system.
 - *AI*: AI work and draft, notebooks for training, etc.
-- *documentation*: Repository for the documentation. Available at #link("https://pst4hibou.github.io/documentation/")[https://pst4hibou.github.io/documentation/]
+- *documentation*: Repository for the documentation. Available at #link(
+    "https://pst4hibou.github.io/documentation/",
+  )[https://pst4hibou.github.io/documentation/]
 - *.github*: GitHub repository configuration.
 - *guignol*: Used for moving drone in the PST room.
 - *papers*: Where this document is tracked.
@@ -34,16 +36,17 @@ For our project, we selected Bitwarden as our password management solution to en
 Vaultwarden’s open-source nature aligns with our commitment to transparency and trust, allowing us to verify its
 security practices and customize its features as needed. Its robust encryption and zero-knowledge architecture guarantee
 that sensitive credentials—such as passwords, API keys, and access tokens—remain secure and accessible only to
-authorized team members. Vaultwarden is the platform we used to store general secrets, such as IDs and passwords for various services (i.e.:
-HikVision, Dante...).
+authorized team members. Vaultwarden is the platform we used to store general secrets, such as IDs and passwords for
+various services (i.e.: HikVision, Dante...).
 
 *Link:* #link("https://bw.esiea.fr/#/login")[Vaultwarden ESIEA]
 
 === Hugging Face
 
-For our project, we selected Hugging Face as our platform for storing and managing our custom machine learning models and datasets.
-Hugging Face’s robust infrastructure and user-friendly interface provide a seamless experience for hosting, versioning,
-and deploying models at scale. For the firsts month we uploaded more than 700 GB of data without any issue.
+For our project, we selected Hugging Face as our platform for storing and managing our custom machine learning models
+and datasets. Hugging Face’s robust infrastructure and user-friendly interface provide a seamless experience for
+hosting, versioning, and deploying models at scale. For the firsts month we uploaded more than 700 GB of data without
+any issue.
 
 Hugging Face has proven to be very reliable, while being free and offering a large storage for datasets and models
 hosting. Thanks to its usage, we were able to easily share datasets, and reuse them on different platforms (locally,
@@ -55,10 +58,11 @@ ESIEA's JupyterLab, etc.).
 
 === JupyterLab on ESIEA Servers
 
-We used JupyterLab hosted on ESIEA servers for our model training and experimentation. JupyterLab provides an interactive
-environment that allows us to write and execute code in a modular fashion, making it easier to test different approaches and
-visualize results in real time. The ESIEA servers offer the necessary computational resources to handle large datasets and complex models,
-enabling efficient training and evaluation of our machine learning algorithms.
+We used JupyterLab hosted on ESIEA servers for our model training and experimentation. JupyterLab provides an
+interactive environment that allows us to write and execute code in a modular fashion, making it easier to test
+different approaches and visualize results in real time. The ESIEA servers offer the necessary computational resources
+to handle large datasets and complex models, enabling efficient training and evaluation of our machine learning
+algorithms.
 
 We are able to train on multiple A10 GPUs.
 
@@ -87,7 +91,7 @@ different components that would be needed to achieve the goals of the project. D
 parts of the software, and their overall interactions, helped us efficiently split the work between the different team
 members, and have a quick start. Here is the basic design that we came up with:
 
-#image("../resources/svg/SW_Chain_Schema.svg", width: 110%)
+#image("../resources/svg/SW_Chain_Schema.svg", width: 100%)
 
 #pagebreak()
 
