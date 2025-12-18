@@ -34,9 +34,7 @@ For our project, we selected Bitwarden as our password management solution to en
 Vaultwarden’s open-source nature aligns with our commitment to transparency and trust, allowing us to verify its
 security practices and customize its features as needed. Its robust encryption and zero-knowledge architecture guarantee
 that sensitive credentials—such as passwords, API keys, and access tokens—remain secure and accessible only to
-authorized team members.
-
-Vaultwarden is the platform we used to store general secrets, such as IDs and passwords for various services (i.e.:
+authorized team members. Vaultwarden is the platform we used to store general secrets, such as IDs and passwords for various services (i.e.:
 HikVision, Dante...).
 
 *Link:* #link("https://bw.esiea.fr/#/login")[Vaultwarden ESIEA]
