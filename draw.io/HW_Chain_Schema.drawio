@@ -162,6 +162,9 @@
             <mxPoint x="-114" as="offset" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="S-bCbbAXe0aZC6LBe3Qk-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;container=0;fontStyle=1" value="Decision Server" vertex="1">
+          <mxGeometry height="67.42217624817734" width="118.49334500159566" x="342" y="330.71000000000004" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
