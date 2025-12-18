@@ -45,15 +45,15 @@
       url: "https://synd.hevs.io",
     ),
     (
-      name: "Pierre GOUBAUD",
-      abbr: "P.G",
-      email: "pgoubaud@et.esiea.fr",
-      url: "https://synd.hevs.io",
-    ),
-    (
       name: "Nicolas BADIN",
       abbr: "N.B",
       email: "nbadin@et.esiea.fr",
+      url: "https://synd.hevs.io",
+    ),
+    (
+      name: "Pierre GOUBAUD",
+      abbr: "P.G",
+      email: "pgoubaud@et.esiea.fr",
       url: "https://synd.hevs.io",
     ),
   ),
