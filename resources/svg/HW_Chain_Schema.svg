@@ -1650,6 +1650,14 @@
                x="0 7.9438477 11 15.280762 21.398438 27.516113 31.179199 34.235352 40.95459 47.673828 50.72998 57.449219 61.112305 64.168457 70.286133 77.005371 86.786133 96.566895 103.28613 110.00537 113.06152 119.1792 125.29688 128.95996 132.01611 138.73535"
                y="0"
                id="tspan802">Direction of communication</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(355.64063,368)"
+             style="font-variant:normal;font-weight:bold;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans-Bold;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text808"><tspan
+               x="0 8.6660156 15.339844 22.013672 25.347656 32.021484 35.355469 42.685547 50.015625 53.349609 61.353516 68.027344 72.697266 79.371094 86.044922"
+               y="0"
+               id="tspan806">Decision Server</tspan></text>
         </g>
       </g>
     </g>
