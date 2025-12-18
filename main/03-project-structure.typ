@@ -91,7 +91,9 @@ different components that would be needed to achieve the goals of the project. D
 parts of the software, and their overall interactions, helped us efficiently split the work between the different team
 members, and have a quick start. Here is the basic design that we came up with:
 
-#image("../resources/svg/SW_Chain_Schema.svg", width: 100%)
+#align(center)[
+  #image("../resources/svg/SW_Chain_Schema.svg", width: 96%)
+]
 
 #pagebreak()
 
