@@ -13,13 +13,13 @@ requirement from another code.
 The main difficulty was to split the job to do for everyone in the team to maximize the overall efficiency.
 
 In addition to our daily intern meeting, we have integrated a weekly meeting with Mr. REY to be sure to be on the right
-track and share our expertise together. We also had long discussions with experienced professors such as Mr. LE BERRE, Mr.
-BELLANGER or Mr. LAVAINNE, helping us to resolve issues, for which we are deeply grateful.
+track and share our expertise together. We also had long discussions with experienced professors such as Dr. LE BERRE, Dr.
+BELLANGER, Dr Clergue or Mr. LAVAINNE, helping us to resolve issues, for which we are deeply grateful.
 
 Below is how we mainly split the job for each team member:
-- *Pierre GOUBAUD:* Mainly working an audio AI (very difficult part).
-- *Nicolas BADIN:* Mainly working an audio AI (very difficult part).
-- *Adrien DERACHE:* Mainly working on the code base and computer vision.
+- *Adrien DERACHE:* Mainly working on the general code base and computer vision.
+- *Nicolas BADIN:* Mainly working an audio AI, pipelines.
+- *Pierre GOUBAUD:* Mainly working on AI, datasets.
 
 If we had to start over, we would probably opt for the same options, as far as they were very productive and efficient.
 It allowed us to work individually on our issues without depending on each other. The daily meeting and constant message

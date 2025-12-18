@@ -13,17 +13,17 @@ have defined an overall structure for the project.
 
 GitHub is a powerful, collaborative platform designed to streamline software development and code sharing. It provides
 developers with a centralized space to host, review, and manage code repositories using Git, the industry-standard
-version control system. GitHub’s intuitive interface and robust features—such as pull requests, issue tracking, and
-project boards—make it easier for teams to collaborate, track changes, and maintain high-quality codebases.
+version control system. GitHub’s intuitive interface and robust features such as pull requests, issue tracking, and
+project boards make it easier for teams to collaborate, track changes, and maintain high-quality codebases.
 
 Here are listed the repos:
 
 - *Hibou-Server*: Main repository that controls the PTZs and ADC devices and runs AI inferences.
 - *Hibou-Client*: Software used by the operator to manage the system.
-- *AI*: AI notebooks for training.
-- *documentation*: Repository for the documentation.
+- *AI*: AI work and draft, notebooks for training, etc.
+- *documentation*: Repository for the documentation. Available at #link("https://pst4hibou.github.io/documentation/")[https://pst4hibou.github.io/documentation/]
 - *.github*: GitHub repository configuration.
-- *guignol*: The Guignol.
+- *guignol*: Used for moving drone in the PST room.
 - *papers*: Where this document is tracked.
 
 *Link:* #link("https://github.com/PST4Hibou")[Hibou-Project]
@@ -43,15 +43,26 @@ HikVision, Dante...).
 
 === Hugging Face
 
-For our project, we selected Hugging Face as our platform for storing and managing our custom machine learning models.
+For our project, we selected Hugging Face as our platform for storing and managing our custom machine learning models and datasets.
 Hugging Face’s robust infrastructure and user-friendly interface provide a seamless experience for hosting, versioning,
-and deploying models at scale.
+and deploying models at scale. For the firsts month we uploaded more than 700 GB of data without any issue.
 
 Hugging Face has proven to be very reliable, while being free and offering a large storage for datasets and models
 hosting. Thanks to its usage, we were able to easily share datasets, and reuse them on different platforms (locally,
 ESIEA's JupyterLab, etc.).
 
 *Link:* #link("https://huggingface.co/Hibou-Foundation")[Hugging Face]
+
+#pagebreak()
+
+=== JupyterLab on ESIEA Servers
+
+We used JupyterLab hosted on ESIEA servers for our model training and experimentation. JupyterLab provides an interactive
+environment that allows us to write and execute code in a modular fashion, making it easier to test different approaches and
+visualize results in real time. The ESIEA servers offer the necessary computational resources to handle large datasets and complex models,
+enabling efficient training and evaluation of our machine learning algorithms.
+
+We are able to train on multiple A10 GPUs.
 
 === Wandb
 
@@ -69,16 +80,7 @@ links in a more structured way, rather than long conversation.
 
 *Link:* #link("https://discord.com/app")[Discord]
 
-
-== Hardware
-
-We inherited the hardware used in previous years. We kept the microphones but replaced the ADCs with a single one for
-simplicity and practicality. The current hardware setup is as follows:
-
-#align(center)[
-  #image("../resources/svg/HW_Chain_Schema.svg", width: 90%)
-]
-
+We also use a Signal Group for more urgent matters and discussions.
 
 == Software
 
@@ -87,4 +89,23 @@ different components that would be needed to achieve the goals of the project. D
 parts of the software, and their overall interactions, helped us efficiently split the work between the different team
 members, and have a quick start. Here is the basic design that we came up with:
 
-#image("../resources/svg/SW_Chain_Schema.svg", width: 100%)
+#image("../resources/svg/SW_Chain_Schema.svg", width: 110%)
+
+#pagebreak()
+
+== Hardware
+
+We inherited the hardware used in previous years. We kept the microphones but replaced the ADCs with a single one for
+simplicity and practicality. The current hardware setup is as follows:
+- 6 x Parabolic Microphones
+- 1 x Amplifier/Phantom Power Supply/Analog to Digital Converter (ADC)
+- 1 x PTZ Camera from HikVision
+- 1 x Network Switch
+- 1 x Server to run the software and AIs
+
+#v(2em)
+
+#align(center)[
+  #image("../resources/svg/HW_Chain_Schema.svg", width: 100%)
+]
+
