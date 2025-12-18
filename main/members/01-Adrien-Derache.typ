@@ -4,7 +4,7 @@
 = Project Member
 #show: conf.with(
   name: "Adrien DERACHE",
-  short_description: "Student at ESIEA loving open-source world.",
+  short_description: "Student at ESIEA loving open-source world. Ronchonchon n: 0.",
   email: "aderache@et.esiea.fr",
   img_path: "../../resources/img/members/adrien.png",
 )

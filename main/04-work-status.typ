@@ -1,5 +1,6 @@
 #import "@preview/hei-synd-report:0.1.1": *
 #import "/metadata.typ": *
+#import "work/template.typ": work
 #show link: underline
 #pagebreak()
 
@@ -41,7 +42,7 @@ written "WIP", Work in Progress, the feature is under heavy development.
 #table(
   columns: (3fr, 1fr),
   [Task], [Status],
-  [Set up #link("https://github.com/PST4Hibou")[Github] repository for the Hibou Project], done,
+  [Set up #link("https://github.com/PST4Hibou")[Github] repositaaaory for the Hibou Project], done,
   [Set up #link("https://bw.esiea.fr")[Bitwarden] vault], done,
   [Set up #link("https://huggingface.co/Hibou-Foundation")[Hugging Face] profile], done,
   [Set up Documentation: #link("https://pst4hibou.github.io/documentation/")[Hibou-Documentation] ], done,
@@ -57,3 +58,12 @@ written "WIP", Work in Progress, the feature is under heavy development.
   [Dataset creation for computer vision], wip,
   [Dataset for audio AI], wip,
 )
+
+
+#show: work.with(
+  title: "Nic",
+  description: "The GStreamer pipeline God.",
+  status: "Done"
+)
+
+aaaaaaaae
