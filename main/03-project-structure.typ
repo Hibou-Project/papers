@@ -32,7 +32,7 @@ Here are listed the repos:
 
 === Vaultwarden
 
-For our project, we selected Bitwarden as our password management solution to ensure both security and efficiency.
+For our project, we selected Vaultwarden as our password management solution to ensure both security and efficiency.
 Vaultwarden’s open-source nature aligns with our commitment to transparency and trust, allowing us to verify its
 security practices and customize its features as needed. Its robust encryption and zero-knowledge architecture guarantee
 that sensitive credentials—such as passwords, API keys, and access tokens—remain secure and accessible only to
