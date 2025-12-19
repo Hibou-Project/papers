@@ -9,10 +9,10 @@
   img_path: "../../resources/img/members/adrien.png",
 )
 
-Listed below are my contributions to the Hibou-Project from September to December 2025:
+Listed below are my contributions to the Hibou Project from September to December 2025:
 
 *As team leader*
-- Hold daily and weekly meetings in our daily AGILE workflow.
+- Hold daily and weekly meetings in our daily Agile workflow.
 - I wrote the weekly reports.
 - I paid for the cans and brought coffee to everyone.
 - I wrote the shopping sheet.
@@ -20,10 +20,10 @@ Listed below are my contributions to the Hibou-Project from September to Decembe
 *Documentation*
 - I wrote documentation parts to explain how to compile the software.
 - How to integrate new audio devices.
-- Explain the purpose of each env variable.
+- Explain the purpose of each environment variable.
 - Research of the best audio architecture for our use case.
 
-*Programation*
+*Programing*
 - Wrote server code base with flexible patterns for easy new feature integration in the future.
 - Integration of the PTZ camera.
 - Set up the WanDB env for better AI model comparison.
