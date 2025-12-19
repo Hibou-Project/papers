@@ -92,7 +92,7 @@ parts of the software, and their overall interactions, helped us efficiently spl
 members, and have a quick start. Here is the basic design that we came up with:
 
 #align(center)[
-  #image("../resources/svg/SW_Chain_Schema.svg", width: 96%)
+  #image("../resources/svg/SW_Chain_Schema.svg", width: 89%)
 ]
 
 #pagebreak()
@@ -135,7 +135,7 @@ usage since it's a proprietary one. Using this protocol is not an easy task, esp
 support.
 
 Why do we keep this protocol? We have tried to get rid of it unsuccessfully. As far as we know, there is no audio
-receiver that matches our needs with outputs that support open protocol.
+receiver that matches our needs that supports full open protocol.
 
 What is the usage of the Dante protocol? The Yamaha Tio1608-D is a great device with many possibilities already
 built-in, such as phantom power, amplification, etc. All those features are remotely manageable by using the Dante
