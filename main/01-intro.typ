@@ -13,11 +13,10 @@ However, resuming the development presented some challenges: incomplete document
 software compatibility issues. More specifically, the microphones and Hasseb ADC were partially functional, contrary to
 the provided documentation. Moreover, the original software was designed exclusively for Windows, which was incompatible
 with our team's workstation setups. \
-After study and code rewrites, we successfully ran the software. Our current focus is on a complete codebase
-modernisation aiming to enhance reliability and introduce new features. \
-For the 2025-2026 academic year, our team consists of three dedicated engineers. For purposes of efficiency, we have
-integrated an ice-breaker, the well-known Niko Niko board in our STP room, along with other "agile" methodologies into
-our daily workflow.
+After study and code rewrites from scratch, we successfully recreated the main software. Our current focus is on a comprehensive
+modernisation aiming to enhance reliability and introduce new features and a working AI Audio/Vision detection. \
+For the 2025-2026 academic year, our team consists of three dedicated engineers: Adrien DERACHE, Pierre GOUBAUD, and
+Nicolas BADIN.
 
 == Motivation and goal
 
