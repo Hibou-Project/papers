@@ -39,15 +39,15 @@
   ),
   authors: (
     (
-      name: "Adrien DERACHE",
-      abbr: "A.D",
-      email: "aderache@et.esiea.fr",
-      url: "https://synd.hevs.io",
-    ),
-    (
       name: "Nicolas BADIN",
       abbr: "N.B",
       email: "nbadin@et.esiea.fr",
+      url: "https://synd.hevs.io",
+    ),
+    (
+      name: "Adrien DERACHE",
+      abbr: "A.D",
+      email: "aderache@et.esiea.fr",
       url: "https://synd.hevs.io",
     ),
     (

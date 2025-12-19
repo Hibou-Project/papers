@@ -13,15 +13,17 @@ However, resuming the development presented some challenges: incomplete document
 software compatibility issues. More specifically, the microphones and Hasseb ADC were partially functional, contrary to
 the provided documentation. Moreover, the original software was designed exclusively for Windows, which was incompatible
 with our team's workstation setups. \
-After study and code rewrites from scratch, we successfully recreated the main software. Our current focus is on a comprehensive
-modernisation aiming to enhance reliability and introduce new features and a working AI Audio/Vision detection. \
-For the 2025-2026 academic year, our team consists of three dedicated engineers: Adrien DERACHE, Pierre GOUBAUD, and
-Nicolas BADIN.
+After study and code rewrites from scratch, we successfully recreated the main software. Our current focus is on a
+comprehensive modernisation aiming to enhance reliability and introduce new features and a working AI Audio/Vision
+detection. \
+For the 2025-2026 academic year, our team consists of three dedicated engineers: Nicolas BADIN, Adrien DERACHE, and
+Pierre GOUBAUD.
+
 
 == Motivation and goal
 
-Drones have always been in the military field since the beginning of the 2000s. Most of them were designed to operate
-a thousand kilometers away from the remote control. The drones were relatively large and operated at high altitude in a
+Drones have always been in the military field since the beginning of the 2000s. Most of them were designed to operate a
+thousand kilometers away from the remote control. The drones were relatively large and operated at high altitude in a
 clear field. Since the war in Ukraine, the face of the battlefield has entirely changed. Instead of relying on military
 drones, the different armies are using thousands of commercial drones that can be built in a few hours by a child of ten
 years old at low cost. Previously, drones were mainly used for recognition or for high-precision strikes at high
