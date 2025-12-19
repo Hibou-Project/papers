@@ -15,7 +15,7 @@ This section shows the work that has been achieved or is in progress since the b
 - "#text(fill: orange, weight: "bold")[WIP]", Work in Progress, means the feature is under heavy development before a
   working version is available.
 
-In the table below, we list the main tasks that have been worked on since the beginning of the project. Importants tasks
+In the table below, we list the main tasks that have been worked on since the beginning of the project. Important tasks
 are described in more details below the table.
 
 #set table(
@@ -71,10 +71,10 @@ are described in more details below the table.
 
 #show: work.with(
   title: "Base Software",
-  description: "The repository \"Hibou-Server\" contains the main code base for the project.
+  description: "The repository \"Hibou-Server\" contains the main codebase for the project.
 We developed a flexible and modular architecture in Python to easily integrate new features in the future.
   - Dante ADC auto-discovery through the local network.
-  - Audio Pipeline with GStreamer for audio capture over Ethernet and processing.
+  - Audio Pipeline with GStreamer for audio capture over network and processing.
   - AI Audio inference using the trained models for drone acoustic detection.
   - AI Vision inference using the trained models for drone visual detection.
   - PTZ Camera control and drone tracking.
@@ -86,17 +86,17 @@ We developed a flexible and modular architecture in Python to easily integrate n
 #show: work.with(
   title: "Acoustic AI Drone Detection",
   description: "The repository \"AI\" contains all the work related to AI model training and dataset preparation.
-During severals weeks, we developed custom machine learning models to detect drones based on their acoustic signatures using differents architectures. Here is a list of architectures we worked on (not exhaustive):
+During several weeks, we developed custom machine learning models to detect drones based on their acoustic signatures using different architectures. Here is a list of architectures we worked on (not exhaustive):
  - Simple Convolutional Neural Networks (CNNs)
    We struggled to improve generalization.
  - Simple Recurrent Neural Networks (RNNs)
    Same as CNNs, we struggled to improve generalization.
- - Hybrid models combining CNNs and RNNs
+ - Hybrid models combining CNNs and RNNs (CRNNs)
    Achieved better results than standalone CNNs or RNNs, but still faced challenges with overfitting
    and generalization.
  - Audio Spectogram Transformers (AST)
    Showed promising results with better generalization capabilities, but require significant
-   computational resources for training.
+   computational resources for training, and inference duration is higher than CNNs/RNNs/CRNNs.
  - RESNET-based models
    Achieved the best performance among the architectures we tested, with good generalization to
    unseen data.
@@ -109,8 +109,8 @@ To develop our deep learning models, we use the framework PyTorch along with lib
 
 For training and experimentation, we either use our computer with an NVIDIA RTX 4070 mobile GPU or the JupyterLab hosted on ESIEA servers equipped with 2 or 4 A10 GPUs, 64 GB of RAM and 32 vCPUs by session. We would like to thanks our school ESIEA for providing us this great resource.
 
-Before training, we needed hudge, cleared, well-labeled and balanced datasets. We aggregated audio recordings from various sources, including:
-- Public Drone datasets dataset from open sources like Kaggle, HuggingFace, etc.
+Before training, we needed huge, cleared, well-labeled and balanced datasets. We aggregated audio recordings from various sources, including:
+- Public Drone datasets from open sources like Kaggle, Hugging Face, etc.
 - \"Other\" sounds from public datasets like ESC-50, UrbanSound8K, etc.
 - Our own recordings made with our microphones and drones outside and inside.
 We then preprocessed the audio data by:
@@ -119,7 +119,7 @@ We then preprocessed the audio data by:
 - Segmenting audio files into fixed-length clips (e.g., 0.5 seconds) for training
 - Generating spectrograms or Mel-frequency cepstral coefficients (MFCCs) as input features for the models.
 
-Some datasets contaings raw audio chunks, others contains spectograms/mel-spectograms. We also used data augmentation techniques to increase dataset diversity, such as adding background noise, pitch shifting, and time stretching, noise injection, time shifting, etc.
+Some datasets contain raw audio chunks, others contains spectograms/mel-spectograms. We also used data augmentation techniques to increase dataset diversity, such as adding background noise, pitch shifting, and time stretching, noise injection, time shifting, etc.
 We preprocess on the-fly for quicker experiments, or precompute spectograms/mel-spectograms for faster training.
 
 To evaluate model performance, we split the dataset into training, validation, and test sets, ensuring a balanced representation of drone and non-drone samples in each set. We used metrics such as accuracy, precision, recall, F1-score, and confusion matrices to assess model performance and identify areas for improvement.
@@ -127,7 +127,7 @@ Evaluating models on unseen data is crucial to ensure they generalize well to re
 - Drone TEST 1 (Contains drone and other sounds)
 - Drone TEST 2 (Contains drone sounds only)
 - Drone TEST 3 (Contains drone sounds only from our microphones)
-We plan urgently to improve our real tests dataset with more recordings made with our microphones of drone/non-drone sounds.
+We urgently plan to improve our real tests dataset with more recordings made with our microphones of drone/non-drone sounds.
 ",
   status: "improving",
 )
@@ -135,10 +135,10 @@ We plan urgently to improve our real tests dataset with more recordings made wit
 
 #show: work.with(
   title: "Vision AI Drone Detection",
-  description: "The repository \"AI-Vision\" contains also the work related to the drone visual detection.
+  description: "The repository \"AI-Vision\" also contains the work related to the drone visual detection.
 For the first version, we are using YoloV11 pre-trained models, fine-tuned on a custom dataset of drone images.
 We collected images from various sources, including:
-- Public drone image datasets from open sources like Kaggle, HuggingFace, GitHub, etc.
+- Public drone image datasets from open sources like Kaggle, Hugging Face, GitHub, etc.
 
 The dataset, being badly labeled, we used SAM3 from Meta AI to auto-label images and correct bounding boxes.
 For finetuning, we used the Ultralytics YOLOv11 framework, which provides an easy-to-use library to train and run inference.
@@ -150,7 +150,7 @@ For finetuning, we used the Ultralytics YOLOv11 framework, which provides an eas
 #show: work.with(
   title: "Drone Tracking by Camera",
   description: "The PTZ camera is controlled using the Hikvision API. Once a drone is detected by either the acoustic or visual AI models, the system calculates the drone's position and sends commands to the PTZ camera to point towards the detected drone. The camera then tracks the drone in real-time, providing live video feedback to the user.
-This feature is currently under heavy development. We worked on a simple PID tracking for a first POC.
+This feature is currently under heavy development. We worked on a simple PID tracking for a first PoC.
   ",
   status: "wip",
 )
