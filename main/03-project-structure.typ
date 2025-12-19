@@ -18,7 +18,7 @@ project boards make it easier for teams to collaborate, track changes, and maint
 
 Here are listed the repos:
 
-- *Hibou-Server*: Main repository that controls the PTZs and ADC devices and runs AI inferences.
+- *Hibou-Server*: Main repository for PTZ & ADC devices control, and runs AI inferences.
 - *Hibou-Client*: Software used by the operator to manage the system.
 - *AI*: AI work and draft, notebooks for training, etc.
 - *documentation*: Repository for the documentation. Available at #link(
@@ -117,7 +117,7 @@ Our current architecture works as follows: The Yamaha Tio1608-D audio receiver g
 through the Phantom Power (+48V). The signal is amplified and then converted to digital by the internal Analog to
 Digital Converter (ADC).
 
-The digital data are then sent to the decision server by using the open AES67 protocol. The audio enters into a process
+The digital data is then sent to the decision server by using the open AES67 protocol. The audio enters into a process
 that tells if a drone has been detected, as explained earlier above. Once an angle has been estimated by the software
 part, the decision server sends an HTTPS/POST request to the PTZ camera by using traditional network wires.
 
@@ -128,21 +128,21 @@ feedback. The communication might be under HTTPS.
 
 #link("https://en.wikipedia.org/wiki/Dante_(networking)")[Dante protocol] allows the delivery of uncompressed,
 multi-channel, low-latency digital audio over a standard Ethernet network using Layer 3 IP packets. Today the protocol
-is maintained by the company Audinate.
+is maintained by the Audinate company.
 
-The Dante protocol is probably a great protocol for professionals, but for custom usage things are getting so much
-harder since it's a proprietary one. Using this protocol is not an easy task, especially on Linux, which has no official
+The Dante protocol is probably a great protocol for professionals, but things are getting so much harder for custom
+usage since it's a proprietary one. Using this protocol is not an easy task, especially on Linux, which has no official
 support.
 
 Why do we keep this protocol? We have tried to get rid of it unsuccessfully. As far as we know, there is no audio
 receiver that matches our needs with outputs that support open protocol.
 
 What is the usage of the Dante protocol? The Yamaha Tio1608-D is a great device with many possibilities already
-built-in, such as phantom power, amplification… All those features are remotely manageable by using the Dante Controller
-software (only on Windows). For instance, we can select on which inputs we want the phantom power on and the
+built-in, such as phantom power, amplification, etc. All those features are remotely manageable by using the Dante
+Controller software (only on Windows). For instance, we can select on which inputs we want the phantom power on and the
 amplification level we want.
 
-At the end, what is the best solution? For now, there is no perfect solution. We managed to fit our need by reversing
+In the end, what is the best solution? For now, there is no perfect solution. We managed to fit our need by reversing
 the protocol and by using open-source python modules like: #link(
   "https://github.com/chris-ritsen/network-audio-controller",
 )[
