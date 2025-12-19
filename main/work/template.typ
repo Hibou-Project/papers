@@ -6,20 +6,24 @@
 ) = {
   // Check arguments
   assert(
-    status in ("wip", "done"),
-    message: "status must be either 'wip' or 'done'",
+    status in ("wip", "done", "improving"),
+    message: "status must be either 'wip' or 'done' or 'improving'",
   )
 
   let color = if status == "done" {
     green
   } else if status == "wip" {
     orange
+  } else if status == "improving" {
+    purple
   }
 
   let status_text = if status == "done" {
     text()[Done]
   } else if status == "wip" {
     text()[WIP]
+  } else if status == "improving" {
+    text()[Improving]
   }
 
   [
