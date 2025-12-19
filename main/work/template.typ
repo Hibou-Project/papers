@@ -4,12 +4,22 @@
   status: [],
   doc,
 ) = {
-  let color = if status == "Done" {
+  // Check arguments
+  assert(
+    status in ("wip", "done"),
+    message: "status must be either 'wip' or 'done'",
+  )
+
+  let color = if status == "done" {
     green
-  } else if status == "WIP" {
+  } else if status == "wip" {
     orange
-  } else {
-    blue
+  }
+
+  let status_text = if status == "done" {
+    text()[Done]
+  } else if status == "wip" {
+    text()[WIP]
   }
 
   [
@@ -18,15 +28,14 @@
       #h(0.6em)
       #box(
         fill: color.lighten(60%),
-        stroke: color,
-        radius: 3pt,
-        inset: (x: 6pt, y: 2pt),
+        stroke: none,
+        radius: 5pt,
+        inset: (x: 10pt, y: 5pt),
+        baseline: 30%,
       )[
-        #text(size: 9pt)[status]
+        #status_text
       ]
     ]
-
-    #v(0.4em)
 
     #description
 

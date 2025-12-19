@@ -61,9 +61,13 @@ written "WIP", Work in Progress, the feature is under heavy development.
 
 
 #show: work.with(
-  title: "Nic",
-  description: "The GStreamer pipeline God.",
-  status: "Done"
+  title: "Write main code base structure",
+  description: "Made the thing hard",
+  status: "wip",
 )
 
-aaaaaaaae
+#show: work.with(
+  title: "Write main code base structure",
+  description: "Made the thing hard",
+  status: "done",
+)
