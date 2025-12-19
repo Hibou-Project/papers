@@ -8,11 +8,15 @@
 = Work Status
 
 This section shows the work that has been achieved or is in progress since the beginning of the year.
-- "#text(fill: green, weight: "bold")[Done]" means that the feature has been developed/added successfully and only minor changes could occur.
-- "#text(fill: purple, weight: "bold")[Improving]" means that the feature is functional but is being improved for better performance or reliability.
-- "#text(fill: orange, weight: "bold")[WIP]", Work in Progress, means the feature is under heavy development before a working version is available.
+- "#text(fill: green, weight: "bold")[Done]" means that the feature has been developed/added successfully and only minor
+  changes could occur.
+- "#text(fill: purple, weight: "bold")[Improving]" means that the feature is functional but is being improved for better
+  performance or reliability.
+- "#text(fill: orange, weight: "bold")[WIP]", Work in Progress, means the feature is under heavy development before a
+  working version is available.
 
-In the table below, we list the main tasks that have been worked on since the beginning of the project. Importants tasks are described in more details below the table.
+In the table below, we list the main tasks that have been worked on since the beginning of the project. Importants tasks
+are described in more details below the table.
 
 #set table(
   stroke: 0.1em,
@@ -74,6 +78,7 @@ We developed a flexible and modular architecture in Python to easily integrate n
   - AI Audio inference using the trained models for drone acoustic detection.
   - AI Vision inference using the trained models for drone visual detection.
   - PTZ Camera control and drone tracking.
+  - Added a doctor to debug the system when something is not working as expected.
   ",
   status: "improving",
 )
@@ -138,7 +143,7 @@ We collected images from various sources, including:
 The dataset, being badly labeled, we used SAM3 from Meta AI to auto-label images and correct bounding boxes.
 For finetuning, we used the Ultralytics YOLOv11 framework, which provides an easy-to-use library to train and run inference.
   ",
-  status: "improving",
+  status: "wip",
 )
 
 
@@ -149,20 +154,3 @@ This feature is currently under heavy development. We worked on a simple PID tra
   ",
   status: "wip",
 )
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
