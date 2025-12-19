@@ -37,8 +37,6 @@
 #include "main/members/01-Adrien-Derache.typ"
 #include "main/members/02-Pierre-Goubaud.typ"
 #include "main/members/03-Nicolas-Badin.typ"
-#include "/main/05-validation.typ"
-#include "/main/06-conclusion.typ"
 
 #heading(numbering: none, outlined: false)[] <sec:end>
 
