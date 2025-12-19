@@ -144,7 +144,9 @@ For finetuning, we used the Ultralytics YOLOv11 framework, which provides an eas
 
 #show: work.with(
   title: "Drone Tracking by Camera",
-  description: "",
+  description: "The PTZ camera is controlled using the Hikvision API. Once a drone is detected by either the acoustic or visual AI models, the system calculates the drone's position and sends commands to the PTZ camera to point towards the detected drone. The camera then tracks the drone in real-time, providing live video feedback to the user.
+This feature is currently under heavy development. We worked on a simple PID tracking for a first POC.
+  ",
   status: "wip",
 )
 
