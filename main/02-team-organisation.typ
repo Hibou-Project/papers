@@ -4,9 +4,10 @@
 
 = Team Organisation
 
-We use modern practices like Agile and hold daily meetings to break down tasks, which are then tracked as GitHub issues.
+We use modern practices like Agile methodologies and hold daily meetings to break down tasks, which are then tracked as
+GitHub issues.
 
-We have started to split the workload in issues that have been assigned to the team members in function of what they want
+We have started to split the workload in issues that have been assigned to the team members depending on what they want
 to do and like. To avoid a bottleneck, we were cautious about working on something different without a prior work
 requirement from another code.
 
@@ -14,7 +15,7 @@ The main difficulty was to split the job to do for everyone in the team to maxim
 
 In addition to our daily intern meeting, we have integrated a weekly meeting with Mr. REY to be sure to be on the right
 track and share our expertise together. We also had long discussions with experienced professors such as Dr. LE BERRE, Dr.
-BELLANGER, Dr Clergue or Mr. LAVAINNE, helping us to resolve issues, for which we are deeply grateful.
+BELLANGER, Dr. CLERGUE or Mr. LAVAINNE, helping us to resolve issues, for which we are deeply grateful.
 
 Below is how we mainly split the job for each team member:
 - *Adrien DERACHE:* Mainly working on the general code base and computer vision.

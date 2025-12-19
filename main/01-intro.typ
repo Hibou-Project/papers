@@ -21,12 +21,12 @@ Nicolas BADIN.
 == Motivation and goal
 
 Drones have always been in the military field since the beginning of the 2000s. Most of them were designed to operate
-thousand kilometers away from the remote control. The drones were relatively large and operated at a high altitude in a
+a thousand kilometers away from the remote control. The drones were relatively large and operated at high altitude in a
 clear field. Since the war in Ukraine, the face of the battlefield has entirely changed. Instead of relying on military
 drones, the different armies are using thousands of commercial drones that can be built in a few hours by a child of ten
-years old at low cost. While before drones were mainly used for recognition or for high-precision strikes at high
-altitude, they are now used as kamikazes, either controlled remotely a few hundred meters away or with full offline
-capabilities thanks to AI or predefined flight path based on GPS.
+years old at low cost. Previously, drones were mainly used for recognition or for high-precision strikes at high
+altitude, but they are now used as kamikazes, either controlled remotely a few hundred meters away or with full offline
+capabilities thanks to AI or predefined GPS-based flight paths.
 
 Even though those drones don't match any military grade, they are still powerful, beginning with their ability to be
 relatively quiet and very fast at changing direction.
