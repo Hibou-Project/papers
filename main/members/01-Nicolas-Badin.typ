@@ -1,6 +1,8 @@
 #import "template.typ": conf
 #pagebreak()
 
+= Project Member
+
 #show: conf.with(
   name: "Nicolas BADIN",
   short_description: "The GStreamer pipeline God.",

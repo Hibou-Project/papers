@@ -1,7 +1,6 @@
 #import "template.typ": conf
 #pagebreak()
 
-= Project Member
 #show: conf.with(
   name: "Adrien DERACHE",
   short_description: "Student at ESIEA loving open-source world.",
