@@ -3,7 +3,7 @@
 //
 #let option = (
   // type: "final",
-  type: "Intermediate",
+  type: "Final",
   lang: "en",
   //lang : "de",
   //lang : "fr",
@@ -34,7 +34,7 @@
   url: "https://synd.hevs.io",
   logos: (
     tp_topleft: image("resources/img/Esiea_noir.png", height: 2.5cm),
-    tp_main: image("resources/img/hibou.png"),
+    tp_main: image("resources/img/hibou.png", width: 69%),
     header: image("resources/img/Esiea_noir.png", width: 2.5cm),
   ),
   authors: (
@@ -68,10 +68,10 @@
     url: "https://course.hevs.io/did/eda-docs/",
     prof: "REY Richard",
     class: [4A],
-    semester: "Fall Semester 2025",
+    semester: "Spring Semester 2025",
   ),
   keywords: ("Typst", "ESIEA", "Cyber", "security", "drone Engineering", ""),
-  version: "v0.1.0",
+  version: "v1.0.0",
 )
 
 #let date = datetime.today()

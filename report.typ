@@ -34,6 +34,7 @@
 #include "/main/02-team-organisation.typ"
 #include "/main/03-project-structure.typ"
 #include "/main/04-work-status.typ"
+#include "/main/hardware/main.typ"
 #include "/main/members/01-Nicolas-Badin.typ"
 #include "/main/members/02-Adrien-Derache.typ"
 #include "/main/members/03-Pierre-Goubaud.typ"
