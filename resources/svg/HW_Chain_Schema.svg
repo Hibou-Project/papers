@@ -281,19 +281,19 @@
     </mask>
     <clipPath
        clipPathUnits="userSpaceOnUse"
-       id="clipPath710">
+       id="clipPath714">
       <path
          d="m 1112.2817,797.745 h 215.388 v 273.0446 h -215.388 z"
          clip-rule="evenodd"
-         id="path708" />
+         id="path712" />
     </clipPath>
     <clipPath
        clipPathUnits="userSpaceOnUse"
-       id="clipPath736">
+       id="clipPath740">
       <path
          d="M 0,0 H 1379.9805 V 1559 H 0 Z"
          clip-rule="evenodd"
-         id="path734" />
+         id="path738" />
     </clipPath>
   </defs>
   <g
@@ -1410,7 +1410,7 @@
            transform="matrix(2.999831,0,0,2.999831,0.00469501,0)">
           <text
              xml:space="preserve"
-             transform="translate(262.48438,139)"
+             transform="translate(269.48438,140)"
              style="font-variant:normal;font-weight:normal;font-size:9px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#009900;fill-opacity:1;fill-rule:nonzero;stroke:none"
              id="text678"><tspan
                x="0 6.4995117 11.99707 17.494629 23.497559"
@@ -1418,242 +1418,250 @@
                id="tspan676">HTTPS</tspan></text>
           <text
              xml:space="preserve"
+             transform="translate(275.15625,155)"
+             style="font-variant:normal;font-weight:normal;font-size:9px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#009900;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text682"><tspan
+               x="0 6.3369141 11.834473 17.837402"
+               y="0"
+               id="tspan680">RTSP</tspan></text>
+          <text
+             xml:space="preserve"
              transform="translate(91.734375,273)"
              style="font-variant:normal;font-weight:normal;font-size:9px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#ff8000;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="text682"><tspan
+             id="text686"><tspan
                x="0 6.0029297 11.008301"
                y="0"
-               id="tspan680">XLR</tspan></text>
+               id="tspan684">XLR</tspan></text>
         </g>
         <g
-           id="g684"
+           id="g688"
            transform="matrix(2.999831,0,0,2.999831,1.5046105,1.4999155)">
           <path
              d="M 203.25999,233.91 H 234.36"
              style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path686" />
+             id="path690" />
           <path
              d="m 235.86,233.91 -2,0.67 0.5,-0.67 -0.5,-0.66999 z"
              style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="path688" />
+             id="path692" />
           <path
              d="m 235.86,233.91 -2,0.67 0.5,-0.67 -0.5,-0.66999 z"
              style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path690" />
+             id="path694" />
           <path
              d="M 203.25999,360.32999 H 234.36"
              style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path692" />
+             id="path696" />
           <path
              d="m 235.86,360.32999 -2,0.66 0.5,-0.66 -0.5,-0.66999 z"
              style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="path694" />
+             id="path698" />
           <path
              d="m 235.86,360.32999 -2,0.66 0.5,-0.66 -0.5,-0.66999 z"
              style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path696" />
+             id="path700" />
           <path
              d="M 203.25999,377.17999 H 234.36"
              style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path698" />
+             id="path702" />
           <path
              d="m 235.86,377.17999 -2,0.67002 0.5,-0.67002 -0.5,-0.66998 z"
              style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="path700" />
+             id="path704" />
           <path
              d="m 235.86,377.17999 -2,0.67002 0.5,-0.67002 -0.5,-0.66998 z"
              style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path702" />
+             id="path706" />
         </g>
       </g>
     </g>
     <g
-       id="g704">
+       id="g708">
       <g
-         id="g706"
-         clip-path="url(#clipPath710)">
+         id="g710"
+         clip-path="url(#clipPath714)">
         <g
-           id="g712"
+           id="g716"
            transform="matrix(-3.033633,0,0,3.0336454,1327.6697,798.35999)">
           <path
              d="m 24.299999,39.242001 45.200001,-24 v 48.899997 l -45.099998,24 z"
              style="fill:none;stroke:#626366;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path714" />
+             id="path718" />
           <path
              d="M 1.5,25.441999 46.700001,1.5419998 69.5,15.242 24.299999,39.242001 Z"
              style="fill:none;stroke:#626366;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path716" />
+             id="path720" />
           <path
              d="M 24.299999,39.242001 24.4,88.141998 1.5,74.442001 v -49 z"
              style="fill:none;stroke:#626366;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path718" />
+             id="path722" />
           <path
              d="m 24.299999,39.200001 45.200001,-24 V 64.199997 L 24.4,88.099998 Z"
              style="fill:#898b8e;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="path720" />
+             id="path724" />
           <path
              d="M 1.5,25.5 46.700001,1.5 69.5,15.2 24.299999,39.200001 Z"
              style="fill:#bbbdbf;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="path722" />
+             id="path726" />
           <path
              d="M 24.299999,39.200001 24.4,88.100006 1.5,74.400002 V 25.5 Z"
              style="fill:#b3b5b7;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="path724" />
+             id="path728" />
           <path
              d="m 2.2,25.5 22.3,13.400002 v 49"
              style="fill:none;stroke:#dfe0df;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path726" />
+             id="path730" />
           <path
              d="M 21.299999,49.299999 4,38.900002 v -6.5 l 17.299999,10.400001 z m 0,6.200001 L 4,45.099998 v -3.7 l 17.299999,10.399997 z m 0,19.199997 L 4,64.300003 V 62.600002 L 21.299999,73 Z m 0,3.800003 L 4,68.099998 v -1.699996 l 17.299999,10.400001 z m 0,4 L 4,72.099998 v -1.699996 l 17.299999,10.400001 z"
              style="fill:#fefefe;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="path728" />
+             id="path732" />
         </g>
       </g>
     </g>
     <g
-       id="g730">
+       id="g734">
       <g
-         id="g732"
-         clip-path="url(#clipPath736)">
+         id="g736"
+         clip-path="url(#clipPath740)">
         <g
-           id="g738"
+           id="g742"
            transform="matrix(2.999831,0,0,2.999831,0.00469501,0)">
           <text
              xml:space="preserve"
              transform="translate(175.89063,152)"
              style="font-variant:normal;font-weight:bold;font-size:11px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans-Bold;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="text742"><tspan
+             id="text746"><tspan
                x="0 7.3369141 14.056152 20.775391 23.831543 31.775391 37.893066 47.673828 53.791504 58.072266"
                y="0"
-               id="tspan740">PTZ Camera</tspan></text>
+               id="tspan744">PTZ Camera</tspan></text>
         </g>
         <g
-           id="g744"
+           id="g748"
            transform="matrix(-2.999831,0,0,-2.999831,730.64349,1870.0345)">
           <path
              d="m 114.53,216.44 h 14 c 0.39781,0 0.78049,0.0761 1.14802,0.22835 0.36754,0.15224 0.69197,0.369 0.97329,0.65031 0.28129,0.2813 0.49806,0.60573 0.65029,0.97327 0.15226,0.36754 0.22838,0.75023 0.2284,1.14807 v 184 c -2e-5,0.3978 -0.0761,0.78046 -0.22838,1.14801 -0.15225,0.36756 -0.36902,0.69199 -0.65031,0.9733 -0.28132,0.28128 -0.60573,0.49802 -0.97327,0.65027 -0.36754,0.15225 -0.75023,0.22839 -1.14804,0.22842 h -14 c -0.39783,-3e-5 -0.78052,-0.0762 -1.14807,-0.22842 -0.36754,-0.15225 -0.69196,-0.36899 -0.97326,-0.65027 -0.28131,-0.28131 -0.49809,-0.60574 -0.65032,-0.9733 -0.15224,-0.36755 -0.22836,-0.75021 -0.22835,-1.14801 v -184 c -1e-5,-0.39784 0.0761,-0.78053 0.22835,-1.14807 0.15223,-0.36754 0.36901,-0.69197 0.65032,-0.97327 0.2813,-0.28131 0.60572,-0.49807 0.97327,-0.65031 0.36754,-0.15224 0.75023,-0.22835 1.14806,-0.22835 z"
              style="fill:#fff2cc;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="path746" />
+             id="path750" />
           <path
              d="m 114.53,216.44 h 14 c 0.39781,0 0.78049,0.0761 1.14802,0.22835 0.36754,0.15224 0.69197,0.369 0.97329,0.65031 0.28129,0.2813 0.49806,0.60573 0.65029,0.97327 0.15226,0.36754 0.22838,0.75023 0.2284,1.14807 v 184 c -2e-5,0.3978 -0.0761,0.78046 -0.22838,1.14801 -0.15225,0.36756 -0.36902,0.69199 -0.65031,0.9733 -0.28132,0.28128 -0.60573,0.49802 -0.97327,0.65027 -0.36754,0.15225 -0.75023,0.22839 -1.14804,0.22842 h -14 c -0.39783,-3e-5 -0.78052,-0.0762 -1.14807,-0.22842 -0.36754,-0.15225 -0.69196,-0.36899 -0.97326,-0.65027 -0.28131,-0.28131 -0.49809,-0.60574 -0.65032,-0.9733 -0.15224,-0.36755 -0.22836,-0.75021 -0.22835,-1.14801 v -184 c -1e-5,-0.39784 0.0761,-0.78053 0.22835,-1.14807 0.15223,-0.36754 0.36901,-0.69197 0.65032,-0.97327 0.2813,-0.28131 0.60572,-0.49807 0.97327,-0.65031 0.36754,-0.15224 0.75023,-0.22835 1.14806,-0.22835 z"
              style="fill:none;stroke:#d6b656;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path748" />
+             id="path752" />
         </g>
         <g
-           id="g750"
+           id="g754"
            transform="matrix(0,-2.999831,2.999831,0,-441.07172,1436.8402)">
           <text
              xml:space="preserve"
              transform="translate(117.09375,271)"
              style="font-variant:normal;font-weight:bold;font-size:11px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans-Bold;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="text754"><tspan
+             id="text758"><tspan
                x="0 7.3369141 15.280762 23.224609 31.168457 37.688965 46.245117 55.408203 58.464355 65.80127 74.357422 84.739746 92.07666"
                y="0"
-               id="tspan752">PHANTOM POWER</tspan></text>
+               id="tspan756">PHANTOM POWER</tspan></text>
         </g>
         <g
-           id="g756"
+           id="g760"
            transform="matrix(0,-2.999831,2.999831,0,563.9729,1955.8899)">
           <text
              xml:space="preserve"
              transform="translate(390.48438,230)"
              style="font-variant:normal;font-weight:normal;font-size:9px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#009900;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="text760"><tspan
+             id="text764"><tspan
                x="0 6.4995117 11.99707 17.494629 23.497559"
                y="0"
-               id="tspan758">HTTPS</tspan></text>
+               id="tspan762">HTTPS</tspan></text>
         </g>
         <g
-           id="g762"
+           id="g766"
            transform="matrix(2.999831,0,0,2.999831,0.00469501,0)">
           <text
              xml:space="preserve"
              transform="translate(62,508)"
              style="font-variant:normal;font-weight:bold;font-size:10px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans-Bold;writing-mode:lr-tb;fill:#ff8000;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="text766"><tspan
+             id="text770"><tspan
                x="0 7.2216797 13.330078 19.438477 25.546875 31.108398 36.669922 40 46.108398"
                y="0"
-               id="tspan764">Connector</tspan></text>
+               id="tspan768">Connector</tspan></text>
           <text
              xml:space="preserve"
              transform="translate(142.01562,508)"
              style="font-variant:normal;font-weight:bold;font-size:10px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans-Bold;writing-mode:lr-tb;fill:#009900;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="text770"><tspan
+             id="text774"><tspan
                x="0 6.6699219 10.561523 16.669922 20 26.108398 31.669922 37.77832"
                y="0"
-               id="tspan768">Protocol</tspan></text>
+               id="tspan772">Protocol</tspan></text>
         </g>
         <g
-           id="g772"
+           id="g776"
            transform="matrix(2.999831,0,0,2.999831,1.5046105,1.4999155)">
           <path
              d="M 60,488 H 400"
              style="fill:none;stroke:#7d7d7d;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path774" />
+             id="path778" />
           <path
              d="m 321,322 42.88,0.84"
              style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path776" />
+             id="path780" />
           <path
              d="m 370.88,322.98001 -7.07,3.35999 0.14001,-7 z"
              style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="path778" />
+             id="path782" />
           <path
              d="m 370.88,322.98001 -7.07,3.35999 0.14001,-7 z"
              style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path780" />
+             id="path784" />
         </g>
         <g
-           id="g782"
+           id="g786"
            transform="matrix(2.999831,0,0,2.999831,0.00469501,0)">
           <text
              xml:space="preserve"
              transform="translate(339.23438,288)"
              style="font-variant:normal;font-weight:normal;font-size:9px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#009900;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="text786"><tspan
+             id="text790"><tspan
                x="0 6.4995117 12.502441 19.001953 24.499512"
                y="0"
-               id="tspan784">DANTE</tspan></text>
+               id="tspan788">DANTE</tspan></text>
         </g>
         <g
-           id="g788"
+           id="g792"
            transform="matrix(2.999831,0,0,2.999831,1.5046105,1.4999155)">
           <path
              d="m 206,505.5 171.88,-1.42999"
              style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path790" />
+             id="path794" />
           <path
              d="m 384.88,504.01001 -6.97,3.56 -0.06,-7 7.02999,3.44 z"
              style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="path792" />
+             id="path796" />
           <path
              d="m 384.88,504.01001 -6.97,3.56 -0.06,-7 7.02999,3.44 z"
              style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
-             id="path794" />
+             id="path798" />
         </g>
         <g
-           id="g796"
+           id="g800"
            transform="matrix(2.999831,0,0,2.999831,0.00469501,0)">
           <path
              d="m 217,498 h 145 v 13 H 217 Z"
              style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="path798" />
+             id="path802" />
           <text
              xml:space="preserve"
              transform="translate(217,508)"
              style="font-variant:normal;font-weight:bold;font-size:11px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans-Bold;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="text802"><tspan
+             id="text806"><tspan
                x="0 7.9438477 11 15.280762 21.398438 27.516113 31.179199 34.235352 40.95459 47.673828 50.72998 57.449219 61.112305 64.168457 70.286133 77.005371 86.786133 96.566895 103.28613 110.00537 113.06152 119.1792 125.29688 128.95996 132.01611 138.73535"
                y="0"
-               id="tspan800">Direction of communication</tspan></text>
+               id="tspan804">Direction of communication</tspan></text>
           <text
              xml:space="preserve"
              transform="translate(355.64063,368)"
              style="font-variant:normal;font-weight:bold;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans-Bold;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
-             id="text806"><tspan
+             id="text810"><tspan
                x="0 8.6660156 15.339844 22.013672 25.347656 32.021484 35.355469 42.685547 50.015625 53.349609 61.353516 68.027344 72.697266 79.371094 86.044922"
                y="0"
-               id="tspan804">Decision Server</tspan></text>
+               id="tspan808">Decision Server</tspan></text>
         </g>
       </g>
     </g>
