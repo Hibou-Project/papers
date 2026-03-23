@@ -45,13 +45,9 @@
           text()[ #emph[#description] ],
         ),
         grid.cell(
-          // par()[
-          //   // #link(home_page_url)[Product Page]
-
-          // ],
           list(
             [#link(home_page_url)[Product Page]],
-            [#link(home_page_url)[ Datasheet]],
+            [#link(datasheet_url)[ Datasheet]],
           ),
         ),
       ),
