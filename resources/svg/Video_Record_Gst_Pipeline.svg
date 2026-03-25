@@ -1,0 +1,701 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg2"
+   width="825.27997"
+   height="528"
+   viewBox="0 0 825.27997 528"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs6">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath16">
+      <path
+         d="M 0,0 H 2579.9805 V 1650 H 0 Z"
+         clip-rule="evenodd"
+         id="path14" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath28">
+      <path
+         d="M 0,0 H 2579.9805 V 1650 H 0 Z"
+         clip-rule="evenodd"
+         id="path26" />
+    </clipPath>
+  </defs>
+  <g
+     id="g8"
+     transform="matrix(0.31999998,0,0,0.31999998,0,1.32e-5)">
+    <g
+       id="g10">
+      <g
+         id="g12"
+         clip-path="url(#clipPath16)">
+        <g
+           id="g18"
+           transform="scale(3.125)">
+          <path
+             d="M 0,0 H 826 V 528 H 0 Z"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path20" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g22">
+      <g
+         id="g24"
+         clip-path="url(#clipPath28)">
+        <g
+           id="g30"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(427,348)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text34"><tspan
+               x="0 9.3339844 16.007812 19.341797 26.015625 32.689453 36.023438 42.023438 45.357422 48.023438 54.697266 61.371094 68.044922 71.378906 74.712891 81.386719 88.060547 91.394531 98.068359 101.40234 107.40234 110.73633 114.73242 121.40625 128.08008 138.07617 141.41016 144.74414 151.41797 154.75195"
+               y="0"
+               id="tspan32">Outputs input data stream to a</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(427,362)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text38"><tspan
+               x="0 3.3339844 6 8.6660156 15.339844"
+               y="0"
+               id="tspan36">file.</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(642,348)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text42"><tspan
+               x="0 7.3300781 14.003906 20.677734 24.011719 34.007812 42.011719 48.685547 52.019531 55.353516 58.019531 60.685547 67.359375 70.693359 77.367188 84.041016 90.714844 97.388672 101.38477 108.05859 111.39258 118.06641 121.40039 128.07422 134.07422 137.4082 140.74219 147.41602"
+               y="0"
+               id="tspan40">The MP4 file generate by the</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(642,362)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text46"><tspan
+               x="0 6.6738281 9.3398438 16.013672 22.6875 25.353516 28.019531 34.693359 41.367188"
+               y="0"
+               id="tspan44">pipeline.</tspan></text>
+        </g>
+        <g
+           id="g48"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 475,120 h 120 v 60 H 475 Z"
+             style="fill:#f5f5f5;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path50" />
+          <path
+             d="m 475,120 h 120 v 60 H 475 Z"
+             style="fill:none;stroke:#666666;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path52" />
+        </g>
+        <g
+           id="g54"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(501.42188,154)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#333333;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text58"><tspan
+               x="0 3.9960938 7.3300781 14.003906 16.669922 19.335938 22.669922 26.003906 32.677734 36.673828 43.347656 50.021484 53.138672 56.472656 63.146484"
+               y="0"
+               id="tspan56">rtpjitterbuffer</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(447,76)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text62"><tspan
+               x="0 8.6660156 14.666016 21.339844 28.013672 31.347656 34.681641 41.355469 44.689453 51.363281 58.037109 61.154297 64.488281 71.162109 75.158203 78.492188 85.166016 91.839844 97.839844 103.83984 110.51367 113.84766 119.84766 123.18164 129.85547 135.85547 142.5293 146.52539 149.85938 153.19336 155.85938 165.85547 172.5293"
+               y="0"
+               id="tspan60">Used to buffer packets over time.</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(447,90)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text66"><tspan
+               x="0 3.3339844 6.6679688 10.001953 16.675781 22.675781 29.349609 32.015625 38.689453 44.689453 48.023438 54.697266 61.371094 67.371094 73.371094 80.044922 83.378906 86.712891 89.378906 96.052734 102.05273 108.05273 114.72656 120.72656 124.06055 130.06055 136.73438 143.4082 149.4082 152.07422 158.74805"
+               y="0"
+               id="tspan64">It avoids packet losses causing</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(447,105)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text70"><tspan
+               x="0 6.6738281 13.347656 20.021484 26.695312 32.695312 35.361328 42.035156 48.708984 52.042969 54.708984 60.708984 66.708984 73.382812 80.056641 86.056641"
+               y="0"
+               id="tspan68">depaying issues.</tspan></text>
+        </g>
+        <g
+           id="g72"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 195,150 h 40 l 31.88,0.47"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path74" />
+          <path
+             d="m 273.88,150.57001 -7.05001,3.39999 0.1,-7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path76" />
+          <path
+             d="m 273.88,150.57001 -7.05001,3.39999 0.1,-7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path78" />
+          <path
+             d="m 65,120 h 130 v 60 H 65 Z"
+             style="fill:#dae8fc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path80" />
+          <path
+             d="m 65,120 h 130 v 60 H 65 Z"
+             style="fill:none;stroke:#6c8ebf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path82" />
+        </g>
+        <g
+           id="g84"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(107.98438,154)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text88"><tspan
+               x="0 8.6660156 15.339844 18.673828 27.339844 34.013672 38.009766"
+               y="0"
+               id="tspan86">Network</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(42,90)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text92"><tspan
+               x="0 7.7871094 10.453125 17.126953 23.800781 30.474609 33.808594 36.474609 42.474609 45.808594 52.482422 56.478516 63.152344 69.826172 76.5 82.5 89.173828 95.173828 98.507812 101.8418 108.51562 115.18945 118.52344 121.85742 128.53125"
+               y="0"
+               id="tspan90">Video is broadcast on the</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(42,105)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text96"><tspan
+               x="0 6.6738281 13.347656 16.681641 25.347656 32.021484 36.017578 42.017578"
+               y="0"
+               id="tspan94">network.</tspan></text>
+        </g>
+        <g
+           id="g98"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 275,120 h 120 v 60 H 275 Z"
+             style="fill:#f8cecc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path100" />
+          <path
+             d="m 275,120 h 120 v 60 H 275 Z"
+             style="fill:none;stroke:#b85450;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path102" />
+        </g>
+        <g
+           id="g104"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(317,154)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text108"><tspan
+               x="0 3.9960938 7.3300781 13.330078 20.003906 26.003906 30"
+               y="0"
+               id="tspan106">rtspsrc</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(247,61)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text112"><tspan
+               x="0 8.0039062 10.669922 17.34375 27.339844 34.013672 40.6875 44.021484 47.355469 56.021484 58.6875 62.021484 68.695312 72.029297 78.029297 84.703125 91.376953 98.050781 104.72461 107.39062 110.05664 112.72266 116.05664 118.72266 125.39648"
+               y="0"
+               id="tspan110">Element with capabilities</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(247,76)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text116"><tspan
+               x="0 9.9960938 16.669922 20.003906 26.003906 32.677734 35.34375 42.017578 48.691406 52.025391 55.359375 62.033203 68.707031 72.041016 78.714844 85.388672 92.0625 94.728516 101.40234 104.73633 110.73633 117.41016 124.08398 128.08008 134.08008"
+               y="0"
+               id="tspan114">matching the audio source</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(247,90)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text120"><tspan
+               x="0 3.9960938 12.445312 19.775391 27.779297 34.236328 37.570312 40.904297 46.904297 53.578125 63.574219 70.248047 72.914062 79.587891 82.921875 86.917969 93.591797 96.925781 103.59961 106.93359 110.26758 116.94141 123.61523 129.61523 136.28906 142.96289 145.62891 152.30273 158.97656"
+               y="0"
+               id="tspan118">(RTSP, sample rate, encoding,</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(247,105)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text124"><tspan
+               x="0 6 12.673828 19.347656 26.021484 32.695312 39.369141 42.035156 48.035156 51.369141 54.703125 58.037109 62.033203"
+               y="0"
+               id="tspan122">channels...).</tspan></text>
+        </g>
+        <g
+           id="g126"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 395,150 h 71.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path128" />
+          <path
+             d="m 473.88,150 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path130" />
+          <path
+             d="m 473.88,150 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path132" />
+          <path
+             d="m 455,260 h 120 v 60 H 455 Z"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path134" />
+          <path
+             d="m 455,260 h 120 v 60 H 455 Z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path136" />
+        </g>
+        <g
+           id="g138"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(496.65625,294)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text142"><tspan
+               x="0 3.3339844 6 8.6660156 15.339844 21.339844 24.005859 30.679688"
+               y="0"
+               id="tspan140">filesink</tspan></text>
+        </g>
+        <g
+           id="g144"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 575,290 h 86.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path146" />
+          <path
+             d="m 668.88,290 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path148" />
+          <path
+             d="m 668.88,290 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path150" />
+          <path
+             d="m 670,260 h 120 v 60 H 670 Z"
+             style="fill:#fff2cc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path152" />
+          <path
+             d="m 670,260 h 120 v 60 H 670 Z"
+             style="fill:none;stroke:#d6b656;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path154" />
+        </g>
+        <g
+           id="g156"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(720.32813,294)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text160"><tspan
+               x="0 7.3300781 9.9960938 12.662109"
+               y="0"
+               id="tspan158">File</tspan></text>
+        </g>
+        <g
+           id="g162"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 670,120 h 120 v 60 H 670 Z"
+             style="fill:#f8cecc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path164" />
+          <path
+             d="m 670,120 h 120 v 60 H 670 Z"
+             style="fill:none;stroke:#b85450;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path166" />
+        </g>
+        <g
+           id="g168"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(700.29688,154)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text172"><tspan
+               x="0 6.6738281 13.347656 20.021484 26.695312 33.369141 40.042969 46.716797 53.390625"
+               y="0"
+               id="tspan170">h264depay</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(642,47)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text176"><tspan
+               x="0 7.3300781 14.003906 16.669922 22.669922 26.003906 32.677734 35.34375 42.017578 52.013672 58.6875 65.361328 68.695312 72.029297 78.703125 85.376953 88.710938 94.710938 98.044922 104.71875 107.38477 110.05078 113.38477 116.71875 123.39258"
+               y="0"
+               id="tspan174">This element puts all the</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(642,61)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text180"><tspan
+               x="0 3.9960938 10.669922 16.669922 23.34375 26.009766 32.009766 38.683594 45.357422 48.691406 55.365234 62.039062 65.373047 72.046875 75.380859 78.046875 84.720703 88.054688 91.388672 98.0625 104.73633 108.07031 114.07031 120.74414 124.74023 128.73633 135.41016 141.41016"
+               y="0"
+               id="tspan178">received data in the correct</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(642,76)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text184"><tspan
+               x="0 6.6738281 10.669922 17.34375 24.017578 27.351562 30.685547 34.019531 40.693359 47.367188 54.041016 57.375 64.048828 70.722656 74.056641 80.730469 87.404297 90.738281 94.072266 100.74609 107.41992 110.08594 116.08594 119.41992 122.75391 129.42773 136.10156 139.43555 146.10938 152.7832 159.45703"
+               y="0"
+               id="tspan182">order, and output only the h264</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(642,90)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text188"><tspan
+               x="0 6.6738281 13.347656 16.681641 23.355469 26.689453 30.023438 38.689453 41.355469 44.689453 51.363281 58.037109 64.710938 68.044922 71.378906 78.052734 81.386719 88.060547 94.734375 98.730469 102.06445 108.73828 112.73438 119.4082 122.74219 129.41602 135.41602 142.08984 144.75586 148.08984 151.42383 158.09766 164.77148"
+               y="0"
+               id="tspan186">data, without other protocol, and</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(642,105)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text192"><tspan
+               x="0 6 9.3339844 13.330078 20.003906 26.677734 36.673828 40.007812 46.681641 53.355469 56.689453 63.363281 66.697266 70.03125 76.705078 83.378906 86.712891 89.003906 95.003906 98.337891 105.01172 111.01172 117.68555 120.35156 127.02539 133.02539 139.02539"
+               y="0"
+               id="tspan190">stream data that's useless.</tspan></text>
+        </g>
+        <g
+           id="g194"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 595,150 h 66.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path196" />
+          <path
+             d="m 668.88,150 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path198" />
+          <path
+             d="m 668.88,150 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path200" />
+          <path
+             d="m 380,290 h 66.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path202" />
+          <path
+             d="m 453.88,290 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path204" />
+          <path
+             d="m 453.88,290 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path206" />
+          <path
+             d="m 260,260 h 120 v 60 H 260 Z"
+             style="fill:#e1d5e7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path208" />
+          <path
+             d="m 260,260 h 120 v 60 H 260 Z"
+             style="fill:none;stroke:#9673a6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path210" />
+        </g>
+        <g
+           id="g212"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(296.98438,294)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text216"><tspan
+               x="0 9.9960938 16.669922 23.34375 33.339844 40.013672"
+               y="0"
+               id="tspan214">mp4mux</tspan></text>
+        </g>
+        <g
+           id="g218"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 50,435 h 40 v 20 H 50 Z"
+             style="fill:#f5f5f5;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path220" />
+          <path
+             d="m 50,435 h 40 v 20 H 50 Z"
+             style="fill:none;stroke:#666666;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path222" />
+        </g>
+        <g
+           id="g224"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(102,449)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text228"><tspan
+               x="0 8.6660156 11.332031 15.328125 22.001953 28.001953 31.335938 34.669922 41.34375 48.017578 51.134766 54.46875 61.142578 65.138672 67.804688 74.478516 81.152344 84.486328 91.160156 93.826172 100.5 110.49609 117.16992 123.84375 127.17773"
+               y="0"
+               id="tspan226">Direct buffering elements</tspan></text>
+        </g>
+        <g
+           id="g230"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 50,490 h 40 v 20 H 50 Z"
+             style="fill:#e1d5e7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path232" />
+          <path
+             d="m 50,490 h 40 v 20 H 50 Z"
+             style="fill:none;stroke:#9673a6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path234" />
+        </g>
+        <g
+           id="g236"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(102,504)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text240"><tspan
+               x="0 7.7871094 10.453125 17.126953 23.800781 30.474609 33.808594 41.8125 45.146484 51.820312 58.494141 61.828125 68.501953 71.835938 75.169922 79.166016 85.839844 92.513672 98.513672 101.84766 108.52148 118.51758 125.19141 128.52539 131.19141 137.86523 144.53906"
+               y="0"
+               id="tspan238">Video &amp; data transfomations</tspan></text>
+        </g>
+        <g
+           id="g242"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 290,435 h 40 v 20 h -40 z"
+             style="fill:#f8cecc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path244" />
+          <path
+             d="m 290,435 h 40 v 20 h -40 z"
+             style="fill:none;stroke:#b85450;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path246" />
+        </g>
+        <g
+           id="g248"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(342,449)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text252"><tspan
+               x="0 9.9960938 16.669922 22.669922 26.003906 29.337891 32.003906 42 48.673828 55.347656 59.34375 62.677734 69.351562 76.025391 79.359375 82.693359 89.367188 92.033203 98.707031 108.70312 115.37695 122.05078 125.38477"
+               y="0"
+               id="tspan250">Most important elements</tspan></text>
+        </g>
+        <g
+           id="g254"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 290,495 h 40 v 20 h -40 z"
+             style="fill:#fff2cc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path256" />
+          <path
+             d="m 290,495 h 40 v 20 h -40 z"
+             style="fill:none;stroke:#d6b656;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path258" />
+        </g>
+        <g
+           id="g260"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(342,509)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text264"><tspan
+               x="0 7.3300781 9.9960938 16.669922 23.34375 26.009766 29.34375 36.017578 42.691406 46.025391 52.699219 56.033203 62.033203 64.699219 71.373047 77.373047"
+               y="0"
+               id="tspan262">Final data sinks</tspan></text>
+        </g>
+        <g
+           id="g266"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 530,435 h 40 v 20 h -40 z"
+             style="fill:#dae8fc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path268" />
+          <path
+             d="m 530,435 h 40 v 20 h -40 z"
+             style="fill:none;stroke:#6c8ebf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path270" />
+        </g>
+        <g
+           id="g272"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(582,449)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text276"><tspan
+               x="0 8.6660156 15.339844 18.673828 25.347656 28.681641 34.681641 41.355469 48.029297 52.025391 58.025391 64.699219"
+               y="0"
+               id="tspan274">Data sources</tspan></text>
+        </g>
+        <g
+           id="g278"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 530,495 h 40 v 20 h -40 z"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path280" />
+          <path
+             d="m 530,495 h 40 v 20 h -40 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path282" />
+        </g>
+        <g
+           id="g284"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(582,509)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text288"><tspan
+               x="0 7.3300781 9.9960938 12.662109 19.335938 23.332031 27.328125 34.001953 36.667969 43.341797 46.675781 53.349609 60.023438 63.357422 70.03125 76.705078 83.378906 87.375 94.048828 97.382812 100.04883 106.72266 113.39648"
+               y="0"
+               id="tspan286">File-related operations</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(42,347)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text292"><tspan
+               x="0 7.3300781 14.003906 20.677734 24.011719 32.677734 39.351562 46.025391 52.699219 56.033203 62.033203 68.707031 75.380859 81.380859 84.046875 87.380859 90.046875 96.046875 102.7207 106.05469 108.7207 115.39453 122.06836 125.40234 131.40234 134.73633 141.41016 144.74414 151.41797"
+               y="0"
+               id="tspan290">The H264 specification states</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(42,361)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text296"><tspan
+               x="0 6 12.673828 18.673828 22.007812 25.341797 29.337891 36.011719 46.007812 52.681641 58.681641 62.015625 68.689453 75.363281 82.037109 85.371094 88.037109 94.710938 98.044922 104.71875 108.71484 114.71484 121.38867 124.05469 127.38867 130.72266 134.71875 141.39258 151.38867 158.0625"
+               y="0"
+               id="tspan294">key frames and interval frames</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(42,376)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text300"><tspan
+               x="0 3.3339844 10.007812 16.681641 20.015625 23.349609 30.023438 34.019531 40.693359 44.027344 50.701172 56.701172 63.375 70.048828 73.382812 76.716797 83.390625 86.724609 90.720703 97.394531 103.39453 110.06836 116.74219 122.74219 126.07617 130.07227 136.74609 142.74609 146.08008 149.41406 152.74805 159.42188"
+               y="0"
+               id="tspan298">that are used to reconstruct the</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(42,390)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text304"><tspan
+               x="0 6 8.6660156 15.339844 22.013672 28.6875 32.021484 35.138672 42.46875 49.142578 51.808594 57.808594 61.142578 67.816406 70.482422 77.15625 87.152344 93.826172 100.5 103.83398 107.16797 113.8418 120.51562 123.84961 129.84961 133.18359 139.85742 142.52344 145.18945 148.52344 151.85742 158.53125"
+               y="0"
+               id="tspan302">video. This element puts all the</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(42,405)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text308"><tspan
+               x="0 3.3339844 7.3300781 14.003906 24 30.673828 36.673828 40.007812 42.673828 49.347656 52.681641 56.015625 62.689453 69.363281 72.697266 78.697266 85.371094 89.367188 93.363281 100.03711 106.03711 109.37109 112.70508 119.37891 123.375 130.04883 136.72266 140.05664"
+               y="0"
+               id="tspan306">frames in the correct order.</tspan></text>
+        </g>
+        <g
+           id="g310"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 65,260 h 120 v 60 H 65 Z"
+             style="fill:#f8cecc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path312" />
+          <path
+             d="m 65,260 h 120 v 60 H 65 Z"
+             style="fill:none;stroke:#b85450;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path314" />
+        </g>
+        <g
+           id="g316"
+           transform="matrix(2.9999113,0,0,2.9999113,0.02840909,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(96.640625,294)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text320"><tspan
+               x="0 6.6738281 13.347656 20.021484 26.695312 33.369141 40.042969 44.039062 50.039062"
+               y="0"
+               id="tspan318">h264parse</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(232,348)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text324"><tspan
+               x="0 8.0039062 14.677734 21.351562 27.351562 30.685547 34.681641 41.355469 48.029297 54.703125 57.369141 61.365234 68.039062 74.712891 78.046875 84.720703 91.394531 94.728516 101.40234 104.73633 108.07031 114.74414 118.74023 122.07422 125.4082 132.08203 138.75586 142.08984 152.08594 160.08984"
+               y="0"
+               id="tspan322">Adds required data for the MP4</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(232,362)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text328"><tspan
+               x="0 6 12.673828 19.347656 22.681641 29.355469 32.021484 38.695312 45.369141 49.365234 52.699219 56.033203 62.707031 66.703125 76.699219 83.373047 86.707031 90.041016 93.375 102.04102 108.71484 112.04883"
+               y="0"
+               id="tspan326">container format. Data</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(232,377)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text332"><tspan
+               x="0 3.3339844 6 12.673828 19.347656 22.013672 24.679688 30.679688 37.353516 40.6875 43.353516 50.027344 56.701172 60.035156 70.03125 76.705078 82.705078 86.039062 92.712891 99.386719 106.06055 112.73438 119.4082 126.08203 129.41602 136.08984 142.76367 145.42969 151.42969 154.76367 161.4375"
+               y="0"
+               id="tspan330">finalisation may happen only at</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(232,391)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text336"><tspan
+               x="0 8.0039062 15.117188 24.451172 32.455078 40.458984 48.462891 57.128906 60.462891 66.462891 69.796875 76.470703 79.804688 86.478516 93.152344"
+               y="0"
+               id="tspan334">STOPPED stated.</tspan></text>
+        </g>
+        <g
+           id="g338"
+           transform="matrix(2.9999113,0,0,2.9999113,1.5283647,1.4999556)">
+          <path
+             d="m 185,290 h 66.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path340" />
+          <path
+             d="m 258.88,290 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path342" />
+          <path
+             d="m 258.88,290 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path344" />
+          <path
+             d="m 730,180 v 40 H 125 v 31.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path346" />
+          <path
+             d="m 125,258.88 -3.5,-7 h 7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path348" />
+          <path
+             d="m 125,258.88 -3.5,-7 h 7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path350" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
