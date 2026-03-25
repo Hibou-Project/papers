@@ -1,0 +1,1349 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg2"
+   width="1214.72"
+   height="930.56"
+   viewBox="0 0 1214.72 930.56"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs6">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath16">
+      <path
+         d="M 0,0 H 3795.0195 V 2909 H 0 Z"
+         clip-rule="evenodd"
+         id="path14" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath28">
+      <path
+         d="M 0,0 H 3795.0195 V 2909 H 0 Z"
+         clip-rule="evenodd"
+         id="path26" />
+    </clipPath>
+  </defs>
+  <g
+     id="g8"
+     transform="matrix(0.31999998,0,0,0.31999998,0,1.9930666e-5)">
+    <g
+       id="g10">
+      <g
+         id="g12"
+         clip-path="url(#clipPath16)">
+        <g
+           id="g18"
+           transform="scale(3.125)">
+          <path
+             d="M 0,0 H 1214 V 931 H 0 Z"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path20" />
+        </g>
+      </g>
+    </g>
+    <g
+       id="g22">
+      <g
+         id="g24"
+         clip-path="url(#clipPath28)">
+        <g
+           id="g30"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 875,160 h 120 v 60 H 875 Z"
+             style="fill:#f5f5f5;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path32" />
+          <path
+             d="m 875,160 h 120 v 60 H 875 Z"
+             style="fill:none;stroke:#666666;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path34" />
+        </g>
+        <g
+           id="g36"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(918.3125,194)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#333333;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text40"><tspan
+               x="0 6.6738281 13.347656 20.021484 26.695312"
+               y="0"
+               id="tspan38">queue</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(847,71)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text44"><tspan
+               x="0 8.6660156 14.666016 21.339844 28.013672 31.347656 34.681641 41.355469 45.351562 48.685547 55.359375 62.033203 65.150391 68.484375 75.158203 79.154297 81.820312 88.494141 95.167969 98.501953 101.83594 104.50195 111.17578 114.50977 120.50977 127.18359 133.18359 139.85742 143.19141 146.52539 153.19922"
+               y="0"
+               id="tspan42">Used for buffering, in case the</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(847,86)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text48"><tspan
+               x="0 6.6738281 13.347656 19.347656 22.681641 26.015625 32.689453 35.355469 42.029297 52.025391 58.699219 65.373047 68.707031 72.041016 82.037109 88.710938 94.710938 98.044922 104.71875 111.39258 114.72656 118.06055 124.73438 131.4082 134.74219 141.41602 148.08984 150.75586 157.42969 160.76367 164.09766"
+               y="0"
+               id="tspan46">next element may not be able to</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(847,100)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text52"><tspan
+               x="0 6.6738281 10.669922 17.34375 23.34375 30.017578 36.017578 42.017578 45.351562 48.685547 55.359375 62.033203 65.367188 72.041016 78.714844 82.048828 88.722656 92.056641 98.730469 105.4043 108.07031 114.07031 120.07031 122.73633 128.73633 132.07031 138.74414 145.41797 152.0918 158.76562 165.43945"
+               y="0"
+               id="tspan50">process the data quickly enough</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(847,115)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text56"><tspan
+               x="0 6.6738281 10.007812 13.341797 19.341797 26.015625 36.011719 42.685547 46.019531 52.693359 59.367188 62.033203 68.707031 72.041016"
+               y="0"
+               id="tspan54">at some point.</tspan></text>
+        </g>
+        <g
+           id="g58"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 675,160 h 120 v 60 H 675 Z"
+             style="fill:#f8cecc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path60" />
+          <path
+             d="m 675,160 h 120 v 60 H 675 Z"
+             style="fill:none;stroke:#b85450;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path62" />
+        </g>
+        <g
+           id="g64"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(701.625,194)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text68"><tspan
+               x="0 3.9960938 7.3300781 14.003906 20.677734 27.351562 34.025391 40.699219 47.373047 54.046875 60.720703"
+               y="0"
+               id="tspan66">rtpL24depay</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(647,57)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text72"><tspan
+               x="0 8.6660156 15.339844 25.335938 32.009766 38.009766 44.683594 50.683594 54.017578 60.691406 67.365234 70.482422 73.816406 80.490234 84.486328 87.820312 94.494141 101.16797 107.8418 111.17578 117.84961 121.18359 127.85742 134.53125"
+               y="0"
+               id="tspan70">Removes buffer and other</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(647,71)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text76"><tspan
+               x="0 6.6738281 12.673828 16.007812 20.003906 26.677734 33.351562 40.025391 46.699219 53.373047 59.373047 62.707031 69.380859 76.054688 79.388672 86.0625 89.396484 96.070312 99.404297 102.73828 106.07227 112.74609 119.41992 122.75391 129.42773 133.42383 140.09766 143.43164 150.10547 156.10547 162.7793 165.44531"
+               y="0"
+               id="tspan74">extraneous data of the protocol,</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(647,86)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text80"><tspan
+               x="0 6.6738281 13.347656 16.681641 23.355469 30.029297 33.363281 36.029297 42.703125 49.376953 52.710938 59.384766 66.058594 68.724609 74.724609 78.058594 81.392578 88.066406 94.740234 98.074219 102.07031 108.74414 117.41016 120.74414 127.41797 134.0918 137.42578"
+               y="0"
+               id="tspan78">outputing only the raw data</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(647,100)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text84"><tspan
+               x="0 3.9960938 10.669922 13.335938 20.009766 26.683594 33.357422 36.691406 43.365234 46.699219 50.033203 56.707031 65.373047 68.707031 75.380859 78.714844 85.388672 92.0625 96.058594 99.392578 102.72656 109.40039 112.06641 118.74023 125.41406 131.41406 134.74805 140.74805 147.42188 153.42188 160.0957 163.42969 170.10352"
+               y="0"
+               id="tspan82">(along a few other things such as</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(647,115)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text88"><tspan
+               x="0 6.6738281 13.347656 20.021484 22.6875 29.361328 36.035156 39.369141 42.703125 45.369141 55.365234 62.039062 68.039062 71.373047 78.046875 88.042969 94.716797 100.7168 104.05078 107.38477 114.05859 117.39258 124.06641 130.74023 133.85742 137.19141 143.86523 147.86133 153.86133 157.85742"
+               y="0"
+               id="tspan86">adding timestamps to buffers).</tspan></text>
+        </g>
+        <g
+           id="g90"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 475,160 h 120 v 60 H 475 Z"
+             style="fill:#f5f5f5;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path92" />
+          <path
+             d="m 475,160 h 120 v 60 H 475 Z"
+             style="fill:none;stroke:#666666;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path94" />
+        </g>
+        <g
+           id="g96"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(501.42188,194)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#333333;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text100"><tspan
+               x="0 3.9960938 7.3300781 14.003906 16.669922 19.335938 22.669922 26.003906 32.677734 36.673828 43.347656 50.021484 53.138672 56.472656 63.146484"
+               y="0"
+               id="tspan98">rtpjitterbuffer</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(447,86)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text104"><tspan
+               x="0 8.6660156 14.666016 21.339844 28.013672 31.347656 34.681641 41.355469 44.689453 51.363281 58.037109 61.154297 64.488281 71.162109 75.158203 78.492188 85.166016 91.839844 97.839844 103.83984 110.51367 113.84766 119.84766 123.18164 129.85547 135.85547 142.5293 146.52539 149.85938 153.19336 155.85938 165.85547 172.5293"
+               y="0"
+               id="tspan102">Used to buffer packets over time.</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(447,100)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text108"><tspan
+               x="0 3.3339844 6.6679688 10.001953 16.675781 22.675781 29.349609 32.015625 38.689453 44.689453 48.023438 54.697266 61.371094 67.371094 73.371094 80.044922 83.378906 86.712891 89.378906 96.052734 102.05273 108.05273 114.72656 120.72656 124.06055 130.06055 136.73438 143.4082 149.4082 152.07422 158.74805"
+               y="0"
+               id="tspan106">It avoids packet losses causing</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(447,115)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text112"><tspan
+               x="0 6.6738281 13.347656 20.021484 26.695312 32.695312 35.361328 42.035156 48.708984 52.042969 54.708984 60.708984 66.708984 73.382812 80.056641 86.056641"
+               y="0"
+               id="tspan110">depaying issues.</tspan></text>
+        </g>
+        <g
+           id="g114"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 195,190 h 40 l 31.88,0.47"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path116" />
+          <path
+             d="m 273.88,190.57001 -7.05001,3.39999 0.1,-7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path118" />
+          <path
+             d="m 273.88,190.57001 -7.05001,3.39999 0.1,-7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path120" />
+          <path
+             d="m 65,160 h 130 v 60 H 65 Z"
+             style="fill:#dae8fc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path122" />
+          <path
+             d="m 65,160 h 130 v 60 H 65 Z"
+             style="fill:none;stroke:#6c8ebf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path124" />
+        </g>
+        <g
+           id="g126"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(107.98438,194)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text130"><tspan
+               x="0 8.6660156 15.339844 18.673828 27.339844 34.013672 38.009766"
+               y="0"
+               id="tspan128">Network</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(42,100)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text134"><tspan
+               x="0 8.0039062 14.677734 21.351562 24.017578 30.691406 34.025391 36.691406 42.691406 46.025391 52.699219 56.695312 63.369141 70.042969 76.716797 82.716797 89.390625 95.390625 98.724609 102.05859 108.73242 115.40625 118.74023 122.07422 128.74805"
+               y="0"
+               id="tspan132">Audio is broadcast on the</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(42,115)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text138"><tspan
+               x="0 6.6738281 13.347656 16.681641 25.347656 32.021484 36.017578 42.017578"
+               y="0"
+               id="tspan136">network.</tspan></text>
+        </g>
+        <g
+           id="g140"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 275,160 h 120 v 60 H 275 Z"
+             style="fill:#f8cecc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path142" />
+          <path
+             d="m 275,160 h 120 v 60 H 275 Z"
+             style="fill:none;stroke:#b85450;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path144" />
+        </g>
+        <g
+           id="g146"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(316.98438,194)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text150"><tspan
+               x="0 6.6738281 13.347656 20.021484 26.021484 30.017578"
+               y="0"
+               id="tspan148">udpsrc</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(247,71)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text154"><tspan
+               x="0 8.0039062 10.669922 17.34375 27.339844 34.013672 40.6875 44.021484 47.355469 56.021484 58.6875 62.021484 68.695312 72.029297 78.029297 84.703125 91.376953 98.050781 104.72461 107.39062 110.05664 112.72266 116.05664 118.72266 125.39648"
+               y="0"
+               id="tspan152">Element with capabilities</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(247,86)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text158"><tspan
+               x="0 9.9960938 16.669922 20.003906 26.003906 32.677734 35.34375 42.017578 48.691406 52.025391 55.359375 62.033203 68.707031 72.041016 78.714844 85.388672 92.0625 94.728516 101.40234 104.73633 110.73633 117.41016 124.08398 128.08008 134.08008"
+               y="0"
+               id="tspan156">matching the audio source</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(247,100)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text162"><tspan
+               x="0 3.9960938 12.445312 19.775391 27.779297 34.236328 37.570312 40.904297 46.904297 53.578125 63.574219 70.248047 72.914062 79.587891 82.921875 86.917969 93.591797 96.925781 103.59961 106.93359 110.26758 116.94141 123.61523 129.61523 136.28906 142.96289 145.62891 152.30273 158.97656"
+               y="0"
+               id="tspan160">(RTSP, sample rate, encoding,</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(247,115)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text166"><tspan
+               x="0 6 12.673828 19.347656 26.021484 32.695312 39.369141 42.035156 48.035156 51.369141 54.703125 58.037109 62.033203"
+               y="0"
+               id="tspan164">channels...).</tspan></text>
+        </g>
+        <g
+           id="g168"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 1075,160 h 120 v 60 h -120 z"
+             style="fill:#e1d5e7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path170" />
+          <path
+             d="m 1075,160 h 120 v 60 h -120 z"
+             style="fill:none;stroke:#9673a6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path172" />
+        </g>
+        <g
+           id="g174"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(1100.6406,194)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text178"><tspan
+               x="0 6.6738281 13.347656 20.021484 22.6875 29.361328 35.361328 42.035156 48.708984 54.708984 61.382812 65.378906"
+               y="0"
+               id="tspan176">audioconvert</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(1047,86)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text182"><tspan
+               x="0 8.6660156 14.666016 21.339844 28.013672 31.347656 34.681641 41.355469 45.351562 48.685547 52.681641 59.355469 63.351562 70.025391 76.699219 82.699219 89.373047 96.046875 98.712891 105.38672 112.06055 115.39453 118.72852 125.40234 132.07617 135.41016 142.08398 148.75781 155.43164 158.09766"
+               y="0"
+               id="tspan180">Used for re-encoding the audio</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(1047,100)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text186"><tspan
+               x="0 3.3339844 10.007812 13.341797 16.675781 23.349609 30.023438 33.357422 36.691406 43.365234 47.361328 57.357422 64.03125 67.365234 70.699219 79.365234 86.039062 89.373047 92.039062 98.712891 102.04688 108.7207 112.7168 119.39062 126.06445 128.73047 131.39648 137.39648 140.73047 147.4043 153.4043 160.07812 163.41211 166.07812"
+               y="0"
+               id="tspan184">to the format we internally use in</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(1047,115)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text190"><tspan
+               x="0 3.3339844 10.007812 16.681641 20.015625 26.689453 33.363281 40.037109 42.703125 45.369141 51.369141 58.042969 61.376953 64.042969 70.716797 77.390625"
+               y="0"
+               id="tspan188">the application.</tspan></text>
+        </g>
+        <g
+           id="g192"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 175,400 h 120 v 60 H 175 Z"
+             style="fill:#e1d5e7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path194" />
+          <path
+             d="m 175,400 h 120 v 60 H 175 Z"
+             style="fill:none;stroke:#9673a6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path196" />
+        </g>
+        <g
+           id="g198"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(215.65625,434)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text202"><tspan
+               x="0 6 12.673828 15.339844 22.013672 32.009766"
+               y="0"
+               id="tspan200">volume</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(147,326)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text206"><tspan
+               x="0 8.6660156 15.339844 22.013672 28.6875 35.361328 42.035156 48.035156 51.369141 54.703125 61.376953 68.050781 71.384766 77.384766 84.058594 86.724609 93.398438 103.39453 110.06836 113.40234 116.73633 123.41016"
+               y="0"
+               id="tspan204">Changes the volume, by</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(147,340)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text210"><tspan
+               x="0 9.9960938 16.669922 19.335938 22.669922 25.335938 32.009766 34.675781 40.675781 43.341797 50.015625 56.689453 60.023438 63.357422 70.03125 76.705078 80.039062 86.039062 92.712891 95.378906 102.05273 108.72656 114.72656 118.06055 121.39453 131.39062 138.06445 144.06445 147.39844 150.73242 157.40625"
+               y="0"
+               id="tspan208">multiplying the values. Must be</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(147,355)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text214"><tspan
+               x="0 8.6660156 11.332031 14.666016 21.339844 24.005859 30.679688 34.013672 37.347656 44.021484 47.355469 54.029297 57.363281 60.697266 67.371094 74.044922 77.378906 84.052734"
+               y="0"
+               id="tspan212">within [0.0, 10.0]</tspan></text>
+        </g>
+        <g
+           id="g216"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 375,400 h 120 v 60 H 375 Z"
+             style="fill:#e1d5e7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path218" />
+          <path
+             d="m 375,400 h 120 v 60 H 375 Z"
+             style="fill:none;stroke:#9673a6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path220" />
+        </g>
+        <g
+           id="g222"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(395.64063,434)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text226"><tspan
+               x="0 6.6738281 13.347656 20.021484 22.6875 29.361328 33.357422 40.03125 46.03125 52.705078 62.701172 69.375 72.041016"
+               y="0"
+               id="tspan224">audioresample</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(347,311)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text230"><tspan
+               x="0 8.6660156 15.339844 21.339844 28.013672 38.009766 44.683594 47.349609 54.023438 60.023438 63.357422 66.691406 73.365234 80.039062 83.373047 86.039062 92.712891 99.386719 106.06055 109.39453 112.72852 119.40234 126.07617 132.75 135.41602 142.08984 145.42383 148.75781 158.0918 164.76562"
+               y="0"
+               id="tspan228">Resamples the input audio. Our</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(347,326)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text234"><tspan
+               x="0 9.9960938 16.669922 23.34375 30.017578 32.683594 38.683594 42.017578 48.691406 54.691406 61.365234 64.699219 71.373047 78.046875 81.380859 87.380859 96.046875 102.04688 105.38086 112.05469 118.72852 125.40234 128.06836 134.74219 138.07617 144.75"
+               y="0"
+               id="tspan232">models use 16 kHz audio as</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(347,340)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text238"><tspan
+               x="0 2.6660156 9.3398438 16.013672 22.6875 26.021484 29.355469 32.689453 36.023438 42.697266 45.363281 51.363281 54.697266 61.371094 68.044922 74.044922 80.71875 84.714844 91.388672 97.388672 100.72266 109.38867 116.0625 119.39648 126.07031 132.74414 138.74414 145.41797 148.75195 152.08594 158.75977"
+               y="0"
+               id="tspan236">input, this ensures we have the</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(347,355)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text242"><tspan
+               x="0 3.9960938 6.6621094 13.335938 20.009766 23.34375 26.677734 33.351562 40.025391 46.699219"
+               y="0"
+               id="tspan240">right one.</tspan></text>
+        </g>
+        <g
+           id="g244"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 575,400 h 120 v 60 H 575 Z"
+             style="fill:#f8cecc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path246" />
+          <path
+             d="m 575,400 h 120 v 60 H 575 Z"
+             style="fill:none;stroke:#b85450;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path248" />
+        </g>
+        <g
+           id="g250"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(622.3125,434)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text254"><tspan
+               x="0 6 12.673828 19.347656"
+               y="0"
+               id="tspan252">caps</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(547,297)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text258"><tspan
+               x="0 8.0039062 14.677734 18.011719 24.685547 28.681641 34.681641 41.355469 47.355469 50.689453 54.023438 60.697266 67.371094 70.705078 76.705078 83.378906 90.052734 96.726562 103.40039 106.06641 108.73242 111.39844 114.73242 117.39844 124.07227 130.07227 133.40625 142.07227"
+               y="0"
+               id="tspan256">Enforces the capabilities we</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(547,311)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text262"><tspan
+               x="0 8.6660156 15.339844 22.013672 25.347656 28.681641 32.015625 35.349609 42.023438 45.357422 52.03125 58.705078 62.701172 66.035156 72.035156 78.708984 84.708984 91.382812 94.716797 102.04688 108.7207 115.39453 122.06836 130.07227 133.40625 136.74023 140.07422"
+               y="0"
+               id="tspan260">want. In our case F32LE, to</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(547,326)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text266"><tspan
+               x="0 6.6738281 9.3398438 13.335938 20.009766 26.009766 29.34375 32.009766 38.009766 41.34375 47.34375 54.017578 60.017578 63.351562 66.685547 70.019531 76.693359 83.367188 86.701172 93.375 99.375 102.70898 109.38281 115.38281 118.7168 122.05078 126.04688 132.7207 142.7168 146.05078 149.38477 156.05859"
+               y="0"
+               id="tspan264">directly cast the bytes from the</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(547,340)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text270"><tspan
+               x="0 6.6738281 9.3398438 16.013672 22.6875 25.353516 28.019531 34.693359 41.367188 44.701172 48.035156 54.708984 58.042969 61.376953 64.042969 70.716797 77.390625 80.724609 83.390625 90.064453 96.738281 100.07227 106.74609 113.41992 116.08594 122.75977 126.09375 129.42773 135.42773 142.10156 144.76758 151.44141 158.11523"
+               y="0"
+               id="tspan268">pipeline to floating point values</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(547,355)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text274"><tspan
+               x="0 8.6660156 11.332031 14.666016 21.339844 24.005859 30.679688 34.013672 37.347656 41.34375 48.017578 51.351562 58.025391 61.359375 64.693359 71.367188 74.701172 81.375 84.708984"
+               y="0"
+               id="tspan272">within [-1.0, 1.0].</tspan></text>
+        </g>
+        <g
+           id="g276"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 775,400 h 120 v 60 H 775 Z"
+             style="fill:#d5e8d4;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path278" />
+          <path
+             d="m 775,400 h 120 v 60 H 775 Z"
+             style="fill:none;stroke:#82b366;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path280" />
+        </g>
+        <g
+           id="g282"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(802.29688,434)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text286"><tspan
+               x="0 6.6738281 13.347656 16.013672 22.6875 26.021484 32.695312 36.691406 39.357422 46.03125 52.705078 58.705078"
+               y="0"
+               id="tspan284">deinterleave</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(747,326)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text290"><tspan
+               x="0 8.0039062 14.677734 21.351562 28.025391 32.021484 38.695312 42.029297 48.703125 54.703125 58.037109 61.371094 68.044922 74.71875 78.052734 84.052734 87.386719 91.382812 98.056641 104.73047 114.72656 118.06055 124.06055 130.73438 137.4082 140.74219 147.41602 150.08203 156.75586 159.42188 166.0957"
+               y="0"
+               id="tspan288">Separates the stream containing</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(747,340)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text294"><tspan
+               x="0 9.9960938 16.669922 19.335938 22.669922 25.335938 32.009766 34.675781 41.349609 44.683594 50.683594 57.357422 64.03125 70.705078 77.378906 84.052734 86.71875 92.71875 96.052734 99.386719 102.05273 108.72656 112.06055 118.73438 122.06836 128.06836 134.74219 141.41602 148.08984 152.08594 158.75977 162.09375"
+               y="0"
+               id="tspan292">multiple channels, into separate</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(747,355)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text298"><tspan
+               x="0 6 9.3339844 13.330078 20.003906 26.677734 36.673828 42.673828 46.007812 49.341797 56.015625 60.011719 63.345703 70.019531 76.693359 82.693359 89.367188 92.701172 98.701172 105.375 112.04883 118.72266 125.39648 132.07031 134.73633"
+               y="0"
+               id="tspan296">streams for each channel.</tspan></text>
+        </g>
+        <g
+           id="g300"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 975,400 h 120 v 60 H 975 Z"
+             style="fill:#d5e8d4;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path302" />
+          <path
+             d="m 975,400 h 120 v 60 H 975 Z"
+             style="fill:none;stroke:#82b366;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path304" />
+        </g>
+        <g
+           id="g306"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(994.29688,434)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text310"><tspan
+               x="0 3.3339844 10.007812 16.681641 20.015625 24.011719 30.011719 36.685547 43.359375 50.033203 56.707031 63.380859 66.046875 69.380859 77.384766"
+               y="0"
+               id="tspan308">tee (channel X)</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(947,297)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text314"><tspan
+               x="0 7.3300781 14.003906 16.669922 22.669922 26.003906 32.677734 35.34375 42.017578 52.013672 58.6875 65.361328 68.695312 72.029297 74.695312 80.695312 84.029297 90.703125 96.703125 103.37695 110.05078 113.38477 116.71875"
+               y="0"
+               id="tspan312">This element is used to</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(947,311)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text318"><tspan
+               x="0 4.2597656 10.933594 17.607422 24.28125 26.947266 29.613281 35.613281 42.287109 45.621094 52.294922 56.554688 59.888672 63.222656 69.896484 76.570312 79.904297 85.904297 89.238281 93.234375 99.908203 106.58203 116.57812 119.91211 123.24609 129.91992 133.25391 139.92773 146.60156"
+               y="0"
+               id="tspan316">&quot;duplicate&quot; the stream to any</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(947,326)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text322"><tspan
+               x="0 6.6738281 13.347656 23.34375 30.017578 36.691406 40.6875 44.021484 52.6875 59.361328 62.695312 71.361328 78.035156 84.708984 88.042969 91.376953 94.710938 105.82031 112.49414 115.82812 122.50195 128.50195 135.17578 138.50977 145.18359 151.85742"
+               y="0"
+               id="tspan320">number we want. We use one</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(947,340)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text326"><tspan
+               x="0 6.6738281 13.347656 17.34375 20.677734 26.677734 33.351562 40.025391 46.699219 53.373047 60.046875 62.712891 66.046875 72.720703 76.716797 83.390625 89.390625 96.064453 102.73828 106.07227 109.40625 112.07227 118.74609 122.08008 125.41406 132.08789"
+               y="0"
+               id="tspan324">per channel present in the</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(947,355)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text330"><tspan
+               x="0 6 12.673828 19.347656 23.34375 29.34375 36.017578 39.351562 45.351562 48.685547 52.681641 59.355469 66.029297 76.025391"
+               y="0"
+               id="tspan328">source stream.</tspan></text>
+        </g>
+        <g
+           id="g332"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 395,190 h 71.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path334" />
+          <path
+             d="m 473.88,190 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path336" />
+          <path
+             d="m 473.88,190 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path338" />
+          <path
+             d="m 595,190 h 71.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path340" />
+          <path
+             d="m 673.88,190 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path342" />
+          <path
+             d="m 673.88,190 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path344" />
+          <path
+             d="m 795,190 h 71.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path346" />
+          <path
+             d="m 873.88,190 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path348" />
+          <path
+             d="m 873.88,190 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path350" />
+          <path
+             d="m 995,190 h 71.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path352" />
+          <path
+             d="m 1073.88,190 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path354" />
+          <path
+             d="m 1073.88,190 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path356" />
+          <path
+             d="m 295,430 h 71.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path358" />
+          <path
+             d="m 373.88,430 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path360" />
+          <path
+             d="m 373.88,430 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path362" />
+          <path
+             d="m 495,430 h 71.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path364" />
+          <path
+             d="m 573.88,430 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path366" />
+          <path
+             d="m 573.88,430 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path368" />
+          <path
+             d="m 695,430 h 71.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path370" />
+          <path
+             d="m 773.88,430 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path372" />
+          <path
+             d="m 773.88,430 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path374" />
+          <path
+             d="m 895,430 h 71.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path376" />
+          <path
+             d="m 973.88,430 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path378" />
+          <path
+             d="m 973.88,430 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path380" />
+          <path
+             d="m 1135,220 v 40 H 95 v 170 h 71.88"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path382" />
+          <path
+             d="m 173.88,430 -7,3.5 v -7 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path384" />
+          <path
+             d="m 173.88,430 -7,3.5 v -7 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path386" />
+          <path
+             d="m 343,605 h 52.5 v -65 h 46.13"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path388" />
+          <path
+             d="m 446.88,540 -7,3.5 1.75,-3.5 -1.75,-3.5 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path390" />
+          <path
+             d="m 446.88,540 -7,3.5 1.75,-3.5 -1.75,-3.5 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path392" />
+          <path
+             d="m 343,635 h 52.5 v 65 h 46.13"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path394" />
+          <path
+             d="m 446.88,700 -7,3.5 1.75,-3.5 -1.75,-3.5 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path396" />
+          <path
+             d="m 446.88,700 -7,3.5 1.75,-3.5 -1.75,-3.5 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path398" />
+          <path
+             d="m 223,590 h 120 v 60 H 223 Z"
+             style="fill:#d5e8d4;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path400" />
+          <path
+             d="m 223,590 h 120 v 60 H 223 Z"
+             style="fill:none;stroke:#82b366;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path402" />
+        </g>
+        <g
+           id="g404"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(242.29688,624)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text408"><tspan
+               x="0 3.3339844 10.007812 16.681641 20.015625 24.011719 30.011719 36.685547 43.359375 50.033203 56.707031 63.380859 66.046875 69.380859 77.384766"
+               y="0"
+               id="tspan406">tee (channel X)</tspan></text>
+        </g>
+        <g
+           id="g410"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 768,700 h 73.63"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path412" />
+          <path
+             d="m 846.88,700 -7,3.5 1.75,-3.5 -1.75,-3.5 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path414" />
+          <path
+             d="m 846.88,700 -7,3.5 1.75,-3.5 -1.75,-3.5 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path416" />
+          <path
+             d="m 768,540 h 73.63"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path418" />
+          <path
+             d="m 846.88,540 -7,3.5 1.75,-3.5 -1.75,-3.5 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path420" />
+          <path
+             d="m 846.88,540 -7,3.5 1.75,-3.5 -1.75,-3.5 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path422" />
+          <path
+             d="m 568,540 h 73.63"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path424" />
+          <path
+             d="m 646.88,540 -7,3.5 1.75,-3.5 -1.75,-3.5 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path426" />
+          <path
+             d="m 646.88,540 -7,3.5 1.75,-3.5 -1.75,-3.5 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path428" />
+          <path
+             d="m 568,700 h 73.63"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path430" />
+          <path
+             d="m 646.88,700 -7,3.5 1.75,-3.5 -1.75,-3.5 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path432" />
+          <path
+             d="m 646.88,700 -7,3.5 1.75,-3.5 -1.75,-3.5 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path434" />
+          <path
+             d="m 848,670 h 120 v 60 H 848 Z"
+             style="fill:#fff2cc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path436" />
+          <path
+             d="m 848,670 h 120 v 60 H 848 Z"
+             style="fill:none;stroke:#d6b656;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path438" />
+        </g>
+        <g
+           id="g440"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(895.32813,704)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text444"><tspan
+               x="0 7.3300781 9.9960938 12.662109 19.335938"
+               y="0"
+               id="tspan442">Files</tspan></text>
+        </g>
+        <g
+           id="g446"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 648,670 h 120 v 60 H 648 Z"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path448" />
+          <path
+             d="m 648,670 h 120 v 60 H 648 Z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path450" />
+        </g>
+        <g
+           id="g452"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(691.32813,704)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text456"><tspan
+               x="0 9.9960938 16.669922 22.669922 29.34375"
+               y="0"
+               id="tspan454">muxer</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(620,758)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text460"><tspan
+               x="0 11.109375 15.105469 17.771484 21.105469 27.779297 33.779297 37.113281 43.787109 50.460938 53.794922 60.46875 63.802734 67.136719 73.810547 76.476562 79.142578 85.816406 94.482422 97.148438 103.82227 110.49609 113.83008 120.50391 123.83789 130.51172 133.17773 139.17773 145.85156 152.52539 155.85938 159.19336 161.85938 164.52539"
+               y="0"
+               id="tspan458">Writes data following a given file</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(620,772)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text464"><tspan
+               x="0 3.3339844 10.007812 14.003906 24 30.673828 34.007812 37.341797 40.675781 44.009766 50.683594 54.017578 57.351562 64.025391 70.699219 74.033203 80.707031 84.703125 91.376953 94.042969 100.7168 106.7168 110.05078 113.38477 122.05078 128.72461 132.05859 138.73242 144.73242"
+               y="0"
+               id="tspan462">format. In the project we use</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(620,787)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text468"><tspan
+               x="0 8.6660156 15.339844 21.339844 28.013672 34.6875 40.6875 44.021484 47.355469 54.029297 57.363281 63.363281 70.037109 76.037109 82.710938 86.044922 89.378906 96.052734 102.72656 106.06055 112.73438 119.4082 126.08203 128.74805 135.42188 138.75586 145.42969 151.42969 154.76367 163.42969 170.10352"
+               y="0"
+               id="tspan466">wavenc to save the audio as wav</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(620,801)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text472"><tspan
+               x="0 3.3339844 6 8.6660156 15.339844 21.339844"
+               y="0"
+               id="tspan470">files.</tspan></text>
+        </g>
+        <g
+           id="g474"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 448,670 h 120 v 60 H 448 Z"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path476" />
+          <path
+             d="m 448,670 h 120 v 60 H 448 Z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path478" />
+        </g>
+        <g
+           id="g480"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(475.3125,704)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text484"><tspan
+               x="0 6 12.673828 15.339844 18.005859 21.339844 31.335938 38.009766 44.009766 50.009766 52.675781 59.349609"
+               y="0"
+               id="tspan482">splitmuxsink</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(420,758)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text488"><tspan
+               x="0 8.0039062 14.677734 17.34375 20.009766 23.34375 29.34375 32.677734 36.011719 42.685547 49.359375 52.693359 56.689453 63.363281 72.029297 75.363281 82.037109 88.710938 95.384766 98.050781 104.72461 108.05859 110.72461 117.39844 120.73242 127.40625 130.74023 136.74023 143.41406 150.08789 156.76172 162.76172"
+               y="0"
+               id="tspan486">Splits the raw audio into chunks</tspan></text>
+        </g>
+        <g
+           id="g490"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 448,510 h 120 v 60 H 448 Z"
+             style="fill:#f5f5f5;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path492" />
+          <path
+             d="m 448,510 h 120 v 60 H 448 Z"
+             style="fill:none;stroke:#666666;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path494" />
+        </g>
+        <g
+           id="g496"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(491.3125,544)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#333333;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text500"><tspan
+               x="0 6.6738281 13.347656 20.021484 26.695312"
+               y="0"
+               id="tspan498">queue</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(420,598)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text504"><tspan
+               x="0 9.3339844 16.007812 22.681641 29.355469 36.029297 39.363281 42.029297 48.029297 51.363281 58.037109 64.037109 70.710938 77.384766 80.71875 83.384766 90.058594 93.392578 99.392578 106.06641 112.06641 118.74023 122.07422 130.74023 137.41406 140.74805 146.74805 153.42188 160.0957 166.76953 173.44336"
+               y="0"
+               id="tspan502">Queue is used in case we cannot</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(420,612)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text508"><tspan
+               x="0 6.6738281 10.669922 17.34375 23.34375 30.017578 36.017578 42.017578 45.351562 48.685547 55.359375 62.033203 65.367188 72.041016 78.714844 82.048828 88.722656 92.056641 95.390625 102.06445 108.06445 111.39844 114.73242 121.40625 128.08008 134.75391 141.42773 148.10156 154.77539 158.10938 164.7832"
+               y="0"
+               id="tspan506">process the data fast enough at</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(420,627)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text512"><tspan
+               x="0 6 12.673828 22.669922 29.34375 32.677734 39.351562 46.025391 48.691406 55.365234 58.699219"
+               y="0"
+               id="tspan510">some point.</tspan></text>
+        </g>
+        <g
+           id="g514"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 648,510 h 120 v 60 H 648 Z"
+             style="fill:#f8cecc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path516" />
+          <path
+             d="m 648,510 h 120 v 60 H 648 Z"
+             style="fill:none;stroke:#b85450;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path518" />
+        </g>
+        <g
+           id="g520"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(687.3125,544)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text524"><tspan
+               x="0 6.6738281 13.347656 20.021484 26.021484 28.6875 35.361328"
+               y="0"
+               id="tspan522">appsink</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(620,598)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text528"><tspan
+               x="0 7.3300781 14.003906 16.669922 22.669922 26.003906 32.677734 35.34375 42.017578 52.013672 58.6875 65.361328 68.695312 72.029297 78.029297 84.703125 88.699219 94.699219 101.37305 107.37305 110.70703 117.38086 123.38086 126.71484 133.38867"
+               y="0"
+               id="tspan526">This element serves as an</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(620,612)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text532"><tspan
+               x="0 2.6660156 9.3398438 12.673828 19.347656 23.34375 26.677734 33.351562 39.351562 46.025391 49.359375 56.033203 62.707031 66.041016 74.707031 81.380859 88.054688 94.728516 98.0625 107.39648 113.39648 116.73047 120.06445 126.73828 133.41211 140.08594 143.41992 146.75391 153.42773"
+               y="0"
+               id="tspan530">interface between Gst and the</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(620,627)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text536"><tspan
+               x="0 6.6738281 13.347656 20.021484 22.6875 25.353516 31.353516 38.027344 41.361328 44.027344 50.701172 57.375 60.708984 63.826172 71.15625 77.830078 81.826172 88.5 95.173828 101.84766 108.52148 111.85547 114.52148 117.85547 121.18945 124.52344 133.18945"
+               y="0"
+               id="tspan534">application. Through it, we</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(620,641)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text540"><tspan
+               x="0 3.9960938 10.669922 16.669922 23.34375 26.009766 32.009766 38.683594 42.017578 45.351562 52.025391 58.699219 62.033203 65.367188 68.033203 74.707031 81.380859 84.046875 87.380859 94.054688 100.72852 107.40234 110.06836 116.74219 120.07617 126.75 133.42383 136.54102 139.875 146.54883 150.54492 156.54492"
+               y="0"
+               id="tspan538">receive the final audio buffers.</tspan></text>
+        </g>
+        <g
+           id="g542"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 848,510 h 120 v 60 H 848 Z"
+             style="fill:#fff2cc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path544" />
+          <path
+             d="m 848,510 h 120 v 60 H 848 Z"
+             style="fill:none;stroke:#d6b656;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path546" />
+        </g>
+        <g
+           id="g548"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(862.625,544)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text552"><tspan
+               x="0 8.0039062 14.677734 21.351562 24.017578 26.683594 32.683594 39.357422 42.691406 45.357422 52.03125 58.705078 62.039062 70.705078 77.378906 84.052734"
+               y="0"
+               id="tspan550">Application Code</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(820,598)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text556"><tspan
+               x="0 3.3339844 10.007812 13.341797 16.675781 23.349609 30.023438 33.357422 41.361328 47.361328 50.695312 57.369141 64.042969 70.716797 74.050781 80.050781 86.724609 93.398438 100.07227 103.40625 106.74023 110.07422 116.74805 123.42188 126.75586 133.42969 136.0957 140.0918 146.76562 152.76562"
+               y="0"
+               id="tspan554">In the Python code, the direct</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(820,612)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text560"><tspan
+               x="0 6.6738281 13.347656 20.021484 26.695312 29.361328 36.035156 40.03125 43.365234 50.039062 53.373047 56.707031 60.041016 66.714844 73.388672 76.722656 83.396484 90.070312 96.744141 99.410156 106.08398 109.41797 116.0918 122.76562 125.88281 129.2168 135.89062 139.88672 145.88672 149.2207 151.88672"
+               y="0"
+               id="tspan558">handler of the audio buffers is</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(820,627)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text564"><tspan
+               x="0 9.3339844 15.333984 18.667969 22.664062 29.337891 36.011719 46.007812 52.681641 56.677734 64.681641 71.355469 78.029297 80.695312 87.369141 94.042969"
+               y="0"
+               id="tspan562">GstreamerEngine.</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(820,758)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text568"><tspan
+               x="0 7.3300781 14.003906 20.677734 24.011719 27.345703 30.011719 32.677734 39.351562 45.351562 48.685547 55.359375 59.355469 66.029297 69.363281 75.363281 78.697266 85.371094 89.367188 96.041016 102.71484 106.04883 108.71484 115.38867 118.72266 122.05664 128.73047"
+               y="0"
+               id="tspan566">The files are stored in the</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(820,772)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text572"><tspan
+               x="0 3.9960938 10.669922 16.669922 23.34375 27.339844 34.013672 36.679688 43.353516 50.027344 56.027344 59.361328 66.035156 68.701172 72.697266 79.371094 85.371094 88.705078 95.378906 99.375 104.48438"
+               y="0"
+               id="tspan570">recordings directory.</tspan></text>
+        </g>
+        <g
+           id="g574"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 227,489.5 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 12 v 1 h -12 z m 24,0 h 2.5 V 500 h -1 v -10 h 0.5 v 0.5 h -2 z m 2.5,22.5 v 12 h -1 v -12 z m 0,24 v 12 h -1 v -12 z m 0,24 v 12 h -1 v -12 z m 0,24 v 12 h -1 v -12 z m 0,24 v 12 h -1 v -12 z m 0,24 v 12 h -1 v -12 z m 0,24 v 12 h -1 v -12 z m 0,24 v 12 h -1 v -12 z m 0,24 v 12 h -1 v -12 z m 0,24 v 12 h -1 v -12 z m 0,24 v 12 h -1 v -12 z m 0,24 v 4.5 H 605 v -1 h 8 v 0.5 h -0.5 v -4 z m -20.5,4.5 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -12 v -1 h 12 z m -24,0 h -6.5 V 774 h 1 v 6 H 203 v -0.5 h 6 z M 202.5,762 v -12 h 1 v 12 z m 0,-24 v -12 h 1 v 12 z m 0,-24 v -12 h 1 v 12 z m 0,-24 v -12 h 1 v 12 z m 0,-24 v -12 h 1 v 12 z m 0,-24 v -12 h 1 v 12 z m 0,-24 v -12 h 1 v 12 z m 0,-24 v -12 h 1 v 12 z m 0,-24 v -12 h 1 v 12 z m 0,-24 v -12 h 1 v 12 z m 0,-24 v -12 h 1 v 12 z m 0,-24 v -8.5 H 215 v 1 H 203 V 490 h 0.5 v 8 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path576" />
+          <path
+             d="m 120,845 h 40 v 20 h -40 z"
+             style="fill:#f5f5f5;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path578" />
+          <path
+             d="m 120,845 h 40 v 20 h -40 z"
+             style="fill:none;stroke:#666666;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path580" />
+        </g>
+        <g
+           id="g582"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(172,859)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text586"><tspan
+               x="0 8.6660156 11.332031 15.328125 22.001953 28.001953 31.335938 34.669922 41.34375 48.017578 51.134766 54.46875 61.142578 65.138672 67.804688 74.478516 81.152344 84.486328 91.160156 93.826172 100.5 110.49609 117.16992 123.84375 127.17773"
+               y="0"
+               id="tspan584">Direct buffering elements</tspan></text>
+        </g>
+        <g
+           id="g588"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 120,900 h 40 v 20 h -40 z"
+             style="fill:#e1d5e7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path590" />
+          <path
+             d="m 120,900 h 40 v 20 h -40 z"
+             style="fill:none;stroke:#9673a6;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path592" />
+        </g>
+        <g
+           id="g594"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(172,914)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text598"><tspan
+               x="0 8.0039062 14.677734 21.351562 24.017578 30.691406 34.025391 42.029297 45.363281 52.037109 58.710938 62.044922 68.71875 72.052734 75.386719 79.382812 86.056641 92.730469 98.730469 102.06445 108.73828 118.73438 125.4082 128.74219 131.4082 138.08203 144.75586"
+               y="0"
+               id="tspan596">Audio &amp; data transfomations</tspan></text>
+        </g>
+        <g
+           id="g600"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 360,845 h 40 v 20 h -40 z"
+             style="fill:#f8cecc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path602" />
+          <path
+             d="m 360,845 h 40 v 20 h -40 z"
+             style="fill:none;stroke:#b85450;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path604" />
+        </g>
+        <g
+           id="g606"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(412,859)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text610"><tspan
+               x="0 9.9960938 16.669922 22.669922 26.003906 29.337891 32.003906 42 48.673828 55.347656 59.34375 62.677734 69.351562 76.025391 79.359375 82.693359 89.367188 92.033203 98.707031 108.70312 115.37695 122.05078 125.38477"
+               y="0"
+               id="tspan608">Most important elements</tspan></text>
+        </g>
+        <g
+           id="g612"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 600,845 h 40 v 20 h -40 z"
+             style="fill:#dae8fc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path614" />
+          <path
+             d="m 600,845 h 40 v 20 h -40 z"
+             style="fill:none;stroke:#6c8ebf;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path616" />
+        </g>
+        <g
+           id="g618"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(652,859)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text622"><tspan
+               x="0 8.6660156 15.339844 18.673828 25.347656 28.681641 34.681641 41.355469 48.029297 52.025391 58.025391 64.699219"
+               y="0"
+               id="tspan620">Data sources</tspan></text>
+        </g>
+        <g
+           id="g624"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 600,900 h 40 v 20 h -40 z"
+             style="fill:#fff2cc;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path626" />
+          <path
+             d="m 600,900 h 40 v 20 h -40 z"
+             style="fill:none;stroke:#d6b656;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path628" />
+        </g>
+        <g
+           id="g630"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(652,914)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text634"><tspan
+               x="0 7.3300781 9.9960938 16.669922 23.34375 26.009766 29.34375 36.017578 42.691406 46.025391 52.699219 56.033203 62.033203 64.699219 71.373047 77.373047"
+               y="0"
+               id="tspan632">Final data sinks</tspan></text>
+        </g>
+        <g
+           id="g636"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 360,900 h 40 v 20 h -40 z"
+             style="fill:#d5e8d4;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path638" />
+          <path
+             d="m 360,900 h 40 v 20 h -40 z"
+             style="fill:none;stroke:#82b366;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path640" />
+        </g>
+        <g
+           id="g642"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(412,914)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text646"><tspan
+               x="0 8.6660156 15.339844 22.013672 28.6875 35.361328 42.035156 44.701172 48.697266 54.697266 61.371094 64.037109 66.703125 70.037109 73.371094 76.037109 82.710938 89.384766 92.71875 99.392578 102.05859 108.73242 118.72852 125.40234 132.07617 135.41016"
+               y="0"
+               id="tspan644">Channel-splitting elements</tspan></text>
+        </g>
+        <g
+           id="g648"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 840,845 h 40 v 20 h -40 z"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path650" />
+          <path
+             d="m 840,845 h 40 v 20 h -40 z"
+             style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             id="path652" />
+        </g>
+        <g
+           id="g654"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(892,859)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text658"><tspan
+               x="0 7.3300781 9.9960938 12.662109 19.335938 23.332031 27.328125 34.001953 36.667969 43.341797 46.675781 53.349609 60.023438 63.357422 70.03125 76.705078 83.378906 87.375 94.048828 97.382812 100.04883 106.72266 113.39648"
+               y="0"
+               id="tspan656">File-related operations</tspan></text>
+        </g>
+        <g
+           id="g660"
+           transform="matrix(2.9999094,0,0,2.9999094,1.5182023,1.4999547)">
+          <path
+             d="m 840,899 h 40 v 20 h -40 z"
+             style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path662" />
+          <path
+             d="m 864,898.5 h 12 v 1 h -12 z m 16.5,8.5 v 12 h -1 V 907 Z M 868,919.5 h -12 v -1 h 12 z m -24,0 h -4.5 V 911 h 1 v 8 H 840 v -0.5 h 4 z m -4,-21 h 12 v 1 h -12 z"
+             style="fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="path664" />
+        </g>
+        <g
+           id="g666"
+           transform="matrix(2.9999094,0,0,2.9999094,0.01824763,0)">
+          <text
+             xml:space="preserve"
+             transform="translate(892,906)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text670"><tspan
+               x="0 8.0039062 12 18.673828 25.347656 28.681641 37.347656 44.021484 50.695312 54.691406 61.365234 64.699219 71.373047 78.046875 84.720703 88.054688 96.720703 103.39453 110.06836 112.73438 119.4082 122.74219 131.4082 138.08203 144.75586 148.08984 151.42383 154.75781"
+               y="0"
+               id="tspan668">Area where one would want to</tspan></text>
+          <text
+             xml:space="preserve"
+             transform="translate(892,921)"
+             style="font-variant:normal;font-weight:normal;font-size:12px;font-family:'Liberation Sans';-inkscape-font-specification:LiberationSans;writing-mode:lr-tb;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             id="text674"><tspan
+               x="0 6.6738281 13.347656 19.347656 25.347656 32.021484 38.021484 44.695312 48.691406 55.365234 62.039062 64.705078 70.705078 77.378906 80.712891 84.046875 90.720703 97.394531 100.72852 107.40234 110.06836 116.74219 123.41602 126.08203 128.74805 135.42188"
+               y="0"
+               id="tspan672">desynchronize the pipeline</tspan></text>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
