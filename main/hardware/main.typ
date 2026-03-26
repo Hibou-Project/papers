@@ -2,7 +2,7 @@
 
 #pagebreak()
 
-= Hardware
+= Hardware Inventory
 
 #columns(2, gutter: 20pt)[
 
