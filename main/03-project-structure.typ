@@ -66,6 +66,8 @@ algorithms.
 
 We are able to train on multiple A10 GPUs.
 
+*Link:* #link("https://jupyter.esiea.fr/")[JupyterLab on ESIEA Servers]
+
 === Wandb
 
 For our project, we integrated Weights & Biases (Wandb) as our experiment tracking and model monitoring platform.
@@ -84,18 +86,14 @@ links in a more structured way, rather than long conversation.
 
 We also use a Signal Group for more urgent matters and discussions.
 
-== Software
+=== Zotero
 
-The very first day of the project, we established an overall design of the software, as we were thinking about the
-different components that would be needed to achieve the goals of the project. Deciding what would be the different
-parts of the software, and their overall interactions, helped us efficiently split the work between the different team
-members, and have a quick start. Here is the basic design that we came up with:
+Zotero is a reference management platform that helps us organize and cite our research sources efficiently. During the
+project, we used it to store some of the research papers we read, and add notes on them. Each folder corresponds to a
+specific topic, such as audio detection, or Sound Event Localisation and Detection (SELD). This way, we can easily find
+the papers we based some of our work on, and share them with others if needed.
 
-#align(center)[
-  #image("../resources/svg/SW_Chain_Schema.svg", width: 89%)
-]
-
-#pagebreak()
+*Link:* #link("https://www.zotero.org/")[Zotero]
 
 == Hardware
 
@@ -153,3 +151,51 @@ the protocol and by using open-source python modules like: #link(
 using pyshark. We know that it's not the best solution, and we planned to add the missing feature to the community
 project to have better code and structure quality. The best of the best are still trying to find a device that supports
 open protocol to have a better support and increase the reliability of the system.
+
+== Software
+
+The very first day of the project, we established an overall design of the software, as we were thinking about the
+different components that would be needed to achieve the goals of the project. Deciding what would be the different
+parts of the software, and their overall interactions, helped us efficiently split the work between the different team
+members, and have a quick start. Here is the basic design that we came up with:
+
+#align(center)[
+  #image("../resources/svg/SW_Chain_Schema.svg", width: 100%)
+]
+
+Time after time working on the project, different components emerged, and we decided to split the software into four
+main parts, each running in its own process, and communicating with each other through ZeroMQ IPC. The different parts
+are the following:
+
+#align(center)[
+  #image("../resources/svg/SW_Modules_Schema.svg", width: 100%)
+]
+
+=== Main components
+
+==== Audio
+
+One block is dedicated to all the audio processing, from the acquisition to the detection and angle estimation. It runs
+the AI inference, as well as some strategies to determine in which direction the drone(s) is/are located. This is then
+sent through IPC to let the decision module perform the desired action.
+
+==== Vision
+
+Following the same logic as for the audio component, the vision block is responsible for all the video processing, from
+the acquisition to the detection and angle. Its information is sent through IPC to the decision module, which can then
+decide what to do with it. Once the audio component detects a drone in the area, the vision component can be used to get
+more information about it, and saves the video for later inspections if needed.
+
+==== Decision Making
+
+The decision module is the core of the software, as it is responsible for taking the decisions based on the information
+received from the audio and vision components. It also handles commands that the user requests through the client, so
+that it can override some decisions if needed, or perform some actions on demand. For instance, the user can ask the
+system to record the video even if the audio component did not detect any drone, or to move the camera to a specific
+angle, etc.
+
+==== Client
+
+The client component is a web server that provides a user interface to interact with the system. It allows the user to
+see the status of the system, get real-time feedback on the detections and angles, and send commands to the decision
+module.
