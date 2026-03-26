@@ -240,18 +240,18 @@ prepare the data in a way that best supports the detection task.
 
 === Selecting the Right Model and Training Approach
 
-YOLOv11 offers five model sizes, each representing a different trade-off between speed and accuracy.
+YOLO offers five model sizes, each representing a different trade-off between speed and accuracy.
 
 #figure(
   table(
-    columns: 4,
+    columns: 3,
     align: left,
-    table.header([Size], [Model Name], [Description], [Ideal Use Case]),
-    [nano], [yoloXXn], [Smallest, fastest, lowest accuracy], [Resource-constrained devices, high FPS requirements],
-    [small], [yoloXXs], [Good balance for most use cases], [Laptops, edge devices with moderate compute],
-    [medium], [yoloXXm], [Better accuracy, moderate speed], [Desktop systems, accuracy-focused applications],
-    [large], [yoloXXl], [High accuracy, lower speed], [High-end systems, accuracy-critical applications],
-    [extra], [yoloXXx], [Maximum accuracy, slowest], [Server/workstation deployment, offline processing],
+    table.header([Size], [Description], [Ideal Use Case]),
+    [nano], [Smallest, fastest, lowest accuracy], [Resource-constrained devices, high FPS requirements],
+    [small], [Good balance for most use cases], [Laptops, edge devices with moderate compute],
+    [medium], [Better accuracy, moderate speed], [Desktop systems, accuracy-focused applications],
+    [large], [High accuracy, lower speed], [High-end systems, accuracy-critical applications],
+    [extra], [Maximum accuracy, slowest], [Server/workstation deployment, offline processing],
   ),
   caption: "Source: "
     + link("https://deepwiki.com/niconielsen32/YOLO-3D/4.2-model-size-selection")[Model Size Selection],
