@@ -17,7 +17,7 @@ After study and code rewrites from scratch, we successfully recreated the main s
 comprehensive modernisation aiming to enhance reliability and introduce new features and a working AI Audio/Vision
 detection. \
 For the 2025-2026 academic year, our team consists of three dedicated engineers: Nicolas BADIN, Adrien DERACHE, and
-Pierre GOUBAUD.
+Pierre GOUBAUD, and Timothé DURAND who joined our team during the second semester.
 
 
 == Motivation and goal
