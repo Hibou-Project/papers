@@ -59,16 +59,14 @@ The response of the microphones is the following, as per the datasheet:
 ]
 
 The microphones are connected via XLR to the Yamaha Yamaha-TIO1608-D, which performs the analog-digital conversion, and
-then broadcasts the audio stream over ethernet. We use the AES67 protocol to acquire the audio stream, which is a
-standard for high-performance audio-over-IP networks, not the proprietary Dante protocol for ease of use. Due to the use
-of the AES67 protocol, we are limited to a maximum sampling rate of 96 kHz. It can also provide Phantom Power on-demand,
-and has a total of 16 input channels.
+then broadcasts the audio stream over ethernet using AE67 or Dante protocols. It can also provide Phantom Power
+on-demand, and has a total of 16 input channels.
 
 #align(center)[
   #image("../resources/img/tio1608-d.webp", width: 50%)
 ]
 
-The 
+We set the gain of the microphones to 25 dB, and we enable Phantom Power, which is required for the microphones to work.
 
 == Software
 
@@ -97,11 +95,41 @@ detected it or not, with this pipeline:
   #image("../resources/svg/Audio_Replay_Gst_Pipeline.svg", width: 100%)
 ]
 
+To receive and setup the audio system, we use different protocols, each with its own purpose:
+*Dante Protocol:*
+#link("https://en.wikipedia.org/wiki/Dante_(networking)")[Dante protocol] allows the delivery of uncompressed,
+multi-channel, low-latency digital audio over a standard Ethernet network using Layer 3 IP packets. The maximum sample
+rate it can transport is 192 kHz. Today the protocol is maintained by Audinate Pty. Ltd.. The Dante protocol is probably
+a great protocol for professionals, but things are getting so much harder for custom usage since it's a proprietary one.
+Using this protocol is not an easy task, especially on Linux, which has no official support from any major audio
+software brands. There are some open-source projects that try to reverse-engineer the protocol, but they are not very
+mature. In the project, we used
+#link("https://github.com/chris-ritsen/network-audio-controller")[network-audio-controller] for auto-discovery of the
+devices (the use is limited to the discovery using mDNS). A more advanced library is 
+#link("https://github.com/teodly/inferno")[inferno], but that is no used in the project.
+
+*Yamaha Remote Control Protocol (RCP):*
+This protocol is open standard, and is simple to use, it is text-based. Commands and queries are sent to the device
+which replies to the message. It can be used for controlling the device, and discover its state and capabilities. We use
+it to set the stream protocol, setup Phantom Power, and audio gains.
+
+*AES67 protocol:*
+For the audio streaming, we use AE67. AES67 is an open standard for audio-over-IP and audio-over-Ethernet
+interoperability. It provides a common set of rules and guidelines for the transport of audio over IP networks, allowing
+different devices and systems to communicate with each other seamlessly. It can transport audio with a maximum sample
+rate of 96 kHz. As it is an open standard, a lot of devices support it out of the box.
+
+In the current state of the project, the Dante protocol is used for autodiscovery, Yamaha RCP is used for controlling
+the device, and AES67 is used for the audio streaming.
+
 === Video pipelines
 
 The video acquisition pipeline is used to get the video stream from the camera for the only purpose of processing it for
-the detection and tracking. The obtained data is a whole RGB frame each time a buffer is obtained application-side.
-It is as follows:
+the detection and tracking. The obtained data is a whole RGB frame each time a buffer is obtained application-side. The
+currently used camera offers different video streams, with different resolutions and frame rates. The one we use for the
+processing is the channel 1, which has a low resolution (640×480) and frame rate (30 fps). The stream is broadcast
+in RTSP, and encoded in H.264. The pipeline is responsible for receiving the stream, decoding it, and giving us the raw
+frames. It is as follows:
 
 #align(center)[
   #image("../resources/svg/Video_Gst_Pipeline.svg", width: 100%)
@@ -110,6 +138,7 @@ It is as follows:
 To save the video, we use a separate pipeline that processes only the save, and nothing more. It is relatively simple,
 because the stream is already encoded with the right format, meaning that we just need to re-order the received data to
 save it in a media container format (i.e.: MP4). The video is recorded to a file when we detect a drone.
+
 #align(center)[
   #image("../resources/svg/Video_Record_Gst_Pipeline.svg", width: 100%)
 ]

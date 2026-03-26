@@ -119,39 +119,6 @@ The digital data is then sent to the decision server by using the open AES67 pro
 that tells if a drone has been detected, as explained earlier above. Once an angle has been estimated by the software
 part, the decision server sends an HTTPS/POST request to the PTZ camera by using traditional network wires.
 
-The client has not been implemented yet but allows the user to have a global view of the system and get real-time
-feedback. The communication might be under HTTPS.
-
-*More details about DANTE protocol:*
-
-#link("https://en.wikipedia.org/wiki/Dante_(networking)")[Dante protocol] allows the delivery of uncompressed,
-multi-channel, low-latency digital audio over a standard Ethernet network using Layer 3 IP packets. Today the protocol
-is maintained by the Audinate company.
-
-The Dante protocol is probably a great protocol for professionals, but things are getting so much harder for custom
-usage since it's a proprietary one. Using this protocol is not an easy task, especially on Linux, which has no official
-support.
-
-Why do we keep this protocol? We have tried to get rid of it unsuccessfully. As far as we know, there is no audio
-receiver that matches our needs that supports full open protocol.
-
-What is the usage of the Dante protocol? The Yamaha Tio1608-D is a great device with many possibilities already
-built-in, such as phantom power, amplification, etc. All those features are remotely manageable by using the Dante
-Controller software (only on Windows). For instance, we can select on which inputs we want the phantom power on and the
-amplification level we want.
-
-In the end, what is the best solution? For now, there is no perfect solution. We managed to fit our need by reversing
-the protocol and by using open-source python modules like: #link(
-  "https://github.com/chris-ritsen/network-audio-controller",
-)[
-  network-audio-controller
-] or #link("https://github.com/teodly/inferno")[
-  inferno
-]. Those tools covered almost all our needs. For the auto-discovery feature, we still need to implement our solution
-using pyshark. We know that it's not the best solution, and we planned to add the missing feature to the community
-project to have better code and structure quality. The best of the best are still trying to find a device that supports
-open protocol to have a better support and increase the reliability of the system.
-
 == Software
 
 The very first day of the project, we established an overall design of the software, as we were thinking about the
