@@ -161,8 +161,8 @@ that it can override some decisions if needed, or perform some actions on demand
 system to record the video even if the audio component did not detect any drone, or to move the camera to a specific
 angle, etc.
 
-==== Client
+==== Interface
 
-The client component is a web server that provides a user interface to interact with the system. It allows the user to
-see the status of the system, get real-time feedback on the detections and angles, and send commands to the decision
-module.
+The interface (client) component is a web server that provides a user interface to interact with the system. It allows
+the user to see the status of the system, get real-time feedback on the detections and angles, and send commands to the
+decision module.
