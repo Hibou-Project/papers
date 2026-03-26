@@ -82,14 +82,14 @@ designed to provide the data directly fit for these uses.
 The audio acquisition pipeline serve two purposes in our project: the first is obviously to perform the detection and
 angle estimation, but the second is to save the audio for later use, but in the same format as our AI would have
 received it, so that we can check the audios and the model later if required. Its purpose is solely for "debugging".
-The obtained data is float 32, in low endian.
+The obtained data is float 32, in low endian. We use the following pipeline for every device:
 
 #align(center)[
   #image("../resources/svg/Audio_Gst_Pipeline.svg", width: 100%)
 ]
 
 In case we need to investigate a specific audio, we can easily find it in the storage, and check if the model would have
-detected it or not, with this pipeline:
+detected it or not, with this pipeline (one per channel):
 
 #align(center)[
   #image("../resources/svg/Audio_Replay_Gst_Pipeline.svg", width: 100%)
