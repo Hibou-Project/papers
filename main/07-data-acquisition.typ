@@ -39,7 +39,7 @@ The hardware that has been used for the audio acquisition is a set of parabolas 
 model is Mono EVO, from Hi-Sound, and the microphones bundled with it are the AOM-5024.
 
 #align(center)[
-  #image("../resources/img/tio1608-d.webp", width: 50%)
+  #image("../resources/img/Hi-Sound-MONO-EVO2.png", width: 30%)
 ]
 
 #table(
