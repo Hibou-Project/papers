@@ -36,6 +36,7 @@
 #include "/main/04-work-status.typ"
 #include "/main/05-computer-vision.typ"
 #include "/main/06-audio-ai.typ"
+#include "/main/07-data-acquisition.typ"
 #include "/main/hardware/main.typ"
 #include "/main/members/01-Nicolas-Badin.typ"
 #include "/main/members/02-Adrien-Derache.typ"
