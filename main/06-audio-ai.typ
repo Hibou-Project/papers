@@ -4,10 +4,23 @@
 
 #show table.cell.where(y: 0): strong
 #set table(
-  stroke: (x, y) => if y == 0 {
-    (bottom: 0.7pt + black)
-  },
+  stroke: 0.1em,
+  gutter: 0em,
+  fill: (x, y) => if x == 0 or y == 0 { white },
+  inset: (right: 1.5em),
 )
+
+#show table.cell: it => {
+  if it.x < 2 and it.y == 0 {
+    strong(it)
+  } else if it.body == [] {
+    // Replace empty cells with 'N/A'
+    pad(..it.inset)[_N/A_]
+  } else {
+    it
+  }
+}
+
 
 = Drones Detection with Audio AI
 
@@ -73,24 +86,6 @@ more data, so we need to use datasets of drone sounds made from other people.
 
 As previously stated, a part of the dataset was recorded during the different phases of the project. Here are the other
 sources of data that we used:
-
-#set table(
-  stroke: 0.1em,
-  gutter: 0em,
-  fill: (x, y) => if x == 0 or y == 0 { white },
-  inset: (right: 1.5em),
-)
-
-#show table.cell: it => {
-  if it.x < 2 and it.y == 0 {
-    strong(it)
-  } else if it.body == [] {
-    // Replace empty cells with 'N/A'
-    pad(..it.inset)[_N/A_]
-  } else {
-    it
-  }
-}
 
 #table(
   columns: (1.5fr, 0.5fr, 2fr),
