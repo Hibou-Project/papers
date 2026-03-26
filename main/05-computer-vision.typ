@@ -207,15 +207,38 @@ prepare the data in a way that best supports the detection task.
   ],
 )
 
+
+
+
+#columns(2, gutter: 10pt)[
+
+  The bar plot shows that applying image preprocessing filters prior to inference does not lead to significant
+  performance differences overall. An exception is the Canny filter, which yields notably poorer results. However, this
+  degradation may be due to a bad threshold settings; improved performance could potentially be achieved with
+  better-tuned or automatically selected thresholds. Additionally, no meaningful difference is observed between RGB and
+  grayscale images. Given this, grayscale is preferred for the night vision use case.
+
+  #colbreak()
+
+  #lq.diagram(
+    title: [Image pre-process compared],
+    ylabel: [map50_95],
+    xlabel: [Image Type],
+    xaxis: (
+      ticks: ("RGB", "Gray", "Sobel", "Canny").enumerate(),
+      subticks: none,
+    ),
+    ylim: (0.6, 1),
+    lq.bar(
+      range(4),
+      (0.82, 0.80, 0.8, 0.3),
+    ),
+  )
+]
+
 == Model Strategy
 
 === Selecting the Right Model and Training Approach
-
-Once we hase defined our project's goals let's choose our model selection strategy.
-
-We can ever choose training from scratch or transfert learning.
-
-Yolo 1,23,3
 
 YOLOv11 offers five model sizes, each representing a different trade-off between speed and accuracy.
 
@@ -235,24 +258,33 @@ YOLOv11 offers five model sizes, each representing a different trade-off between
 )
 
 As mentioned earlier, our goal is to run the AI on low-cost hardware. Therefore, we have excluded larger and more
-computationally intensive models, focusing instead on nano, small, and medium variants.
-
+computationally intensive models, focusing instead on nano, small, and medium variants. At this stage, no decision has
+been made regarding the target hardware for deploying the model. Consequently, no benchmark (inference time) comparisons
+between different model sizes have been done.
 
 == PTZ Camera Control
 
 === System Overview
 
-Before diving into technical details and AI strategy let's get a look at our current tracking pipeline.
+Before we get diving into technical details and AI strategy let's have a warm at the global decision pipeline for
+computer vision.
 
 #image("/resources/img/computer_vision/process.png")
 
-First we retreive videos frames from the PTZ camera, we apply image tranformation, like sobel, graysacle, canny filter,
-image croping. Once it's done we send it for Yolo processing. IBVS algorrithm. then camera motion.
+First, video frames are captured from the PTZ camera. These frames then undergo a series of image preprocessing steps,
+including transformations such as Sobel filtering, grayscale conversion, Canny edge detection, and image cropping.
 
-The overall process:
+Once preprocessing is complete, the frames are passed to the YOLO model for object detection. The detected features are
+then used by the IBVS (Image-Based Visual Servoing) algorithm to compute the required control signals, which ultimately
+drive the camera motion.
 
-=== Control Strategy
-IBVS
+=== Vision Control
+The aim of all vision-based control schemes is to minimize an error.
+
+*PID*
+
+*IBVS*
+
 
 === Simulation with Unity
 
@@ -264,8 +296,10 @@ We used Unity to reproduce the camera behavior. As shown in the graph below, the
 motion of the real camera. It is important to note that the cameras are controlled using velocity rather than absolute
 angles, which means there is no strict time synchronization between the two systems!
 
-#image("../resources/img/computer_vision/DS_2DY9250IAX_A.png")
-
+#figure(
+  image("../resources/img/computer_vision/DS_2DY9250IAX_A.png"),
+  caption: "Virtual Camera vs Real",
+)
 
 === Communication Protocol
 
