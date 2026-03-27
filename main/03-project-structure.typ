@@ -173,14 +173,13 @@ part, the decision server sends an HTTPS/POST request to the PTZ camera by using
     datasheet_url: "https://www.hikvision.com/content/dam/hikvision/products/S000000001/S000000002/S000000011/S000000013/OFR000059/M000005882/Data_Sheet/Datasheet-of-DS-2DY9250IAX-A-D_20190816.pdf",
     img_path: "../../resources/img/PTZ.png",
   )[
-    The DS-2DY9250IAX-A is a high-performance PTZ camera capable of **50× optical zoom** without any loss in image
-    quality. It offers **continuous 360° rotation** and supports a variety of advanced image processing features,
-    including **Wide Dynamic Range (WDR)** and **optical defog**.
+    The DS-2DY9250IAX-A is a high-performance PTZ camera capable of 50x optical zoom without any loss in image quality.
+    It offers continuous 360° rotation and supports a variety of advanced image processing features, including Wide
+    Dynamic Range (WDR) and optical defog.
 
-    For low-light conditions, the camera is equipped with built-in **illumination**, allowing it to remain fully
-    operational over distances of up to **1 km**. It also supports the **OVINF protocol**, enabling control through an
-    open and standardized interface. The camera transmits its output via **Ethernet**, facilitating easy network
-    integration.
+    For low-light conditions, the camera is equipped with built-in illumination, allowing it to remain fully operational
+    over distances of up to 1 km. It also supports the OVINF protocol, enabling control through an open and standardized
+    interface. The camera transmits its output via Ethernet, facilitating easy network integration.
   ]
 ]
 
