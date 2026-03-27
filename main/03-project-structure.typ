@@ -129,9 +129,10 @@ part, the decision server sends an HTTPS/POST request to the PTZ camera by using
     transmitted over the network using RTP/AES67 protocols.
 
     The device also includes additional processing capabilities such as a high-pass filter (HPF) and configurable audio
-    gain, both of which can be controlled programmatically. While the receiver is originally managed by the R-Remote and
-    Dante Controller software (available only on Windows), it has been fully adapted for Linux use within the scope of
-    thisproject.
+    gain, both of which can be controlled programmatically. While the receiver is originally managed by the #link(
+      "https://fr.yamaha.com/fr/support/updates/r-remote-win.html",
+    )[R-Remote] and Dante Controller software (available only on Windows), it has been fully adapted for Linux use
+    within the scope of thisproject.
 
   ]
 
