@@ -33,50 +33,67 @@ determining the angle of arrival (AoA) of the sound source. It may also apply sm
 input data before outputting the final AoA estimation. The strategy class can be implemented in various ways. The
 different strategies that have been implemented are explained below.
 
-*Power:* \
+#box(
+)[
 
+*Power:* \
 The first implementation to determine the angle of arrival was the use of the sound level of the different channels.
 The audio buffer is divided into 50 equal time slices, and for each slice the RMS (root mean square) energy is computed
 per microphone. These RMS values are normalized to sum to 1, then used to compute a weighted vector sum over the known
 2D orientations of the microphones. The angle of that resultant vector gives the estimated AoA for the slice. All 50
 per-slice angles and their magnitudes are then aggregated using a weighted circular mean as the final measured angle. \
+]
+
+#box(
+)[
 
 *GCC-PHAT:* \
-
 The Generalized Cross-Correlation with Phase Transform (GCC-PHAT) strategy estimates the angle of arrival by computing
 the Time Difference of Arrival (TDOA) between microphone pairs using cross-correlation in the frequency domain. Each
 microphone signal is cross-correlated with a reference microphone signal (mic 0), with phase transform (PHAT) whitening
 applied to sharpen the peak and improve robustness to reverberation. The TDOA for each pair is identified as the lag at
 the peak of the GCC-PHAT function. \
+]
+
+#box(
+)[
 
 *TDOA:* \
-
 The TDOA strategy converts the time delay between a pair of microphones into a physical angle. Using the standard
 far-field model, the angle θ is derived from sin(θ) = (c · τ) / d, where c is the speed of sound (343 m/s), τ is
 the measured time delay in seconds, and d is the spacing between microphones. The result is clipped to the valid arcsin
 domain before conversion to degrees. This implementation uses pyroomacoustics' tdoa function with PHAT weighting and
 only considers the first two microphones, treating mic 0 as the reference. \
+]
+
+#box(
+)[
 
 *MUSIC:* \
-
 The Multiple Signal Classification (MUSIC) strategy uses the NormMUSIC algorithm from pyroomacoustics to estimate the
 AoA. The audio signals from all microphones are transformed into the frequency domain via STFT. A windowed subset of
 frames around the central frame is passed to the NormMUSIC algorithm, which performs eigen decomposition of the spatial
 covariance matrix to separate the signal subspace from the noise subspace. The number of sources searched is determined
 dynamically by the count of microphones reporting a positive drone inference. The estimated azimuths are returned in
 degrees. \
+]
+
+#box(
+)[
 
 *Wrapped Alpha-Beta Filter:* \
-
 The alpha-beta filter is a lightweight, Kalman-inspired tracker for the measured angle. It maintains a state consisting
 of an estimated angle and an estimated angular velocity. At each step it predicts the next angle using the velocity,
 then corrects both the angle and velocity using the residual between the prediction and the new measurement. Angular
 wrap-around is handled by computing differences modulo 360° and keeping the result in the [−180°, 180°] range. Tunable
 parameters alpha (measurement trust, set to 0.65) and beta (velocity correction gain, set to 0.25) control the
 trade-off between responsiveness and smoothness. \
+]
+
+#box(
+)[
 
 *Unscented Wrapped Kalman Filter:* \
-
 The UKF strategy replaces the alpha-beta filter with a more principled Bayesian estimator. The state is a scalar angle
 (in degrees), and both the process model (constant bearing, random walk) and the observation model are applied via the
 Merwe scaled sigma-point transform to correctly propagate uncertainty through the circular geometry. All mean
@@ -84,9 +101,12 @@ computations use circular averaging via arctan2, and all differences are wrapped
 discontinuities. The Joseph-form covariance update is used for numerical stability, with an eigen value clamp as a
 fallback. Process noise q_angle (2°) and measurement noise r_angle (20°) are the primary tuning parameters. The per-call
 weighted circular mean of the 50-slice power estimates is fed as the measurement. \
+]
+
+#box(
+)[
 
 *Particle Filter:* \
-
 The particle filter strategy replaces the UKF with a Monte Carlo estimator using 500 particles. Each particle represents
 a hypothesis for the current bearing. At each step, a random walk process noise (std = 2°) is applied to all particles
 during the prediction step. The update step weights each particle by a Gaussian likelihood computed from its wrapped
@@ -94,9 +114,12 @@ angular distance to the new measurement, then performs systematic resampling to 
 probable bearing. The final estimate is the circular mean of the resampled particle set. The circular standard deviation
 of the 50-slice power measurements is used dynamically as the measurement noise standard deviation, allowing the filter
 to automatically trust measurements less when the power spread across microphones is ambiguous. \
+]
+
+#box(
+)[
 
 *SRP-PHAT with Ambiguity Resolution:* \
-
 The Steered Response Power with Phase Transform (SRP-PHAT) strategy uses pyroomacoustics' SRP beamformer to scan a grid
 of candidate directions and select the one maximising the steered response power. The microphone signals are first
 transformed via STFT, and frequency bins 20–70 are passed to the source location method of SRP. Since SRP can suffer
@@ -105,6 +128,7 @@ two candidate angles (the raw estimate and its 180° mirror) against the orienta
 RMS energy: the candidate closest to that microphone's facing direction is selected. The resolved angle is then appended
 to a history buffer and the final output is the circular mean over the full history, providing progressive smoothing as
 more frames are accumulated. \
+]
 
 === A quick comparison
 
