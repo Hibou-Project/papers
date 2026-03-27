@@ -129,9 +129,10 @@ part, the decision server sends an HTTPS/POST request to the PTZ camera by using
     transmitted over the network using RTP/AES67 protocols.
 
     The device also includes additional processing capabilities such as a high-pass filter (HPF) and configurable audio
-    gain, both of which can be controlled programmatically. While the receiver is originally managed by the R-Remote and
-    Dante Controller software (available only on Windows), it has been fully adapted for Linux use within the scope of
-    thisproject.
+    gain, both of which can be controlled programmatically. While the receiver is originally managed by the #link(
+      "https://fr.yamaha.com/fr/support/updates/r-remote-win.html",
+    )[R-Remote] and Dante Controller software (available only on Windows), it has been fully adapted for Linux use
+    within the scope of thisproject.
 
   ]
 
@@ -172,35 +173,39 @@ part, the decision server sends an HTTPS/POST request to the PTZ camera by using
     datasheet_url: "https://www.hikvision.com/content/dam/hikvision/products/S000000001/S000000002/S000000011/S000000013/OFR000059/M000005882/Data_Sheet/Datasheet-of-DS-2DY9250IAX-A-D_20190816.pdf",
     img_path: "../../resources/img/PTZ.png",
   )[
-    The DS-2DY9250IAX-A is a high-performance PTZ camera capable of **50× optical zoom** without any loss in image
-    quality. It offers **continuous 360° rotation** and supports a variety of advanced image processing features,
-    including **Wide Dynamic Range (WDR)** and **optical defog**.
+    The DS-2DY9250IAX-A is a high-performance PTZ camera capable of 50x optical zoom without any loss in image quality.
+    It offers continuous 360° rotation and supports a variety of advanced image processing features, including Wide
+    Dynamic Range (WDR) and optical defog.
 
-    For low-light conditions, the camera is equipped with built-in **illumination**, allowing it to remain fully
-    operational over distances of up to **1 km**. It also supports the **OVINF protocol**, enabling control through an
-    open and standardized interface. The camera transmits its output via **Ethernet**, facilitating easy network
-    integration.
+    For low-light conditions, the camera is equipped with built-in illumination, allowing it to remain fully operational
+    over distances of up to 1 km. It also supports the OVINF protocol, enabling control through an open and standardized
+    interface. The camera transmits its output via Ethernet, facilitating easy network integration.
   ]
 ]
 
 
 == Software
 
-The very first day of the project, we established an overall design of the software, as we were thinking about the
-different components that would be needed to achieve the goals of the project. Deciding what would be the different
-parts of the software, and their overall interactions, helped us efficiently split the work between the different team
-members, and have a quick start. Here is the basic design that we came up with:
+#box()[
 
-#align(center)[
-  #image("../resources/svg/SW_Chain_Schema.svg", width: 100%)
+  The very first day of the project, we established an overall design of the software, as we were thinking about the
+  different components that would be needed to achieve the goals of the project. Deciding what would be the different
+  parts of the software, and their overall interactions, helped us efficiently split the work between the different team
+  members, and have a quick start. Here is the basic design that we came up with:
+
+  #align(center)[
+    #image("../resources/svg/SW_Chain_Schema.svg", width: 100%)
+  ]
 ]
 
-Time after time working on the project, different components emerged, and we decided to split the software into four
-main parts, each running in its own process, and communicating with each other through ZeroMQ IPC. The different parts
-are the following:
+#box()[
+  Time after time working on the project, different components emerged, and we decided to split the software into four
+  main parts, each running in its own process, and communicating with each other through ZeroMQ IPC. The different parts
+  are the following:
 
-#align(center)[
-  #image("../resources/svg/SW_Modules_Schema.svg", width: 100%)
+  #align(center)[
+    #image("../resources/svg/SW_Modules_Schema.svg", width: 100%)
+  ]
 ]
 
 === Main components
