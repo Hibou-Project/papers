@@ -186,6 +186,9 @@ part, the decision server sends an HTTPS/POST request to the PTZ camera by using
 
 == Software
 
+#box(
+)[
+
 The very first day of the project, we established an overall design of the software, as we were thinking about the
 different components that would be needed to achieve the goals of the project. Deciding what would be the different
 parts of the software, and their overall interactions, helped us efficiently split the work between the different team
@@ -194,13 +197,17 @@ members, and have a quick start. Here is the basic design that we came up with:
 #align(center)[
   #image("../resources/svg/SW_Chain_Schema.svg", width: 100%)
 ]
+]
 
+#box(
+)[
 Time after time working on the project, different components emerged, and we decided to split the software into four
 main parts, each running in its own process, and communicating with each other through ZeroMQ IPC. The different parts
 are the following:
 
 #align(center)[
   #image("../resources/svg/SW_Modules_Schema.svg", width: 100%)
+]
 ]
 
 === Main components
