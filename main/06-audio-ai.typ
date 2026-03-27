@@ -32,12 +32,6 @@ estimate the direction of the drone, but only to detect its presence.
 
 == Dataset
 
-The inherited dataset was collected during the previous project phase, and it consists of audio recordings from drone
-shows. These audios required relabeling to be suitable for training a drone detection model. It is Pierre who performed
-the relabeling process by listening to every audio recording. The quantity of data was however sparse compared to the
-needs of a deeplearning model. In an attempt to address this issue, and without any very good other option, we decided
-to use already existing datatsets of drone sounds.
-
 === Data analysis
 
 It is important to analyse the available data to understand its characteristics, and to determine the best way to use it
@@ -140,10 +134,11 @@ performance. The data that is fed into the neural network is always the MFCCs. T
 input, but it also means that the extracted features are limited to what MFCCs can capture, and the features we chose.
 This can be an issue. Using an Audio Spectrogram Transformer (AST) model, which is a transformer-based architecture
 designed for audio classification tasks, could potentially improve performance by learning more complex and abstract
-representations of the audio data. However, AST models are computationally intensive and require large amounts of data
-to train effectively. During our experiments, we found that while AST models were promising, the results were not.
-Another experiment has been performed with EfficientNet. In the end, we sticked to a CRNN architecture.
-We introduced differences in the model over time to tweak and see if we could improve its performance.
+representations of the audio data.
+
+Since AST model needed too much compute to train and was not optimized for our pipeline, we decided to train a ViT (Vision Transformer) on the spectograms of the audio clips. This model performed surprisingly well and is not generating too much false positive.
+
+We also developped a custom CNN with a Resnet architecture, which is a powerful architecture for image classification tasks. This model performed better than the ViT but is generating more false positives, which is not ideal for our use case.
 
 Here is a visual representation of the architecture of the model we ended up with:
 
@@ -159,7 +154,7 @@ The training of the model is described as follows:
   #image("../resources/svg/Audio_Training_Pipeline.svg", width: 100%)
 ]
 
-The model is trained for 30 epochs, and the model that performs the best is kept. 
+The Resnet model is trained for 15 epochs, and the model that performs the best is kept. 
 
 To test the model, we use two different datasets. The first one is the test split, generated from the same sources as
 the training dataset, but with different audio samples. The second one is a real test dataset, which contains audio
@@ -169,7 +164,7 @@ effectively detect drones in the conditions it will be deployed in.
 
 === Performance evaluation
 
-For the performance evaluation, we use the accuracy metric on the data that has never been seen, not the test data from
+For the performance evaluation, we use the accuracy metric and the f1-score on the data that has never been seen, not the test data from
 the dataset, but a completely different one with audios that we gathered. We chose this methodology because we observed
 high accuracy on the test split. We are aware of the fact that, in a way, it means fitting the model to the data that we
 have recorded, but we also consider that compared to the data the model has seen before, it will not hurt the
@@ -182,4 +177,4 @@ real-world data. Here is a confusion matrix of the model performance on the real
 
 We also performed outdoor tests (on the school grounds) with the overall system to see how it performs in real
 conditions. False negatives were observed, but it has performed well from our perspective, detecting the drone at a
-distance of up to 180 meters.
+distance of up to 115 meters.
