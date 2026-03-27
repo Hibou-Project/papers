@@ -33,7 +33,7 @@ convert_drawio() {
   trap 'rm -f "$tmp_pdf"' RETURN
 
   drawio -x -f pdf "$file" -o "$tmp_pdf"
-  inkscape "$tmp_pdf" --export-plain-svg="$out_svg" -y 0.0
+  pdf2svg "$tmp_pdf" "$out_svg"
   echo "[ok] generated $out_svg"
 }
 

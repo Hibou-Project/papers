@@ -11,7 +11,7 @@ jobs:
       - name: Install draw.io, Inkscape, Xvfb and fonts
         run: |
           sudo apt-get update
-          sudo apt-get install -y inkscape libfuse2 xvfb curl file
+          sudo apt-get install -y pdf2svg libfuse2 xvfb curl file
           curl -fL -o /tmp/drawio.deb https://github.com/jgraph/drawio-desktop/releases/download/v29.0.3/drawio-amd64-29.0.3.deb
           dpkg-deb --info /tmp/drawio.deb >/dev/null 2>&1 || { echo "drawio .deb invalid"; exit 1; }
           sudo apt-get install /tmp/drawio.deb -y
