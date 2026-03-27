@@ -279,11 +279,26 @@ then used by the IBVS (Image-Based Visual Servoing) algorithm to compute the req
 drive the camera motion.
 
 === Vision Control
-The aim of all vision-based control schemes is to minimize an error.
+
+The goal of vision-based control is to keep the drone centered in the camera’s image. To achieve this, an error must be
+computed, which represents how far the drone is from the center of the image. In addition, zoom control must be managed
+to improve tracking performance, especially when the drone is far away.
+
+Based on this information, motion and zoom commands are sent to the camera to maintain continuous tracking. So far, we
+have tested two control approaches: the widely used PID controller and Image-Based Visual Servoing (IBVS). The following
 
 *PID*
 
+The PID controller is widely used in industry because of its simplicity and ease of implementation. One of its main
+advantages is that it does not require precise knowledge of the environment, such as the drone’s speed or exact
+distance. Instead, it relies solely on the relationship between input and output.
+
+In our project, the PID controller was our initial approach for controlling the camera to track the drone. However, its
+output was a relative angle, causing the camera to move and then stop repeatedly. This behavior made it almost
+impossible to continuously track the drone while it was in motion.
+
 *IBVS*
+
 
 
 === Simulation with Unity
@@ -307,5 +322,23 @@ OVINF
 
 == Summary
 
-#image("/resources/img/computer_vision/progress.png")
+Significant progress has been achieved on the vision AI model, even though it is not yet fully operational. The global
+AI strategy has been defined, the dataset is now ready for full model training, and trained models are functioning and
+integrated into the main code base.
 
+#figure(
+  image("/resources/img/computer_vision/progress.png"),
+  caption: "Model training overall process status",
+)
+
+However, there is currently a lack of real-world logs, which limits our ability to further improve the model. One
+potential game changer for enhancing drone detection would be the use of a bi-spectrum camera that combines thermal and
+traditional imaging.
+
+Regarding the vision control system, additional work is required. While the basic servoing functionality is operational,
+it is not yet suitable for real-world deployment. Specifically:
+
+- The zoom functionality has not been integrated, which makes drone detection nearly impossible beyond a range of
+  30meters.
+- High drone speeds present a challenge, as the camera struggles to track fast-moving drones. An algorithmic layer for
+  speed prediction will be necessary to resolve this issue.
