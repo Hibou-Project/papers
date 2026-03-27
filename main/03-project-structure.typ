@@ -21,7 +21,7 @@ project boards make it easier for teams to collaborate, track changes, and maint
 Here are listed the repos:
 
 - *Hibou-Server*: Main repository for PTZ & ADC devices control, and runs AI inferences.
-- *Hibou-Client*: Software used by the operator to manage the system.
+- *Hibou-Interface*: Web interface used by the operator to manage the system.
 - *AI*: AI work and draft, notebooks for training, etc.
 - *documentation*: Repository for the documentation. Available at #link(
     "https://pst4hibou.github.io/documentation/",
