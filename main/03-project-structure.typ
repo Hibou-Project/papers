@@ -147,7 +147,7 @@ part, the decision server sends an HTTPS/POST request to the PTZ camera by using
   )[
     The main computer responsible for collecting audio and video streams, as well as sending updated camera positions,
     is a standard Linux-based system. Its primary requirements are a network interface card (NIC) and sufficient
-    computational resources for AI processing. Future testing is planned on a **Raspberry Pi** platform.
+    computational resources for AI processing. Future testing is planned on a *Raspberry Pi* platform.
   ]
 
   #colbreak()
