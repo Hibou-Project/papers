@@ -108,6 +108,9 @@ below 8 kHz, and our microphones do not capture well the sound between ~8 kHz an
 use these datasets, as they are sampled at a rate that allows us to capture the same frequencies as the ones we would
 have with our microphones.
 
+#box(
+)[
+
 === Dataset creation pipeline
 
 Using the previously stated source, we generate a dataset. Every time the dataset is created, it uses a chinese name to
@@ -117,6 +120,7 @@ pipeline is as follows:
 
 #align(center)[
   #image("../resources/svg/Audio_Dataset_Pipeline.svg", width: 100%)
+]
 ]
 
 The currently used dataset, tingli, contains 239,435 elements, roughly 88.8 GB of data. After the creation of the
@@ -145,18 +149,26 @@ to train effectively. During our experiments, we found that while AST models wer
 Another experiment has been performed with EfficientNet. In the end, we sticked to a CRNN architecture.
 We introduced differences in the model over time to tweak and see if we could improve its performance.
 
+#box(
+)[
+
 Here is a visual representation of the architecture of the model we ended up with:
 
 #align(center)[
   #image("../resources/img/no_image.jpg", width: 100%)
 ]
+]
 
 === Model training
+
+#box(
+)[
 
 The training of the model is described as follows:
 
 #align(center)[
   #image("../resources/svg/Audio_Training_Pipeline.svg", width: 100%)
+]
 ]
 
 The model is trained for 30 epochs, and the model that performs the best is kept. 
@@ -166,6 +178,9 @@ the training dataset, but with different audio samples. The second one is a real
 recordings made with our microphones, and which has not been used at all during the training phase. This second dataset
 is crucial to evaluate the generalization capabilities of our model to real-world scenarios, and to ensure that it can
 effectively detect drones in the conditions it will be deployed in.
+
+#box(
+)[
 
 === Performance evaluation
 
@@ -178,6 +193,7 @@ real-world data. Here is a confusion matrix of the model performance on the real
 
 #align(center)[
   #image("../resources/img/no_image.jpg", width: 100%)
+]
 ]
 
 We also performed outdoor tests (on the school grounds) with the overall system to see how it performs in real
