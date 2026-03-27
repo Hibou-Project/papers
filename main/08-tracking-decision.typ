@@ -30,8 +30,10 @@ The first step of the audio analysis is to have our AI model infer on the data. 
 window of 0.5 seconds, which is the same as the window used for training the model. The inference result, confidence
 score, timestamp, audio data, and channel, are pushed to a strategy class. The strategy class is responsible for
 determining the angle of arrival (AoA) of the sound source. It may also apply smoothing techniques and filtering on the
-input data before outputting the final AoA estimation. The strategy class can be implemented in various ways. The
-different strategies that have been implemented are explained below.
+input data before outputting the final AoA estimation. The strategy class can be implemented in various ways. It is
+important to note that all the implemented strategies are explained below focus on providing at most one source, which
+can introduce noise and inaccuracy in the angle estimation when multiple sources are present. The strategies implemented
+ are as follows:
 
 #box(
 )[
