@@ -231,7 +231,7 @@ prepare the data in a way that best supports the detection task.
     ylim: (0.6, 1),
     lq.bar(
       range(4),
-      (0.82, 0.80, 0.8, 0.3),
+      (0.82, 0.80, 0.8, 0.67),
     ),
   )
 ]
