@@ -76,10 +76,15 @@ fréquences" directory.
 Even if we recorded many audios, it is not sufficient to train a deep learning model. This means that we need to gather
 more data, so we need to use datasets of drone sounds made from other people.
 
+=== Our Dataset
+
+We started by gathering previously recorded data, but it was not sufficient, so we looked for some other dataset on the internet. We found several datasets of drone sounds. Some of them were recorded in real-world conditions, differents environments, orientations, etc. We built multiple datasets, from ten thousands to millions of audio clips, with different types of drones, and different environments.
+
+We also recorded data ourselves with the parabolic microphones to add it in the train and build a specific test dataset with it. This is crucial to evaluate the performance of the model on real-world data, and to ensure that it can effectively detect drones in the conditions it will be deployed in.
+
 === Dataset sources
 
-As previously stated, a part of the dataset was recorded during the different phases of the project. Here are the other
-sources of data that we used:
+As previously stated, Here are the other sources of data that we used:
 
 #table(
   columns: (1.5fr, 0.5fr, 2fr),
@@ -117,10 +122,12 @@ pipeline is as follows:
 ]
 ]
 
-The currently used dataset, tingli, contains 239,435 elements, roughly 88.8 GB of data. After the creation of the
+The last created dataset, tingli, contains 239,435 elements, roughly 88.8 GB of data. After the creation of the
 dataset, a new one is created where the audios are splitted to 0.5 s clips. Afterwards, another one is created, but only
 with the features used by the model (an MFCC in our case). The last step is the training of the model, which is
 explained in the next section.
+
+As we said, we transform the raw audios into spectograms, mel spectograms or MFCCs, which are more suitable for the training of the model. This is a common practice in audio processing, as it allows us to capture the spectral and temporal characteristics of the audio data, which are crucial for the detection of drones.
 
 == Detection model
 
@@ -132,22 +139,16 @@ extracted from the audio clips. This model provided a basic, but small baseline 
 architecture lacks a temporal component, which is crucial for audio data, as it does not capture the sequential nature
 of sound. As we are working on recognizing drone sounds, this part cannot be neglected. For this reason, we decided to
 experiment with Convolutional Recurrent Neural Networks (CRNNs), which combine the spatial feature extraction
-capabilities of CNNs with the temporal modeling capabilities of RNNs. This architecture is more suitable for our task,
-as it can capture both the spectral and temporal characteristics of drone sounds, leading to improved detection
-performance. The data that is fed into the neural network is always the MFCCs. This means we accurately control the
-input, but it also means that the extracted features are limited to what MFCCs can capture, and the features we chose.
-This can be an issue. Using an Audio Spectrogram Transformer (AST) model, which is a transformer-based architecture
-designed for audio classification tasks, could potentially improve performance by learning more complex and abstract
-representations of the audio data.
+capabilities of CNNs with the temporal modeling capabilities of RNNs. After that we experimented with a ResNet (Residual Network) architecture, which is a type of CNN that uses skip connections to allow for deeper networks without the vanishing gradient problem. This model performed the most on the benchmark dataset, but it generated too many false positives in real-world conditions.
 
-Since AST model needed too much compute to train and was not optimized for our pipeline, we decided to train a ViT (Vision Transformer) on the spectograms of the audio clips. This model performed surprisingly well and is not generating too much false positive.
+Finally, we decided to train a pretrained Vision Transformer (ViT) on the spectograms of the audio clips. The ViT is a transformer-based architecture that has shown great performance in image classification tasks.
 
-We also developped a custom CNN with a Resnet architecture, which is a powerful architecture for image classification tasks. This model performed better than the ViT but is generating more false positives, which is not ideal for our use case.
+The ResNet model is smaller, faster to train and is better to detect a drone, but generates too many false positives. On the other hand, the ViT is larger, slower to train, but generates less false positives. For the moment we decided to go with the ViT for demonstration purposes, but we are still looking at ways to improve the performance of the ResNet, as it is a more efficient model and could be more suitable for deployment on edge devices.
 
 #box(
 )[
 
-Here is a visual representation of the architecture of the model we ended up with:
+Here is a visual representation of the architecture of the ResNet model we ended up with:
 
 #align(center)[
   #image("../resources/img/no_image.jpg", width: 100%)
