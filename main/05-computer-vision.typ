@@ -318,7 +318,19 @@ angles, which means there is no strict time synchronization between the two syst
 
 === Communication Protocol
 
-OVINF
+Currently, the camera is controlled using basic HTTP POST requests, similar to the commands sent by a web browser. While
+this approach works, a significant improvement would be to adopt the ONVIF (Open Network Video Interface Forum)
+protocol.
+
+ONVIF is a global open industry standard founded by companies such as Axis Communications, Bosch, and Sony, and is also
+supported by open-source projects like #link("https://frigate.video/")[Frigate]. It enables interoperability between
+devices from different manufacturers. In other words, an ONVIF-compliant IP camera can connect to a network video
+recorder (NVR) or video management system (VMS) from another vendor without requiring custom drivers or proprietary
+software.
+
+Although the current camera supports the ONVIF protocol, it has not been developed to take full advantage of it.
+Integrating ONVIF more thoroughly would simplify camera management, improve compatibility, and enhance overall system
+scalability.
 
 == Summary
 
