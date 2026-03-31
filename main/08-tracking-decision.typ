@@ -134,29 +134,48 @@ more frames are accumulated. \
 
 === A quick comparison
 
-#box(
-)[
-
 To see how the localisation algorithms perform, we recorded data in a real environment, with a drone flying around the
 microphones. Multiple types of drones were used, with different scenarios. The three first are a stationary drone in
-front of a given parabola. Two other scenarios are a drone flying from left to right of microphone array. The microphone
-0 is the reference (0°) on the left, the microphone 2 is on the right (60°), and the microphone 1 is in the middle
-(30°). The environment was not noisy, it was done on the school grounds in the afternoon-evening, with no other main
-sources of sound than the drone.
-
-#align(center)[
-  #image("../resources/img/no_image.jpg", width: 100%)
-]
-]
+front of a given parabola. Two other scenarios are a drone flying from left to right (tracé0) and right to left (tracé1)
+of microphone array. The microphone 0 is the reference (0°) on the left, the microphone 2 is on the right (60°), and the
+microphone 1 is in the middle (30°). The environment was not noisy, it was done on the school grounds in the
+afternoon-evening, with no other main sources of sound than the drone.
 
 #box(
 )[
 
 Here are graphs showing the results of the different algorithms for the different scenarios.
 
-#align(center)[
-  #image("../resources/img/no_image.jpg", width: 100%)
+
+#columns(2, gutter: 20pt)[
+
+  #align(center)[
+    #image("../resources/img/stats/left.png")
+  ]
+
+  #pad(top: 1em)[]
+
+  #align(center)[
+    #image("../resources/img/stats/right.png")
+  ]
+
+  #colbreak()
+
+  #align(center)[
+    #image("../resources/img/stats/mid.png")
+  ]
+
+  #pad(top: 1em)[]
+
+  #align(center)[
+    #image("../resources/img/stats/tracé0.png")
+  ]
+
 ]
+
+  #align(center)[
+    #image("../resources/img/stats/tracé1.png", width: 50%)
+  ]
 ]
 
 What we can observe is that there are big "jumps" in the angle estimation. It is important to remember that this is the
@@ -169,9 +188,7 @@ the drones were not flying rapidly. We can however see that there is a form of c
 In the scenario for the center, it stays close to 30°, for the left scenario it is not close to 0 at all, but stays
 within 12-17°. The scenario that displays the worst outputs is the right scenario. The angle should be near 60°, but
 considering the the data of left scenario, one could think that the angle could be around 15° instead. Nonetheless, the
-angle estimation is near 35°. This can be due to an hardware issue (we did not investigate it at the time of writing),
-or the exploitation of the data does not work properly with the algorithms used. Although we have this major
-discrepancy, there is still a an issue with the angle estimation when the source is on the edge parabolas.
+angle estimation is near 35°.
 
 === Issues
 
@@ -191,6 +208,45 @@ of this approach is to have enough data to train the model, and to have a good m
 localisation task. Currently, we do not have the corresponding data to train such a model, but it is something more than
 worth looking into in the future, as it can potentially give us a much better performance than the traditional
 approaches.
+
+#box(
+)[
+
+Concerning the data discrepancy observed in the angle estimations, a few measurements on the recorded data has been
+performed. The discrepancies in angle estimation can be due to a hardware issue, or the exploitation of the data does
+not work properly with the algorithms used. Here are the measurements:
+
+#columns(2, gutter: 20pt)[
+
+  #align(center)[
+    #image("../resources/img/mics/rms_vs_std_scatter.png")
+  ]
+
+  #pad(top: 1em)[]
+
+  #align(center)[
+    #image("../resources/img/mics/rms_per_mic.png")
+  ]
+
+  #colbreak()
+
+  #align(center)[
+    #image("../resources/img/mics/std_per_mic.png")
+  ]
+
+  #pad(top: 1em)[]
+
+  #align(center)[
+    #image("../resources/img/mics/peak_per_mic.png")
+  ]
+]
+]
+
+The distance between the target microphone has not been the same for all the recordings, but it does not explain the
+fact the values have this much scattered. During the recordings, the same configuration has been used, the only
+difference is the microphones themselves. This requires that the hardware be checked upon continuing the project.
+Although we have this major discrepancy, there is still a an issue with the angle estimation when the source is on the
+edge parabolas, at least before checking the hardware.
 
 == Video data input
 
