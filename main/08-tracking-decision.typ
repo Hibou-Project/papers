@@ -250,6 +250,9 @@ edge parabolas, at least before checking the hardware.
 
 == Video data input
 
+Currently, the camera module just listens to the decision making module's angle, and overrides the command if it detects
+one in its view to track it instead. This means that currently, the data from the camera module is never sent to the
+decision-making module, thus not providing any direct input at all.
 
 #box(
 )[
