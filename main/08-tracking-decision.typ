@@ -250,8 +250,31 @@ edge parabolas, at least before checking the hardware.
 
 == Video data input
 
+Currently, the camera module just listens to the decision making module's angle, and overrides the command if it detects
+one in its view to track it instead. This means that currently, the data from the camera module is never sent to the
+decision-making module, thus not providing any direct input at all.
+
+#box(
+)[
 
 == Decision making
 
 Once the audio localisation system has enough data, the new angle information is sent through IPC to be exploited by the
-decision making worker.
+decision making worker. The decision making module performs additional processing, following the same design as for the
+audio. Currently, two strategies for the received angle are implemented:
+
+
+#table(
+  columns: (1.5fr, 2fr),
+  [Strategy Name], [Description],
+  [Consecutive True], [],
+  [Consecutive Opening], [We use consecutive inference values and angle data with openings to estimate if a value can be
+  deemed to be good as an angle estimation. It does not require strictly consecutive matches with the inferences.],
+)
+
+]
+
+Once an angle has been made available, the camera module receives the angle through IPC. If the camera module does not
+already track a drone, then it goes toward the angle, otherwise it just continues to track the drone. The currently
+implemented strategies are very simple, and some additions could be made, like telling which tilt angles we would like,
+if there are reliable ways to estimate one in the future.

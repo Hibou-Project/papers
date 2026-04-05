@@ -139,11 +139,28 @@ extracted from the audio clips. This model provided a basic, but small baseline 
 architecture lacks a temporal component, which is crucial for audio data, as it does not capture the sequential nature
 of sound. As we are working on recognizing drone sounds, this part cannot be neglected. For this reason, we decided to
 experiment with Convolutional Recurrent Neural Networks (CRNNs), which combine the spatial feature extraction
-capabilities of CNNs with the temporal modeling capabilities of RNNs. After that we experimented with a ResNet (Residual Network) architecture, which is a type of CNN that uses skip connections to allow for deeper networks without the vanishing gradient problem. This model performed the most on the benchmark dataset, but it generated too many false positives in real-world conditions.
+capabilities of CNNs with the temporal modeling capabilities of RNNs. After that we experimented with a ResNet (Residual
+Network) architecture, which is a type of CNN that uses skip connections to allow for deeper networks without the
+vanishing gradient problem. This model performed the most on the benchmark dataset, but it generated too many false
+positives in real-world conditions.
 
-Finally, we decided to train a pretrained Vision Transformer (ViT) on the spectograms of the audio clips. The ViT is a transformer-based architecture that has shown great performance in image classification tasks.
+Finally, we decided to train a pretrained Vision Transformer (ViT) on the spectograms of the audio clips. The ViT is a
+transformer-based architecture that has shown great performance in image classification tasks.
 
-The ResNet model is smaller, faster to train and is better to detect a drone, but generates too many false positives. On the other hand, the ViT is larger, slower to train, but generates less false positives. For the moment we decided to go with the ViT for demonstration purposes, but we are still looking at ways to improve the performance of the ResNet, as it is a more efficient model and could be more suitable for deployment on edge devices.
+The ResNet model is smaller, faster to train and is better to detect a drone, but generates too many false positives. On
+the other hand, the ViT is larger, slower to train, but generates less false positives. For the moment we decided to go
+with the ViT for demonstration purposes, but we are still looking at ways to improve the performance of the ResNet, as
+it is a more efficient model and could be more suitable for deployment on edge devices.
+
+#box(
+)[
+
+Here is a visual representation of the architecture of the ViT model we ended up with:
+
+#align(center)[
+  #image("../resources/svg/ViT_Model.svg", width: 100%)
+]
+]
 
 #box(
 )[
@@ -151,7 +168,7 @@ The ResNet model is smaller, faster to train and is better to detect a drone, bu
 Here is a visual representation of the architecture of the ResNet model we ended up with:
 
 #align(center)[
-  #image("../resources/img/no_image.jpg", width: 100%)
+  #image("../resources/svg/ResNet_Model.svg", width: 100%)
 ]
 ]
 
