@@ -130,10 +130,11 @@ to a single class (e.g., “drone”) or extended to two classes and more (e.g.,
 
 #columns(2, gutter: 15pt)[
 
-  The graph on the right shows that the model trained with a single label achieves higher accuracy
-  (mAP50–95#footnote[sds]) compared to the model trained with two labels (“drone” and “other”). In addition, during
-  real-time video processing, the single-label model provides more stable predictions and does not switch between
-  classes. This stability simplifies object tracking and improves the consistency of tracking IDs.
+  The graph on the right shows that the model trained with a single label achieves higher accuracy (mAP50–95#footnote[A
+    metric that measures the model’s ability to correctly locate the drone in an image across different IoU thresholds
+    (0.50–0.95),]) compared to the model trained with two labels (“drone” and “other”). In addition, during real-time
+  video processing, the single-label model provides more stable predictions and does not switch between classes. This
+  stability simplifies object tracking and improves the consistency of tracking IDs.
   #colbreak()
 
   #lq.diagram(
