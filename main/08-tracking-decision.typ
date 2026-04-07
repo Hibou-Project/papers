@@ -263,11 +263,10 @@ Once the audio localisation system has enough data, the new angle information is
 decision making worker. The decision making module performs additional processing, following the same design as for the
 audio. Currently, two strategies for the received angle are implemented:
 
-
 #table(
   columns: (1.5fr, 2fr),
   [Strategy Name], [Description],
-  [Consecutive True], [],
+  [Consecutive True], [We use consecutive inference values to state if we can output the mic's angle.],
   [Consecutive Opening], [We use consecutive inference values and angle data with openings to estimate if a value can be
   deemed to be good as an angle estimation. It does not require strictly consecutive matches with the inferences.],
 )

@@ -38,8 +38,9 @@
 #include "/main/06-audio-ai.typ"
 #include "/main/07-data-acquisition.typ"
 #include "/main/08-tracking-decision.typ"
-#include "/main/09-future-work.typ"
-#include "/main/10-conclusion.typ"
+#include "/main/09-web-interface.typ"
+#include "/main/10-future-work.typ"
+#include "/main/11-conclusion.typ"
 
 #heading(numbering: none, outlined: false)[] <sec:end>
 
