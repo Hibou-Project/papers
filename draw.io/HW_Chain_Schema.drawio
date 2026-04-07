@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64; rv:148.0) Gecko/20100101 Firefox/148.0">
   <diagram name="Page-1" id="s_61ebzifNxMbU7Z5Cy7">
-    <mxGraphModel dx="595" dy="368" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="460" pageHeight="520" background="none" math="0" shadow="0">
+    <mxGraphModel dx="388" dy="240" grid="0" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="460" pageHeight="520" background="none" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -183,8 +183,8 @@
         </mxCell>
         <mxCell id="weplVCuwva8YaEWVdfuf-35" edge="1" parent="weplVCuwva8YaEWVdfuf-33" style="endArrow=none;html=1;rounded=0;strokeWidth=1;endFill=0;endSize=5;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="28.254150653646082" y="33.029144050104385" as="sourcePoint" />
-            <mxPoint x="28.254150653646082" y="47.66090182457116" as="targetPoint" />
+            <mxPoint x="28" y="31.029144050104385" as="sourcePoint" />
+            <mxPoint x="28" y="45.66090182457116" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="weplVCuwva8YaEWVdfuf-36" edge="1" parent="weplVCuwva8YaEWVdfuf-33" style="endArrow=none;html=1;rounded=0;strokeWidth=1;edgeStyle=orthogonalEdgeStyle;shadow=1;" value="">
@@ -231,8 +231,8 @@
         </mxCell>
         <mxCell id="weplVCuwva8YaEWVdfuf-42" edge="1" parent="weplVCuwva8YaEWVdfuf-49" style="endArrow=classic;html=1;rounded=0;strokeWidth=1;endFill=1;endSize=3;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="127.26234190126482" y="58.35507306889349" as="sourcePoint" />
-            <mxPoint x="127.26234190126482" y="72.98683084336027" as="targetPoint" />
+            <mxPoint x="127" y="60.35507306889349" as="sourcePoint" />
+            <mxPoint x="127" y="74.98683084336027" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="weplVCuwva8YaEWVdfuf-43" edge="1" parent="weplVCuwva8YaEWVdfuf-49" style="curved=1;endArrow=none;html=1;rounded=0;endFill=0;endSize=13;strokeWidth=1;strokeColor=#000000;shadow=1;" value="">
@@ -257,18 +257,18 @@
         </mxCell>
         <mxCell id="weplVCuwva8YaEWVdfuf-45" edge="1" parent="weplVCuwva8YaEWVdfuf-49" style="endArrow=none;html=1;rounded=0;strokeWidth=1;endFill=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="29.0490128252887" y="34.029144050104364" as="sourcePoint" />
-            <mxPoint x="29.0490128252887" y="48.6609018245712" as="targetPoint" />
+            <mxPoint x="29" y="33.029144050104364" as="sourcePoint" />
+            <mxPoint x="29" y="47.6609018245712" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="weplVCuwva8YaEWVdfuf-46" edge="1" parent="weplVCuwva8YaEWVdfuf-49" style="endArrow=classic;html=1;rounded=0;strokeWidth=1;endFill=1;endSize=3;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="28.77235556028597" y="59.35507306889349" as="sourcePoint" />
-            <mxPoint x="28.77235556028597" y="73.98683084336027" as="targetPoint" />
+            <mxPoint x="29" y="61.35507306889349" as="sourcePoint" />
+            <mxPoint x="29" y="75.98683084336027" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="weplVCuwva8YaEWVdfuf-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div style=&quot;line-height: 80%;&quot;&gt;&lt;font style=&quot;font-size: 7px; line-height: 80%;&quot;&gt;Raw Audio Stream&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="17" width="46" x="58" y="350" as="geometry" />
+          <mxGeometry height="17" width="46" x="71" y="351" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
