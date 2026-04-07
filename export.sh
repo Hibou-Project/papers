@@ -23,11 +23,11 @@ convert_drawio() {
   fn="$(basename "$file" .drawio)"
   out_svg="./resources/svg/$fn.svg"
 
-  # Skip conversion when output exists and is not older than the source.
-  if [[ -f "$out_svg" && ! "$file" -nt "$out_svg" ]]; then
-    echo "[skip] $out_svg is up-to-date"
-    return 0
-  fi
+  # # Skip conversion when output exists and is not older than the source.
+  # if [[ -f "$out_svg" && ! "$file" -nt "$out_svg" ]]; then
+  #   echo "[skip] $out_svg is up-to-date"
+  #   return 0
+  # fi
 
   tmp_pdf="$(mktemp "/tmp/${fn}.XXXXXX.pdf")"
   trap 'rm -f "$tmp_pdf"' RETURN
