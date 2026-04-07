@@ -24,6 +24,10 @@ false positives on cyclic motor sounds.
 
 == Decision
 
+For now, the decision making is simple, we use the one audio source as target, and nothing more. What can be done in the
+future is that if we have let's say an point set (with particle filter or anything else), we can use the video to
+enhance the decision making and go to the nearest point first. The decision making system needs to see work done for the
+data fusion part and make it more reliable.
 
 == Interface
 
