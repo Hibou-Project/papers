@@ -19,9 +19,19 @@ most only one source is present at all times, which can also mean that the algor
 Concerning the audio training dataset, we believe that adding sounds of motors such as cars, or mower to lessen the
 false positives on cyclic motor sounds.
 
-== Video
+== Computer Vision
 
+- YOLO (Object Detection). Enhance the performance and accuracy of the AI model by optimizing its architecture and
+  training process. Additionally, investigate deployment on low-cost hardware platforms, such as Raspberry Pi, to
+  evaluate real-time capabilities and resource constraints.
 
+- Image-Based Visual Servoing (IBVS). Improve camera motion control by introducing advanced features such as zoom
+  functionality and dynamic adjustment of control parameters (α and β). Incorporate position estimation techniques to
+  achieve more robust and precise tracking. To facilitate development and testing, utilize th simulated environment on
+  Unity.
+
+- Thermal Imaging Integration. Integrate a thermal camera into the system to extend sensing capabilities, enabling
+  operation in low-visibility conditions and enhancing detection robustness.
 == Decision
 
 For now, the decision making is simple, we use the one audio source as target, and nothing more. What can be done in the
