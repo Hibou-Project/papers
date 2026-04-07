@@ -300,6 +300,30 @@ impossible to continuously track the drone while it was in motion.
 
 *IBVS*
 
+IBVS is almost working like PID in the way it doesn't need to the environment. Instead of given a new angle we give a
+new camera velocity which is define like that way:
+
+$
+  "Velocities" =
+  cases(
+    "V"_"x" = epsilon_"x" * alpha"," alpha in RR,
+    "V"_"y" = epsilon_"y" * beta"," beta in RR,
+  )
+$
+
+Where:
+
+$
+  "Errors" =
+  cases(
+    epsilon_"x" = (Beta_"x" - 0.5),
+    epsilon_"y" = (Beta_"y" - 0.5),
+  )
+$
+
+with $Beta_i$ the output box given by the vision AI model. $alpha$ and $beta$ are only coefficients. In order to get
+something smoother we apply a low pass filter. By using IBVS instead of direct PID we Significantly improved our
+tracking system. It's not perfect since the zoom and position estimation has not been implemented yet.
 
 
 === Simulation with Unity
