@@ -102,7 +102,14 @@ Image classification is not suitable, as it does not provide spatial information
 segmentation methods (semantic or instance segmentation) could deliver more detailed shape information, this level of
 precision is unnecessary for our application and would introduce additional computational overhead.
 
-#image("/resources/img/computer_vision/images_classification.png")
+#figure(
+  image("/resources/img/computer_vision/images_classification.png"),
+  caption: "Type of Image Annotation - Freely inspired from "
+    + link(
+      "https://docs.ultralytics.com/guides/steps-of-a-cv-project/#step-3-data-augmentation-and-splitting-your-dataset",
+    )[Ultralytics],
+)
+
 
 Since object location and count are sufficient to guide camera movement, object detection offers the best trade-off
 between performance and efficiency. For this reason, we chose *object detection* as the foundation of our computer
