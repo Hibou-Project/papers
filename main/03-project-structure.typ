@@ -126,7 +126,7 @@ part, the decision server sends an HTTPS/POST request to the PTZ camera by using
   )[
     The Yamaha TIO1608 is a high-performance audio receiver featuring 16 XLR input channels. It supports the Dante
     protocol and provides integrated phantom power for connected microphones. The amplified audio signals are
-    transmitted over the network using RTP/AES67 protocols.
+    transmitted over the network using RTP/AES67 protocols (Dante).
 
     The device also includes additional processing capabilities such as a high-pass filter (HPF) and configurable audio
     gain, both of which can be controlled programmatically. While the receiver is originally managed by the #link(

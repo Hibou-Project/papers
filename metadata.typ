@@ -68,7 +68,7 @@
     url: "https://course.hevs.io/did/eda-docs/",
     prof: "REY Richard",
     class: [4A],
-    semester: "Spring Semester 2025",
+    semester: "Spring Semester 2026",
   ),
   keywords: ("Typst", "ESIEA", "Cyber", "security", "drone Engineering", ""),
   version: "v1.0.0",
