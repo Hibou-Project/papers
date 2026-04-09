@@ -23,6 +23,7 @@ Here are listed the repos:
 - *Hibou-Server*: Main repository for PTZ & ADC devices control, and runs AI inferences.
 - *Hibou-Interface*: Web interface used by the operator to manage the system.
 - *AI*: AI work and draft, notebooks for training, etc.
+- *simulations*: Unity project to simulate PTZ camera motions.
 - *documentation*: Repository for the documentation. Available at #link(
     "https://pst4hibou.github.io/documentation/",
   )[https://pst4hibou.github.io/documentation/]

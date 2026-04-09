@@ -5,9 +5,9 @@
 
 = Computer Vision
 
-Computer vision is key part of our drone detection system. It allow to get a visual confirmation of of the first
-detection made by the microphones and have an estimation of the number of drones. To achieve this task our vision system
-should detect and locate drones in the video fram with a high accuracy.
+Computer vision is a key part of our drone detection system. It allows us to get a visual confirmation of the first
+detection made by the microphones and have an estimation of the number of drones. To achieve this task, our vision
+system should detect and locate drones in the video frame with a high accuracy.
 
 == Goals definitions
 
@@ -73,7 +73,7 @@ focuses on identifying smaller FPV drones that operate within public and lower-a
 
 *Noisy, dark environment*: The drone should be continuously tracked, even when it passes in front of or behind obstacles
 such as trees, without being confused with other objects like airplanes, branches, or similar elements. The system must
-not be blind during the night.
+not be blind during the night or when raining.
 
 *Realesource-constrained system*: The target system has not yet been fully defined. However, it is expected to run on
 low-cost hardware while maintaining a processing rate of 30 FPS. A Raspberry Pi paired with an external TPU could serve
@@ -112,8 +112,8 @@ vision pipeline.
 
 Now know what knind of image we want we can start looking for pre-existing datasets. For that we can use tools like
 #link("https://datasetsearch.research.google.com/")[Dataset Search] or Kaggle. Even if pre-made online dataset are
-rougly goods it doen't always match our expectations. Too small, pricture of drone in the dark (not suitable)... To
-solve those issue we made our own
+rougly goods it doen't always match our expectations. Too small, picture of drone in the dark (not suitable)... To solve
+those issue we made our own
 #link("https://huggingface.co/datasets/Hibou-Foundation/computer-vision")[dataset]
 with images that has been checked. We have 64k images of drones and others.
 
@@ -286,7 +286,7 @@ computed, which represents how far the drone is from the center of the image. In
 to improve tracking performance, especially when the drone is far away.
 
 Based on this information, motion and zoom commands are sent to the camera to maintain continuous tracking. So far, we
-have tested two control approaches: the widely used PID controller and Image-Based Visual Servoing (IBVS). The following
+have tested two control approaches: the widely used PID controller and Image-Based Visual Servoing (IBVS).
 
 *PID*
 
@@ -322,7 +322,7 @@ $
 $
 
 with $Beta_i$ the output box given by the vision AI model. $alpha$ and $beta$ are only coefficients. In order to get
-something smoother we apply a low pass filter. By using IBVS instead of direct PID we Significantly improved our
+something smoother we apply a low pass filter. By using IBVS instead of direct PID we significantly improved our
 tracking system. It's not perfect since the zoom and position estimation has not been implemented yet.
 
 
