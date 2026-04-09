@@ -1,148 +1,139 @@
-<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36">
   <diagram name="Page-1" id="q1jNNSK5nJLoZSkz4uSF">
-    <mxGraphModel dx="1426" dy="884" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="860" pageHeight="550" math="0" shadow="0">
+    <mxGraphModel dx="777" dy="480" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="860" pageHeight="550" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="LTXBLBWeHeblc5431ByW-88" value="" style="group" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="425" y="250" width="180" height="150" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-88" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="150" width="140" x="470" y="250" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-80" value="Outputs input data stream to a file." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" parent="LTXBLBWeHeblc5431ByW-88" vertex="1">
-          <mxGeometry y="80" width="180" height="80" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-80" parent="LTXBLBWeHeblc5431ByW-88" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="Outputs input data stream to a file." vertex="1">
+          <mxGeometry height="80" width="140" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-91" value="" style="group" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="640" y="250" width="180" height="150" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-91" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="150" width="180" x="640" y="250" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-90" value="The MP4 file generate by the pipeline." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" parent="LTXBLBWeHeblc5431ByW-91" vertex="1">
-          <mxGeometry y="80" width="180" height="80" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-90" parent="LTXBLBWeHeblc5431ByW-91" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="The MP4 file generate by the pipeline." vertex="1">
+          <mxGeometry height="80" width="180" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-33" value="" style="group" parent="LTXBLBWeHeblc5431ByW-91" vertex="1" connectable="0">
-          <mxGeometry x="-195" y="-250" width="180" height="180" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-33" connectable="0" parent="LTXBLBWeHeblc5431ByW-91" style="group" value="" vertex="1">
+          <mxGeometry height="180" width="180" x="-190" y="-250" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-22" value="rtpjitterbuffer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;" parent="LTXBLBWeHeblc5431ByW-33" vertex="1">
-          <mxGeometry x="30" y="120" width="120" height="60" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-22" parent="LTXBLBWeHeblc5431ByW-33" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontStyle=1" value="rtpjitterbuffer" vertex="1">
+          <mxGeometry height="60" width="120" x="30" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-25" value="Used to buffer packets over time. It avoids packet losses causing depaying issues." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;" parent="LTXBLBWeHeblc5431ByW-33" vertex="1">
-          <mxGeometry y="30" width="180" height="80" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-25" parent="LTXBLBWeHeblc5431ByW-33" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;" value="Used to buffer packets over time. It avoids packet losses causing depaying issues." vertex="1">
+          <mxGeometry height="80" width="180" y="30" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-34" value="" style="group" parent="LTXBLBWeHeblc5431ByW-91" vertex="1" connectable="0">
-          <mxGeometry x="-600" y="-240" width="180" height="170" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-59" edge="1" parent="LTXBLBWeHeblc5431ByW-91" source="LTXBLBWeHeblc5431ByW-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontStyle=1" target="LTXBLBWeHeblc5431ByW-22">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=block;endFill=1;" parent="LTXBLBWeHeblc5431ByW-34" source="LTXBLBWeHeblc5431ByW-23" edge="1">
+        <mxCell id="LTXBLBWeHeblc5431ByW-72" parent="LTXBLBWeHeblc5431ByW-91" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" value="filesink" vertex="1">
+          <mxGeometry height="60" width="120" x="-159" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-71" edge="1" parent="LTXBLBWeHeblc5431ByW-91" source="LTXBLBWeHeblc5431ByW-72" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontStyle=1" target="LTXBLBWeHeblc5431ByW-78">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-78" parent="LTXBLBWeHeblc5431ByW-91" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1" value="File" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="oVJuvwMOk1slkzkH2nwX-3" connectable="0" parent="LTXBLBWeHeblc5431ByW-91" style="group" value="" vertex="1">
+          <mxGeometry height="180" width="150" x="20" y="-250" as="geometry" />
+        </mxCell>
+        <mxCell id="oVJuvwMOk1slkzkH2nwX-4" parent="oVJuvwMOk1slkzkH2nwX-3" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1" value="h264depay" vertex="1">
+          <mxGeometry height="60" width="119" x="21" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="oVJuvwMOk1slkzkH2nwX-5" parent="oVJuvwMOk1slkzkH2nwX-3" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;" value="This element puts all the received data in the correct order, and output only the H264 data, without other protocol, and stream data that&#39;s useless." vertex="1">
+          <mxGeometry height="80" width="150" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oVJuvwMOk1slkzkH2nwX-6" edge="1" parent="LTXBLBWeHeblc5431ByW-91" source="LTXBLBWeHeblc5431ByW-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontStyle=1" target="oVJuvwMOk1slkzkH2nwX-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oVJuvwMOk1slkzkH2nwX-9" edge="1" parent="LTXBLBWeHeblc5431ByW-91" source="LTXBLBWeHeblc5431ByW-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontStyle=1" target="LTXBLBWeHeblc5431ByW-72">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-18" parent="LTXBLBWeHeblc5431ByW-91" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1" value="mp4mux" vertex="1">
+          <mxGeometry height="60" width="120" x="-360" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-58" edge="1" parent="LTXBLBWeHeblc5431ByW-91" source="LTXBLBWeHeblc5431ByW-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=block;endFill=1;fontStyle=1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="235" y="140.58823529411757" as="targetPoint" />
+            <mxPoint x="-361" y="-99.41176470588243" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-23" value="Network" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="LTXBLBWeHeblc5431ByW-34" vertex="1">
-          <mxGeometry x="25" y="110" width="130" height="60" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-23" parent="LTXBLBWeHeblc5431ByW-91" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" value="Network" vertex="1">
+          <mxGeometry height="60" width="130" x="-571" y="-130" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-24" value="Video is broadcast on the network." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;" parent="LTXBLBWeHeblc5431ByW-34" vertex="1">
-          <mxGeometry y="20" width="180" height="80" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-24" parent="LTXBLBWeHeblc5431ByW-91" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;" value="Video is broadcast on the network." vertex="1">
+          <mxGeometry height="30" width="130" x="-570" y="-170" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-36" value="" style="group" parent="LTXBLBWeHeblc5431ByW-91" vertex="1" connectable="0">
-          <mxGeometry x="-395" y="-250" width="180" height="180" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-19" parent="LTXBLBWeHeblc5431ByW-91" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1" value="rtspsrc" vertex="1">
+          <mxGeometry height="60" width="120" x="-360" y="-130" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-19" value="rtspsrc" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="LTXBLBWeHeblc5431ByW-36" vertex="1">
-          <mxGeometry x="30" y="120" width="120" height="60" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-35" parent="LTXBLBWeHeblc5431ByW-91" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;" value="Element with capabilities matching the audio source (RTSP, sample rate, encoding, channels...)." vertex="1">
+          <mxGeometry height="80" width="140" x="-370" y="-220" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-35" value="Element with capabilities matching the audio source (RTSP, sample rate, encoding, channels...)." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;" parent="LTXBLBWeHeblc5431ByW-36" vertex="1">
-          <mxGeometry y="30" width="180" height="80" as="geometry" />
+        <mxCell id="z03Vs-pK9EsMDizP0q1r-9" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="90" width="710" x="50" y="430" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;" parent="LTXBLBWeHeblc5431ByW-91" source="LTXBLBWeHeblc5431ByW-19" target="LTXBLBWeHeblc5431ByW-22" edge="1">
+        <mxCell id="LTXBLBWeHeblc5431ByW-93" parent="z03Vs-pK9EsMDizP0q1r-9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;container=0;" value="" vertex="1">
+          <mxGeometry height="20" width="40" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-97" parent="z03Vs-pK9EsMDizP0q1r-9" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=1;container=0;" value="Direct buffering elements" vertex="1">
+          <mxGeometry height="30" width="180" x="50" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-95" parent="z03Vs-pK9EsMDizP0q1r-9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;container=0;" value="" vertex="1">
+          <mxGeometry height="20" width="40" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-99" parent="z03Vs-pK9EsMDizP0q1r-9" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=1;container=0;" value="Video &amp;amp; data transfomations" vertex="1">
+          <mxGeometry height="30" width="180" x="50" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-94" parent="z03Vs-pK9EsMDizP0q1r-9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;container=0;" value="" vertex="1">
+          <mxGeometry height="20" width="40" x="240" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-98" parent="z03Vs-pK9EsMDizP0q1r-9" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=1;container=0;" value="Most important elements" vertex="1">
+          <mxGeometry height="30" width="180" x="290" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-104" parent="z03Vs-pK9EsMDizP0q1r-9" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;container=0;" value="" vertex="1">
+          <mxGeometry height="20" width="40" x="240" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-106" parent="z03Vs-pK9EsMDizP0q1r-9" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=1;container=0;" value="Final data sinks" vertex="1">
+          <mxGeometry height="30" width="180" x="290" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oVJuvwMOk1slkzkH2nwX-14" connectable="0" parent="z03Vs-pK9EsMDizP0q1r-9" style="group" value="" vertex="1">
+          <mxGeometry height="30" width="230" x="480" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-103" parent="oVJuvwMOk1slkzkH2nwX-14" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" value="" vertex="1">
+          <mxGeometry height="20" width="40" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-105" parent="oVJuvwMOk1slkzkH2nwX-14" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" value="Data sources" vertex="1">
+          <mxGeometry height="30" width="180" x="50" as="geometry" />
+        </mxCell>
+        <mxCell id="oVJuvwMOk1slkzkH2nwX-15" connectable="0" parent="z03Vs-pK9EsMDizP0q1r-9" style="group" value="" vertex="1">
+          <mxGeometry height="30" width="230" x="480" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="oVJuvwMOk1slkzkH2nwX-16" parent="oVJuvwMOk1slkzkH2nwX-15" style="rounded=1;whiteSpace=wrap;html=1;container=0;" value="" vertex="1">
+          <mxGeometry height="20" width="40" y="5" as="geometry" />
+        </mxCell>
+        <mxCell id="oVJuvwMOk1slkzkH2nwX-17" parent="oVJuvwMOk1slkzkH2nwX-15" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" value="File-related operations" vertex="1">
+          <mxGeometry height="30" width="180" x="50" as="geometry" />
+        </mxCell>
+        <mxCell id="oVJuvwMOk1slkzkH2nwX-13" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="160" width="140" x="270" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="LTXBLBWeHeblc5431ByW-26" parent="oVJuvwMOk1slkzkH2nwX-13" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="Adds required data for the MP4 container format. Data finalisation may happen only at STOPPED stated." vertex="1">
+          <mxGeometry height="85.33333333333333" width="140" y="85.33333333333333" as="geometry" />
+        </mxCell>
+        <mxCell id="oVJuvwMOk1slkzkH2nwX-10" edge="1" parent="1" source="LTXBLBWeHeblc5431ByW-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontStyle=1" target="LTXBLBWeHeblc5431ByW-18">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-72" value="filesink" style="rounded=0;whiteSpace=wrap;html=1;" parent="LTXBLBWeHeblc5431ByW-91" vertex="1">
-          <mxGeometry x="-185" y="10" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;" parent="LTXBLBWeHeblc5431ByW-91" source="LTXBLBWeHeblc5431ByW-72" target="LTXBLBWeHeblc5431ByW-78" edge="1">
+        <mxCell id="oVJuvwMOk1slkzkH2nwX-11" edge="1" parent="1" source="oVJuvwMOk1slkzkH2nwX-4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=block;endFill=1;curved=0;" target="LTXBLBWeHeblc5431ByW-20">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-78" value="File" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="LTXBLBWeHeblc5431ByW-91" vertex="1">
-          <mxGeometry x="30" y="10" width="120" height="60" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;" value="The H264 specification states key frames and interval frames that are used to reconstruct the video. This element puts all the frames in the correct order." vertex="1">
+          <mxGeometry height="80" width="176" x="54" y="330" as="geometry" />
         </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-3" value="" style="group" parent="LTXBLBWeHeblc5431ByW-91" vertex="1" connectable="0">
-          <mxGeometry y="-250" width="180" height="180" as="geometry" />
-        </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-4" value="h264depay" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="oVJuvwMOk1slkzkH2nwX-3" vertex="1">
-          <mxGeometry x="30" y="120" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-5" value="This element puts all the received data in the correct order, and output only the H264 data, without other protocol, and stream data that&#39;s useless." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;" parent="oVJuvwMOk1slkzkH2nwX-3" vertex="1">
-          <mxGeometry y="30" width="180" height="80" as="geometry" />
-        </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;" parent="LTXBLBWeHeblc5431ByW-91" source="LTXBLBWeHeblc5431ByW-22" target="oVJuvwMOk1slkzkH2nwX-4" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;" parent="LTXBLBWeHeblc5431ByW-91" source="LTXBLBWeHeblc5431ByW-18" target="LTXBLBWeHeblc5431ByW-72" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-18" value="mp4mux" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" parent="LTXBLBWeHeblc5431ByW-91" vertex="1">
-          <mxGeometry x="-380" y="10" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="z03Vs-pK9EsMDizP0q1r-9" value="" style="group" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="50" y="430" width="710" height="90" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-93" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontColor=#333333;container=0;" parent="z03Vs-pK9EsMDizP0q1r-9" vertex="1">
-          <mxGeometry y="5" width="40" height="20" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-97" value="Direct buffering elements" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" parent="z03Vs-pK9EsMDizP0q1r-9" vertex="1">
-          <mxGeometry x="50" width="180" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-95" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;container=0;" parent="z03Vs-pK9EsMDizP0q1r-9" vertex="1">
-          <mxGeometry y="60" width="40" height="20" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-99" value="Video &amp;amp; data transfomations" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" parent="z03Vs-pK9EsMDizP0q1r-9" vertex="1">
-          <mxGeometry x="50" y="55" width="180" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-94" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;container=0;" parent="z03Vs-pK9EsMDizP0q1r-9" vertex="1">
-          <mxGeometry x="240" y="5" width="40" height="20" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-98" value="Most important elements" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" parent="z03Vs-pK9EsMDizP0q1r-9" vertex="1">
-          <mxGeometry x="290" width="180" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-104" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;container=0;" parent="z03Vs-pK9EsMDizP0q1r-9" vertex="1">
-          <mxGeometry x="240" y="65" width="40" height="20" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-106" value="Final data sinks" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" parent="z03Vs-pK9EsMDizP0q1r-9" vertex="1">
-          <mxGeometry x="290" y="60" width="180" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-14" value="" style="group" parent="z03Vs-pK9EsMDizP0q1r-9" vertex="1" connectable="0">
-          <mxGeometry x="480" width="230" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-103" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" parent="oVJuvwMOk1slkzkH2nwX-14" vertex="1">
-          <mxGeometry y="5" width="40" height="20" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-105" value="Data sources" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" parent="oVJuvwMOk1slkzkH2nwX-14" vertex="1">
-          <mxGeometry x="50" width="180" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-15" value="" style="group" parent="z03Vs-pK9EsMDizP0q1r-9" vertex="1" connectable="0">
-          <mxGeometry x="480" y="60" width="230" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-16" value="" style="rounded=0;whiteSpace=wrap;html=1;container=0;" parent="oVJuvwMOk1slkzkH2nwX-15" vertex="1">
-          <mxGeometry y="5" width="40" height="20" as="geometry" />
-        </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-17" value="File-related operations" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;container=0;" parent="oVJuvwMOk1slkzkH2nwX-15" vertex="1">
-          <mxGeometry x="50" width="180" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-12" value="" style="group" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="40" y="250" width="180" height="150" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-28" value="The H264 specification states key frames and interval frames that are used to reconstruct the video. This element puts all the frames in the correct order." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;" parent="oVJuvwMOk1slkzkH2nwX-12" vertex="1">
-          <mxGeometry y="80" width="180" height="80" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-20" value="h264parse" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="oVJuvwMOk1slkzkH2nwX-12" vertex="1">
-          <mxGeometry x="25" y="10" width="120" height="60" as="geometry" />
-        </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-13" value="" style="group" parent="1" vertex="1" connectable="0">
-          <mxGeometry x="230" y="250" width="180" height="150" as="geometry" />
-        </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-26" value="Adds required data for the MP4 container format. Data finalisation may happen only at STOPPED stated." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" parent="oVJuvwMOk1slkzkH2nwX-13" vertex="1">
-          <mxGeometry y="80" width="180" height="80" as="geometry" />
-        </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;" parent="1" source="LTXBLBWeHeblc5431ByW-20" target="LTXBLBWeHeblc5431ByW-18" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="oVJuvwMOk1slkzkH2nwX-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=block;endFill=1;" parent="1" source="oVJuvwMOk1slkzkH2nwX-4" target="LTXBLBWeHeblc5431ByW-20" edge="1">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="LTXBLBWeHeblc5431ByW-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1" value="h264parse" vertex="1">
+          <mxGeometry height="60" width="120" x="79" y="260" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
