@@ -15,10 +15,12 @@ then amplified, then converted into a digital signal to be analyzed by an AI des
 Once a drone has been detected, an angle is given by the system, and the PTZ camera checks the drone and gives real-time
 video feedback to the user. The drone is automatically tracked by the PTZ camera thanks to an AI.
 
-We gracefully thank our teachers #link("https://www.linkedin.com/in/rexy74/")[REY Richard], #link(
+We gracefully thank our teachers #link("https://www.linkedin.com/in/rexy74/")[Mr. REY Richard], #link(
   "https://www.linkedin.com/in/matthieu-le-berre-951a1289/",
-)[LE BERRE Matthieu], #link("https://www.linkedin.com/in/manuel-clergue-36a51828/")[CLERGUE Manuel] and #link(
+)[Mr. LE BERRE Matthieu], #link("https://www.linkedin.com/in/manuel-clergue-36a51828/")[Mr. CLERGUE Manuel], #link(
+  "https://www.linkedin.com/in/franck-crison-96872817/",
+)[Mr. CRISON Franck], #link("https://www.linkedin.com/in/frederic-arrighi-35150cn/")[Mr. ARRIGHI Frédéric] and #link(
   "mailto:jean-hugh.thomas@univ-lemans.fr",
-)[Jean-Hugh Thomas] for their support and help.
+)[Mr. THOMAS Jean-Hugh] for their support and help.
 
 #pagebreak()
