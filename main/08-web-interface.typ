@@ -13,6 +13,6 @@ Some few other features are present, such as the system's state and detection st
 important feature is the live video feed of the camera, and a second one with the anotations of the detections, which
 can be used to visually confirm the presence of a drone.
 
-// #align(center)[
-//   #image("../resources/img/wb_interface.png")
-// ]
+#align(center)[
+  #image("../resources/img/web-interface.png")
+]
