@@ -148,10 +148,7 @@ have with our microphones.
   ]
 ]
 
-The last created dataset, tingli, contains 239,435 elements, roughly 88.8 GB of data. After the creation of the dataset,
-a new one is created where the audios are splitted to 0.5 s clips. Afterwards, another one is created, but only with the
-features used by the model (an MFCC in our case). The last step is the training of the model, which is explained in the
-next section.
+The last created dataset, tingli, contains 239,435 elements, roughly 88.8 GB of data. After the creation of the dataset, a new one is created where the audios are splitted to 0.5 s clips, labels are balanced or not and augmented.
 
 As we said, we transform the raw audios into spectograms, mel spectograms or MFCCs, which are more suitable for the
 training of the model. This is a common practice in audio processing, as it allows us to capture the spectral and
@@ -226,7 +223,7 @@ effectively detect drones in the conditions it will be deployed in.
   because we observed high accuracy on the test split. We are aware of the fact that, in a way, it means fitting the
   model to the data that we have recorded, but we also consider that compared to the data the model has seen before, it
   will not hurt the generalization capabilities of the model, and it will be a good way to evaluate the performance of
-  the model on real-world data. Here is a confusion matrix of the model performance on the real test dataset:
+  the model on real-world data. Here is a confusion matrix of the model performance on multiple real test datasets:
 
   #align(center)[
     #image("../resources/img/no_image.jpg", width: 100%)

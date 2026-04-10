@@ -48,7 +48,7 @@ various services (i.e.: HikVision, Dante...).
 
 For our project, we selected Hugging Face as our platform for storing and managing our custom machine learning models
 and datasets. Hugging Face’s robust infrastructure and user-friendly interface provide a seamless experience for
-hosting, versioning, and deploying models at scale. For the firsts month we uploaded more than 700 GB of data without
+hosting, versioning, and deploying models at scale. For the firsts month we uploaded more than 1 TB of data without
 any issue.
 
 Hugging Face has proven to be very reliable, while being free and offering a large storage for datasets and models
