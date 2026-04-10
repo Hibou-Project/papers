@@ -142,8 +142,8 @@ part, the decision server sends an HTTPS/POST request to the PTZ camera by using
   #conf(
     ref: "Linux Computer",
     description: "Decision server",
-    home_page_url: "https://www.dodotronic.com/product/hi-sound-mono-evo/",
-    datasheet_url: "https://www.dodotronic.com/wp-content/uploads/2022/11/Parabolic_microphone_User_Guide-2.pdf",
+    home_page_url: "",
+    datasheet_url: "",
     img_path: "../../resources/img/tux.png",
   )[
     The main computer responsible for collecting audio and video streams, as well as sending updated camera positions,

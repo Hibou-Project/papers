@@ -45,10 +45,12 @@
           text()[ #emph[#description] ],
         ),
         grid.cell(
-          list(
-            [#link(home_page_url)[Product Page]],
-            [#link(datasheet_url)[ Datasheet]],
-          ),
+          if home_page_url.len() > 1 {
+            list(
+              [#link(home_page_url)[Product Page]],
+              [#link(datasheet_url)[ Datasheet]],
+            )
+          },
         ),
       ),
     ),
