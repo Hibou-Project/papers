@@ -33,14 +33,12 @@
 #include "/main/01-intro.typ"
 #include "/main/02-team-organisation.typ"
 #include "/main/03-project-structure.typ"
-// #include "/main/04-work-status.typ"
 #include "/main/04-computer-vision.typ"
 #include "/main/05-audio-ai.typ"
 #include "/main/06-data-acquisition.typ"
 #include "/main/07-tracking-decision.typ"
 #include "/main/08-web-interface.typ"
 #include "/main/09-future-work.typ"
-#include "/main/11-conclusion.typ"
 
 #heading(numbering: none, outlined: false)[] <sec:end>
 
