@@ -33,7 +33,7 @@
 #include "/main/01-intro.typ"
 #include "/main/02-team-organisation.typ"
 #include "/main/03-project-structure.typ"
-#include "/main/04-work-status.typ"
+// #include "/main/04-work-status.typ"
 #include "/main/05-computer-vision.typ"
 #include "/main/06-audio-ai.typ"
 #include "/main/07-data-acquisition.typ"
