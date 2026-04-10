@@ -17,10 +17,13 @@ video feedback to the user. The drone is automatically tracked by the PTZ camera
 
 We gracefully thank our teachers #link("https://www.linkedin.com/in/rexy74/")[Mr. REY Richard], #link(
   "https://www.linkedin.com/in/matthieu-le-berre-951a1289/",
-)[Mr. LE BERRE Matthieu], #link("https://www.linkedin.com/in/manuel-clergue-36a51828/")[Mr. CLERGUE Manuel], #link(
+)[Dr. LE BERRE Matthieu], #link("https://www.linkedin.com/in/manuel-clergue-36a51828/")[Dr. CLERGUE Manuel], #link(
   "https://www.linkedin.com/in/franck-crison-96872817/",
-)[Mr. CRISON Franck], #link("https://www.linkedin.com/in/frederic-arrighi-35150cn/")[Mr. ARRIGHI Frédéric] and #link(
+)[Dr. CRISON Franck], #link("https://www.linkedin.com/in/frederic-arrighi-35150cn/")[Mr. ARRIGHI Frédéric], #link(
+  "https://www.linkedin.com/in/thibautbellanger/",
+)[Dr. BELLANGER Thibaut], #link("https://www.linkedin.com/in/thibault-lavainne/?locale=en")[Mr. LAVAINNE Thibaut] and
+#link(
   "mailto:jean-hugh.thomas@univ-lemans.fr",
-)[Mr. THOMAS Jean-Hugh] for their support and help.
+)[Dr. THOMAS Jean-Hugh] for their support and help.
 
 #pagebreak()
