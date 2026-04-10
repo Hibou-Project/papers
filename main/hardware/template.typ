@@ -8,7 +8,7 @@
 ) = {
   // Set and show rules from before.
   text(size: 0pt)[
-    #heading(level: 2, outlined: true)[
+    #heading(level: 3, outlined: true)[
       #ref
     ]
   ]
