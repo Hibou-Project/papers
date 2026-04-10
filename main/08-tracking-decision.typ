@@ -139,35 +139,128 @@ afternoon-evening, with no other main sources of sound than the drone.
 
   Here are graphs showing the results of the different algorithms for the different scenarios.
 
+  #show table.cell: strong
+  #table(
+    columns: (0.1fr, 0.4fr),
+    align: left,
+    stroke: 0.2pt,
+    [#line(start: (0% + 0pt, 0% + 4pt), length: 100%, stroke: 2pt + blue)], [Alpha/Beta Filter],
+    [#line(start: (0% + 0pt, 0% + 4pt), length: 100%, stroke: 2pt + yellow)], [Power],
+    [#line(start: (0% + 0pt, 0% + 4pt), length: 100%, stroke: 2pt + red)], [Particle Filter],
+    [#line(start: (0% + 0pt, 0% + 4pt), length: 100%, stroke: 2pt + gray)], [Wrapped Unscented Kalman Filter],
+  )
 
   #columns(2, gutter: 20pt)[
 
     #align(center)[
-      #image("../resources/img/stats/left.png")
+      #let (stronger_x, stronger_y) = lq.load-txt(read("../resources/csv/mics/left/stronger.left.csv"))
+
+      #let (power_x, power_y) = lq.load-txt(read("../resources/csv/mics/left/power.left.csv"))
+      #let (temanu_x, temanu_y) = lq.load-txt(read("../resources/csv/mics/left/temanu.left.csv"))
+      #let (uwkf_x, uwkf_y) = lq.load-txt(read("../resources/csv/mics/left/uwkf.left.csv"))
+
+      #lq.diagram(
+        title: "Test data: left",
+        ylabel: "Angle (°)",
+        xlabel: "Normalized time " + $[0 -> 1]$,
+        // legend: (position: center, dy: -100%),
+        lq.plot(stronger_x, stronger_y, mark: none),
+        lq.plot(power_x, power_y, mark: none),
+        lq.plot(temanu_x, temanu_y, mark: none),
+        lq.plot(uwkf_x, uwkf_y, mark: none),
+      )
     ]
 
     #pad(top: 1em)[]
 
     #align(center)[
-      #image("../resources/img/stats/right.png")
+      #let (stronger_x, stronger_y) = lq.load-txt(read("../resources/csv/mics/right/stronger.right.csv"))
+
+      #let (power_x, power_y) = lq.load-txt(read("../resources/csv/mics/right/power.right.csv"))
+      #let (temanu_x, temanu_y) = lq.load-txt(read("../resources/csv/mics/right/temanu.right.csv"))
+      #let (uwkf_x, uwkf_y) = lq.load-txt(read("../resources/csv/mics/right/uwkf.right.csv"))
+
+      #lq.diagram(
+        title: "Test data: right",
+        ylabel: "Angle (°)",
+        xlabel: "Normalized time " + $[0 -> 1]$,
+        lq.plot(stronger_x, stronger_y, mark: none),
+        lq.plot(power_x, power_y, mark: none),
+        lq.plot(temanu_x, temanu_y, mark: none),
+        lq.plot(uwkf_x, uwkf_y, mark: none),
+      )
     ]
 
     #colbreak()
 
     #align(center)[
-      #image("../resources/img/stats/mid.png")
+      #align(center)[
+        #let (stronger_x, stronger_y) = lq.load-txt(read("../resources/csv/mics/mid/stronger.mid.csv"))
+
+        #let (power_x, power_y) = lq.load-txt(read("../resources/csv/mics/mid/power.mid.csv"))
+        #let (temanu_x, temanu_y) = lq.load-txt(read("../resources/csv/mics/mid/temanu.mid.csv"))
+        #let (uwkf_x, uwkf_y) = lq.load-txt(read("../resources/csv/mics/mid/uwkf.mid.csv"))
+
+        #lq.diagram(
+          title: "Test data: mid",
+          ylabel: "Angle (°)",
+          xlabel: "Normalized time " + $[0 -> 1]$,
+          lq.plot(stronger_x, stronger_y, mark: none),
+          lq.plot(power_x, power_y, mark: none),
+          lq.plot(temanu_x, temanu_y, mark: none),
+          lq.plot(uwkf_x, uwkf_y, mark: none),
+        )
+      ]
     ]
 
     #pad(top: 1em)[]
 
     #align(center)[
-      #image("../resources/img/stats/tracé0.png")
-    ]
+      #align(center)[
+        #align(center)[
+          #let (stronger_x, stronger_y) = lq.load-txt(read("../resources/csv/mics/drawing_0/stronger.draw0.csv"))
 
+          #let (power_x, power_y) = lq.load-txt(read("../resources/csv/mics/drawing_0/power.draw0.csv"))
+          #let (temanu_x, temanu_y) = lq.load-txt(read("../resources/csv/mics/drawing_0/temanu.draw0.csv"))
+          #let (uwkf_x, uwkf_y) = lq.load-txt(read("../resources/csv/mics/drawing_0/uwkf.draw0.csv"))
+
+          #lq.diagram(
+            title: "Test data: Draw 0",
+            ylabel: "Angle (°)",
+            xlabel: "Normalized time " + $[0 -> 1]$,
+            lq.plot(stronger_x, stronger_y, mark: none),
+            lq.plot(power_x, power_y, mark: none),
+            lq.plot(temanu_x, temanu_y, mark: none),
+            lq.plot(uwkf_x, uwkf_y, mark: none),
+          )
+        ]
+      ]
+    ]
   ]
 
   #align(center)[
-    #image("../resources/img/stats/tracé1.png", width: 50%)
+    #align(center)[
+      #align(center)[
+        #align(center)[
+          #let (stronger_x, stronger_y) = lq.load-txt(read("../resources/csv/mics/drawing_1/stronger.draw1.csv"))
+
+          #let (power_x, power_y) = lq.load-txt(read("../resources/csv/mics/drawing_1/power.draw1.csv"))
+          #let (temanu_x, temanu_y) = lq.load-txt(read("../resources/csv/mics/drawing_1/temanu.draw1.csv"))
+          #let (uwkf_x, uwkf_y) = lq.load-txt(read("../resources/csv/mics/drawing_1/uwkf.draw1.csv"))
+
+          #lq.diagram(
+            title: "Test data: Draw 1",
+            ylabel: "Angle (°)",
+            xlabel: "Normalized time " + $[0 -> 1]$,
+            width: 100%,
+            lq.plot(stronger_x, stronger_y, mark: none),
+            lq.plot(power_x, power_y, mark: none),
+            lq.plot(temanu_x, temanu_y, mark: none),
+            lq.plot(uwkf_x, uwkf_y, mark: none),
+          )
+        ]
+      ]
+    ]
   ]
 ]
 
