@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36">
   <diagram name="Page-1" id="q1jNNSK5nJLoZSkz4uSF">
-    <mxGraphModel dx="2151" dy="1329" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="2542" dy="1571" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -19,7 +19,7 @@
         <mxCell id="LTXBLBWeHeblc5431ByW-33" connectable="0" parent="1" style="group;rounded=1;fontStyle=1" value="" vertex="1">
           <mxGeometry height="180" width="180" x="486" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-22" parent="LTXBLBWeHeblc5431ByW-33" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontStyle=1" value="rtpjitterbuffer" vertex="1">
+        <mxCell id="LTXBLBWeHeblc5431ByW-22" parent="LTXBLBWeHeblc5431ByW-33" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=default;strokeColor=#666666;fontStyle=1;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;" value="rtpjitterbuffer" vertex="1">
           <mxGeometry height="60" width="120" x="30" y="120" as="geometry" />
         </mxCell>
         <mxCell id="LTXBLBWeHeblc5431ByW-25" parent="LTXBLBWeHeblc5431ByW-33" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;" value="&lt;div align=&quot;justify&quot;&gt;Used to buffer packets over time. It avoids packet losses causing depaying issues.&lt;/div&gt;" vertex="1">
@@ -49,7 +49,7 @@
         <mxCell id="LTXBLBWeHeblc5431ByW-60" edge="1" parent="1" source="LTXBLBWeHeblc5431ByW-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontStyle=1" target="LTXBLBWeHeblc5431ByW-20">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-61" edge="1" parent="1" source="LTXBLBWeHeblc5431ByW-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontStyle=1" target="LTXBLBWeHeblc5431ByW-18">
+        <mxCell id="LTXBLBWeHeblc5431ByW-61" edge="1" parent="1" source="LTXBLBWeHeblc5431ByW-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontStyle=1;curved=0;" target="LTXBLBWeHeblc5431ByW-18">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="856" y="150" />
@@ -65,7 +65,7 @@
         <mxCell id="LTXBLBWeHeblc5431ByW-63" edge="1" parent="1" source="LTXBLBWeHeblc5431ByW-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontStyle=1" target="LTXBLBWeHeblc5431ByW-46">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-64" edge="1" parent="1" source="LTXBLBWeHeblc5431ByW-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontStyle=1" target="LTXBLBWeHeblc5431ByW-43">
+        <mxCell id="LTXBLBWeHeblc5431ByW-64" edge="1" parent="1" source="LTXBLBWeHeblc5431ByW-46" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=1;fontStyle=1;curved=0;" target="LTXBLBWeHeblc5431ByW-43">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="851" y="373" />
@@ -191,7 +191,7 @@
         <mxCell id="LTXBLBWeHeblc5431ByW-87" connectable="0" parent="1" style="group;rounded=1;" value="" vertex="1">
           <mxGeometry height="150" width="180" x="301" y="661" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-74" parent="LTXBLBWeHeblc5431ByW-87" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontStyle=1" value="queue" vertex="1">
+        <mxCell id="LTXBLBWeHeblc5431ByW-74" parent="LTXBLBWeHeblc5431ByW-87" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=default;strokeColor=#666666;fontStyle=1;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;" value="queue" vertex="1">
           <mxGeometry height="60" width="120" x="30" as="geometry" />
         </mxCell>
         <mxCell id="LTXBLBWeHeblc5431ByW-79" parent="LTXBLBWeHeblc5431ByW-87" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=1;" value="Queue is used in case we cannot process the data fast enough at some point." vertex="1">
@@ -230,7 +230,7 @@
         <mxCell id="LTXBLBWeHeblc5431ByW-81" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=top;rounded=0;" value="Splits the raw audio into chunks" vertex="1">
           <mxGeometry height="80" width="180" x="301" y="891" as="geometry" />
         </mxCell>
-        <mxCell id="LTXBLBWeHeblc5431ByW-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;fontStyle=1" value="queue" vertex="1">
+        <mxCell id="LTXBLBWeHeblc5431ByW-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=default;strokeColor=#666666;fontStyle=1;fontFamily=Helvetica;fontSize=12;align=center;verticalAlign=middle;" value="queue" vertex="1">
           <mxGeometry height="60" width="120" x="111" y="343" as="geometry" />
         </mxCell>
         <mxCell id="LTXBLBWeHeblc5431ByW-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=bottom;rounded=0;" value="&lt;div align=&quot;justify&quot;&gt;Used for buffering, in case the next element may not be able to process the data quickly enough at some point.&lt;/div&gt;" vertex="1">
