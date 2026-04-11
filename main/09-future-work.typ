@@ -27,6 +27,12 @@ assigned a priority level with the following meanings:
 )
 
 #show: work.with(
+  title: "Drone Detection",
+  description: "The audio detection of drones works, but it is not perfect at all. The false positives are still too present, and false negatives as well. To improve the detection, we can train with better datasets with more variety of sounds.",
+  status: "p0",
+)
+
+#show: work.with(
   title: "Audio Segmentation",
   description: "The sources segmentation needs to be worked on, as we currently consider that at most only one source is present at all times, which can also mean that the algorithms' inputs are noisy and incosistent. Concerning the audio training dataset, we believe that adding sounds of motors such as cars, or mower to lessen the false positives on cyclic motor sounds.",
   status: "p1",
