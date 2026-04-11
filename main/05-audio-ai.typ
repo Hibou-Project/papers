@@ -224,10 +224,10 @@ effectively detect drones in the conditions it will be deployed in.
   because we observed high accuracy on the test split. We are aware of the fact that, in a way, it means fitting the
   model to the data that we have recorded, but we also consider that compared to the data the model has seen before, it
   will not hurt the generalization capabilities of the model, and it will be a good way to evaluate the performance of
-  the model on real-world data. Here is a confusion matrix of the model performance on multiple real-data test datasets:
+  the model on real-world data. Here some confusion matrices of the model performance on multiple real-data test datasets:
 
   #align(center)[
-    #image("../resources/img/no_image.jpg", width: 100%)
+    #image("../resources/img/matrics.png", width: 100%)
   ]
 ]
 
