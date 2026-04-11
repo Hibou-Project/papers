@@ -47,12 +47,6 @@ assigned a priority level with the following meanings:
 )
 
 #show: work.with(
-  title: "Test on Raspberry",
-  description: "Test Yolo model performance on a Raspberry Pi with an external compute unit.",
-  status: "p2",
-)
-
-#show: work.with(
   title: "Use the OVINF protocol",
   description: "Implement the ONVIF protocol to control the camera. It will improve the overall system scalability by using the same protocol, which is supported by most PTZ cameras.",
   status: "p2",
@@ -86,5 +80,12 @@ assigned a priority level with the following meanings:
 #show: work.with(
   title: "Parabolic Micro",
   description: "Considering that the parabolas generate reverberations, it makes the audio detection harder and less accurate. Even if we decide to use an AI/ML model to enhance the angle estimation, the reverberations will still be present and will make the training of the model harder. To avoid this problem, research for using a different type of reflector must be done. A solution could be to even simply use a hard material instead of the current plastic one.",
+  status: "p2",
+)
+
+
+#show: work.with(
+  title: "Integrate on Jetson Orin Nano or Raspberry Pi",
+  description: "The current system is running on a user computer, which is not ideal for a real world application. The system needs to be integrated on a low cost and low power hardware such as the Jetson Orin Nano or the Raspberry Pi.",
   status: "p2",
 )
