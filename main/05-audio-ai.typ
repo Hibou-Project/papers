@@ -24,11 +24,11 @@
 
 = Drones Detection with Audio AI
 
-Since the start of the project, it has only been considered the use of AI or ML to detect the presence of drones using
-the microphone array. To this end, the previous teams gathered real-world audio data from shows to perform the training,
-and a model had been produced. However, following the whole rework of the project, the previous model has been dropped,
-and we looked at what could be done. It is important to note that the goal of this part of the project is not to
-estimate the direction of the drone, but only to detect its presence.
+Since the start of the project, we have only considered the use of AI or ML to detect the presence of drones with the
+microphone array. To this end, the previous teams gathered real-world audio data from shows to perform the training, and
+a model had been produced. However, following the whole rework of the project, the previous model has been dropped, and
+we looked at what could be done. It is important to note that the goal of this part of the project is not to estimate
+the direction of the drone, but only to detect its presence.
 
 == Dataset
 
@@ -53,7 +53,7 @@ more particular frequencies, but in a far higher spectre. After looking at the m
 corresponds roughly to what we have, with a drop between ~8 and 17 kHz, and a spike going to 20 kHz. The output response
 analysis made by the manufacturer stops at 20 kHz. This means that we may be able to discover some features with
 microphones with a larger range, as our analogic-numerical converter can sample up to 96 kHz (144 kHz with proprietary
-protocols). Here is the the output analysis that has been performed by the manufacturer:
+protocol). Here is the the output analysis that has been performed by the manufacturer:
 
 #align(center)[
   #image("../resources/img/AOM-5024L-HD-R_Output_Response.png", width: 70%)
@@ -77,25 +77,25 @@ more data, so we need to use datasets of drone sounds made from other people.
 
 === Our Dataset
 
-We started by gathering previously recorded data, but it was not sufficient, so we looked for some other dataset on the
+We started by gathering previously recorded data, but it was not sufficient, so we looked for some other datasets on the
 internet. We found several datasets of drone sounds. Some of them were recorded in real-world conditions, differents
 environments, orientations, etc. We built multiple datasets, from ten thousands to millions of audio clips, with
 different types of drones, and different environments.
 
-We also recorded data ourselves with the parabolic microphones to add it in the train and build a specific test dataset
-with it. This is crucial to evaluate the performance of the model on real-world data, and to ensure that it can
+We also recorded data ourselves with the parabolic microphones to add it in the training and build a specific test
+dataset with it. This is crucial to evaluate the performance of the model on real-world data, and to ensure that it can
 effectively detect drones in the conditions it will be deployed in.
 
 === Dataset sources
 
-As previously stated, Here are the other sources of data that we used:
+Here are the other sources of data that we used:
 
 #table(
   columns: (1.5fr, 0.5fr, 2fr),
   [Source], [Data labels], [Description],
   [UaVirBASE],
   [Drone],
-  [Dataset for Sound Source Localisation of UAVs, with different distances, altitudes, amzimuth & orientations.],
+  [Dataset for Sound Source Localisation of UAVs, with different distances, altitudes, angles & orientations.],
 
   [NASA/small_uav_flyover_acoustics],
   [Drones],
@@ -103,7 +103,7 @@ As previously stated, Here are the other sources of data that we used:
 
   [geronimobasso/drone-audio-detection-sample],
   [Drone],
-  [Dataset created solely for deep-learning based detection systems of drones.],
+  [Dataset created solely for deep-learning-based detection systems of drones.],
 
   [ahlab-drone-project/DroneAudioSet/drone-with-source],
   [Drone],
@@ -111,7 +111,8 @@ As previously stated, Here are the other sources of data that we used:
 
   [Deep Acoustic Learning on Unmanned Aerial Vehicles for Real-Time Human and Drone Detection, Scenario 1 and 2],
   [Drone],
-  [Drone audios with],
+  [Drone audios clips. Scenario 1 is for human/non-human classification, and scenario 2 is for drone type
+  classification.],
 
   [AIRA UAS], [Drone, Non-drone], [Urban and operational settings sounds for drone detection.],
   [DroneDetectionThesis/Drone-detection-dataset],
@@ -120,12 +121,12 @@ As previously stated, Here are the other sources of data that we used:
 
   [yehiellevi/dataset-balanced-n-weighted-final],
   [Drone, Non-drone],
-  [Includes varied drone flights and backgrounds sounds, each class well-balanced.],
+  [Includes various drone flights and backgrounds sounds, each class well-balanced.],
 
   [agkphysics/AudioSet], [Non-drone], [Various environmental sounds, such as voice, music, and noises.],
   [FluidInference/musan],
   [Non-drone],
-  [Large dataset of music, speech, and noise recordings, and other types of audio.],
+  [Large dataset of music, speech, noise recordings, and other types of audio.],
 )
 
 All the datatsets that we have gathered are sampled at 16 kHz or more, which is a good thing. This does not represent a
@@ -139,7 +140,7 @@ have with our microphones.
   === Dataset creation pipeline
 
   Using the previously stated source, we generate a dataset. Every time the dataset is created, it uses a chinese name
-  to differenciate it from other types of datasets. The first one is called maotouying (猫头鹰, which means owl in
+  to differentiate it from other types of datasets. The first one is called maotouying (猫头鹰, which means owl in
   chinese), the second is datian (大天, which means big sky), the third is tingli (听力, which means hearing). The
   dataset creation pipeline is as follows:
 
@@ -169,7 +170,7 @@ Network) architecture, which is a type of CNN that uses skip connections to allo
 vanishing gradient problem. This model performed the most on the benchmark dataset, but it generated too many false
 positives in real-world conditions.
 
-Finally, we decided to train a pretrained Vision Transformer (ViT) on the spectograms of the audio clips. The ViT is a
+Finally, we decided to train a pre-trained Vision Transformer (ViT) on the spectrograms of the audio clips. The ViT is a
 transformer-based architecture that has shown great performance in image classification tasks.
 
 The ResNet model is smaller, faster to train and is better to detect a drone, but generates too many false positives. On
@@ -206,10 +207,10 @@ it is a more efficient model and could be more suitable for deployment on edge d
   ]
 ]
 
-The Resnet model is trained for 15 epochs, and the model that performs the best is kept.
+The ResNet model is trained for 15 epochs, and the model that performs the best is kept.
 
 To test the model, we use two different datasets. The first one is the test split, generated from the same sources as
-the training dataset, but with different audio samples. The second one is a real test dataset, which contains audio
+the training dataset, but with different audio samples. The second one is a real-data test dataset, which contains audio
 recordings made with our microphones, and which has not been used at all during the training phase. This second dataset
 is crucial to evaluate the generalization capabilities of our model to real-world scenarios, and to ensure that it can
 effectively detect drones in the conditions it will be deployed in.
@@ -218,12 +219,12 @@ effectively detect drones in the conditions it will be deployed in.
 
   === Performance evaluation
 
-  For the performance evaluation, we use the accuracy metric and the f1-score on the data that has never been seen, not
+  For the performance evaluation, we use the accuracy metric and the F1-score on the data that has never been seen, not
   the test data from the dataset, but a completely different one with audios that we gathered. We chose this methodology
   because we observed high accuracy on the test split. We are aware of the fact that, in a way, it means fitting the
   model to the data that we have recorded, but we also consider that compared to the data the model has seen before, it
   will not hurt the generalization capabilities of the model, and it will be a good way to evaluate the performance of
-  the model on real-world data. Here is a confusion matrix of the model performance on multiple real test datasets:
+  the model on real-world data. Here is a confusion matrix of the model performance on multiple real-data test datasets:
 
   #align(center)[
     #image("../resources/img/no_image.jpg", width: 100%)

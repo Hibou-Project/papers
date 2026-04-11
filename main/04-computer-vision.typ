@@ -23,7 +23,7 @@ In addition, to reduce costs and enable large-scale deployment, the solution mus
 This constraint has a direct impact on model selection, optimization strategies, and overall system architecture.
 
 Based on these requirements, the core problem can be formulated as follows:
-_How can we reliably track, through camera motion, a wide range of fast-moving at low altitude drones in a noisy, dark
+_How can we reliably track, through camera motion, a wide range of fast-moving, low altitude drones in a noisy, dark
 environment using a resource-constrained system?_
 
 *Camera motion*: We are using a PTZ camera with up to 50× optical zoom and a full 360° continuous rotation range. The
@@ -75,7 +75,7 @@ focuses on identifying smaller FPV drones that operate within public and lower-a
 such as trees, without being confused with other objects like airplanes, branches, or similar elements. The system must
 not be blind during the night or when raining.
 
-*Realesource-constrained system*: The target system has not yet been fully defined. However, it is expected to run on
+*Resource-constrained system*: The target system has not yet been fully defined. However, it is expected to run on
 low-cost hardware while maintaining a processing rate of 30 FPS. A Raspberry Pi paired with an external TPU could serve
 as a suitable starting point (Not tested).
 
@@ -104,7 +104,7 @@ precision is unnecessary for our application and would introduce additional comp
 
 #figure(
   image("/resources/img/computer_vision/images_classification.png"),
-  caption: "Type of Image Annotation - Freely inspired from "
+  caption: "Types of Image Annotation - Freely inspired from "
     + link(
       "https://docs.ultralytics.com/guides/steps-of-a-cv-project/#step-3-data-augmentation-and-splitting-your-dataset",
     )[Ultralytics],
@@ -117,16 +117,15 @@ vision pipeline.
 
 === Dataset Source and Labeling Tools
 
-Now know what knind of image we want we can start looking for pre-existing datasets. For that we can use tools like
-#link("https://datasetsearch.research.google.com/")[Dataset Search] or Kaggle. Even if pre-made online dataset are
-rougly goods it doen't always match our expectations. Too small, picture of drone in the dark (not suitable)... To solve
-those issue we made our own
-#link("https://huggingface.co/datasets/Hibou-Foundation/computer-vision")[dataset]
+Now know what kind of image we want we can start looking for pre-existing datasets. For that we can use tools like
+#link("https://datasetsearch.research.google.com/")[Dataset Search] or Kaggle. Even if pre-made online datasets are
+rougly good, it doesn't always match our expectations. Too small, picture of drone in the dark (not suitable)... To
+solve those issues we made our own #link("https://huggingface.co/datasets/Hibou-Foundation/computer-vision")[dataset]
 with images that has been checked. We have 64k images of drones and others.
 
 To label our images we used #link("https://ai.meta.com/research/sam3/")[SAM3] and
 #link("https://github.com/asd65241/yolo-labelling-tool")[YOLO Labelling Tool]
-(not maintained anymore, self hosted only), tools like #link("https://github.com/wkentaro/labelme")[labelme] or #link(
+(not maintained anymore, self-hosted only), tools like #link("https://github.com/wkentaro/labelme")[labelme] or #link(
   "https://github.com/cvat-ai/cvat",
 )[CVAT] are now recommended.
 
@@ -138,10 +137,10 @@ to a single class (e.g., “drone”) or extended to two classes and more (e.g.,
 #columns(2, gutter: 15pt)[
 
   The graph on the right shows that the model trained with a single label achieves higher accuracy (mAP50–95#footnote[A
-    metric that measures the model’s ability to correctly locate the drone in an image across different IoU thresholds
-    (0.50–0.95),]) compared to the model trained with two labels (“drone” and “other”). In addition, during real-time
-  video processing, the single-label model provides more stable predictions and does not switch between classes. This
-  stability simplifies object tracking and improves the consistency of tracking IDs.
+  metric that measures the model’s ability to correctly locate the drone in an image across different intersections over
+  unions (IoU) thresholds (0.50–0.95),]) compared to the model trained with two labels (“drone” and “other”). In
+  addition, during real-time video processing, the single-label model provides more stable predictions and does not
+  switch between classes. This stability simplifies object tracking and improves the consistency of tracking IDs.
   #colbreak()
 
   #lq.diagram(
@@ -168,8 +167,8 @@ After training the first models, it’s always beneficial to experiment with dif
 applying filters and other transformations. For instance, converting the image to grayscale reduces the input from three
 color channels to just one, potentially simplifying the model's task and improving efficiency. Additionally, applying
 edge detection filters like Sobel or Canny can enhance the model's ability to focus on object boundaries, which might be
-especially useful for detecting smaller or faster-moving objects. Graysacle is also interesting since it will premade
-the model for drone recognition in a dark environment with a camera that support night vision.
+especially useful for detecting smaller or faster-moving objects. Graysacle is also interesting since it will prepare
+the model for drone recognition in a dark environment with a camera that supports night vision.
 
 These preprocessing steps are not handled directly by YOLO, so they must be applied prior to training or inference to
 prepare the data in a way that best supports the detection task.
@@ -222,7 +221,7 @@ prepare the data in a way that best supports the detection task.
 
   The bar plot shows that applying image preprocessing filters prior to inference does not lead to significant
   performance differences overall. An exception is the Canny filter, which yields notably poorer results. However, this
-  degradation may be due to a bad threshold settings; improved performance could potentially be achieved with
+  degradation may be due to a bad threshold setting; improved performance could potentially be achieved with
   better-tuned or automatically selected thresholds. Additionally, no meaningful difference is observed between RGB and
   grayscale images. Given this, grayscale is preferred for the night vision use case.
 
@@ -256,7 +255,7 @@ YOLO offers five model sizes, each representing a different trade-off between sp
     align: left,
     table.header([Size], [Description], [Ideal Use Case]),
     [nano], [Smallest, fastest, lowest accuracy], [Resource-constrained devices, high FPS requirements],
-    [small], [Good balance for most use cases], [Laptops, edge devices with moderate compute],
+    [small], [Good balance for most use cases], [Laptops, edge devices with moderate compute power],
     [medium], [Better accuracy, moderate speed], [Desktop systems, accuracy-focused applications],
     [large], [High accuracy, lower speed], [High-end systems, accuracy-critical applications],
     [extra], [Maximum accuracy, slowest], [Server/workstation deployment, offline processing],
@@ -274,8 +273,8 @@ between different model sizes have been done.
 
 === System Overview
 
-Before we get diving into technical details and AI strategy let's have a warm at the global decision pipeline for
-computer vision.
+Before we dive into the technical details and AI strategy, let’s start with a warm-up on the global decision pipeline
+for computer vision.
 
 #image("/resources/img/computer_vision/process.png")
 
@@ -308,7 +307,7 @@ impossible to continuously track the drone while it was in motion.
 *IBVS*
 
 IBVS is almost working like PID in the way it doesn't need to the environment. Instead of given a new angle we give a
-new camera velocity which is define like that way:
+new camera velocity, which is defined that way:
 
 $
   "Velocities" =

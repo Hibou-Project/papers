@@ -22,7 +22,7 @@ assigned a priority level with the following meanings:
 
 #show: work.with(
   title: "Angle Estimation",
-  description: "To do so, we firmly believe that the training of an AI/ML model dedicated to this task will be the best solution. We did not find many datasets dedicated to this task dedicated to drones. Data collection can be done using GPS data and other elements present on the drone. Research on the smoothing and angle aberrations also needs further work, as the current algorithms are not perfect and can be improved.",
+  description: "To do so, we firmly believe that the training of an AI/ML model dedicated to this task will be the best solution. We did not find many datasets dedicated to this task. Data collection can be done using GPS data and other elements present on the drone. Research on the smoothing and angle aberrations also needs further work, as the current algorithms are not perfect and can be improved.",
   status: "p0",
 )
 
@@ -42,19 +42,19 @@ assigned a priority level with the following meanings:
 
 #show: work.with(
   title: "Improve IBVS",
-  description: "Improve camera motion control by introducing features such as zoom functionality and dynamic adjustment of control parameters (α and β). Incorporate position estimation techniques to achieve more robust and precise tracking. To facilitate development and testing, utilize th simulated environment on Unity.",
+  description: "Improve camera motion control by introducing features such as zoom functionality and dynamic adjustment of control parameters (α and β). Incorporate position estimation techniques to achieve more robust and precise tracking. To facilitate development and testing, utilize the simulated environment on Unity.",
   status: "p0",
 )
 
 #show: work.with(
   title: "Test on Raspberry",
-  description: "Test Yolo model performance on a Raspberry PI with an external compute unit.",
+  description: "Test Yolo model performance on a Raspberry Pi with an external compute unit.",
   status: "p2",
 )
 
 #show: work.with(
-  title: "Implement the OVINF protocol",
-  description: "Implement the ONVIF protocol to control the camera. It will improve the overall system scalability by using the same protocol, which is supported by thousands of PTZ cameras.",
+  title: "Use the OVINF protocol",
+  description: "Implement the ONVIF protocol to control the camera. It will improve the overall system scalability by using the same protocol, which is supported by most PTZ cameras.",
   status: "p2",
 )
 
@@ -69,7 +69,7 @@ assigned a priority level with the following meanings:
 
 #show: work.with(
   title: "Decision strategy",
-  description: "For now, the decision making is simple, we use the one audio source as target, and nothing more. What can be done in the future is that if we have let's say an point set (with particle filter or anything else), we can use the video to enhance the decision making and go to the nearest point first. The decision making system needs to see work done for the data fusion part and make it more reliable.",
+  description: "For now, the decision making is simple, we use the one audio source as target, and nothing more. What can be done in the future is that if we have, let's say a point set (with particle filter or anything else), we can use the video to enhance the decision making and go to the nearest point first. The decision making system needs to see work done for the data fusion part and make it more reliable.",
   status: "p0",
 )
 

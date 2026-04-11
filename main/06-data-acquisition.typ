@@ -30,7 +30,7 @@
 
 The camera that is currently in use for the video acquisition is HikVision's DS-2DY9250IAX-A, a PTZ camera. It can be
 controlled through various APIs, and broadcasts different video streams through RTSP, featuring different resolutions
-and frame rates. It is also possible to enabe a laser to iluminate the scene, and the video stream can be put in black
+and frame rates. It is also possible to enabe a laser to illuminate the scene, and the video stream can be put in black
 and white scale instead of RGB.
 
 #box()[
@@ -67,7 +67,7 @@ and white scale instead of RGB.
 #box()[
 
   The microphones are connected via XLR to the Yamaha Yamaha-TIO1608-D, which performs the analog-digital conversion,
-  and then broadcasts the audio stream over ethernet using AE67 or Dante protocols. It can also provide Phantom Power
+  and then broadcasts the audio stream over Ethernet using AES67 or Dante protocols. It can also provide Phantom Power
   on-demand, and has a total of 16 input channels.
 
   #align(center)[
@@ -90,10 +90,10 @@ designed to provide the data directly fit for these uses.
 
   === Audio pipelines
 
-  The audio acquisition pipeline serve two purposes in our project: the first is obviously to perform the detection and
+  The audio acquisition pipeline serves two purposes in our project: the first is obviously to perform the detection and
   angle estimation, but the second is to save the audio for later use, but in the same format as our AI would have
   received it, so that we can check the audios and the model later if required. Its purpose is solely for "debugging".
-  The obtained data is float 32, in low endian. We use the following pipeline for every device:
+  The obtained data is encoded in F32LE format. We use the following pipeline for every device:
 
   #align(center)[
     #image("../resources/svg/Audio_Gst_Pipeline.svg", width: 100%)
@@ -113,7 +113,7 @@ designed to provide the data directly fit for these uses.
 To receive and setup the audio system, we use different protocols, each with its own purpose: \
 *Dante Protocol:* \
 #link("https://en.wikipedia.org/wiki/Dante_(networking)")[Dante protocol] allows the delivery of uncompressed,
-multi-channel, low-latency digital audio over a standard Ethernet network using Layer 3 IP packets. The maximum sample
+multi-channel, low-latency digital audio over a standard Ethernet network using layer 3 IP packets. The maximum sample
 rate it can transport is 192 kHz. Today the protocol is maintained by Audinate Pty. Ltd.. The Dante protocol is probably
 a great protocol for professionals, but things are getting so much harder for custom usage since it's a proprietary one.
 Using this protocol is not an easy task, especially on Linux, which has no official support from any major audio
@@ -124,12 +124,12 @@ mature. In the project, we used #link(
 advanced library is #link("https://github.com/teodly/inferno")[inferno], but that is no used in the project. \
 
 *Yamaha Remote Control Protocol (RCP):* \
-This protocol is open standard, and is simple to use, it is text-based. Commands and queries are sent to the device
+This protocol is an open standard, and is simple to use, it is text-based. Commands and queries are sent to the device
 which replies to the message. It can be used for controlling the device, and discover its state and capabilities. We use
 it to set the stream protocol, setup Phantom Power, and audio gains. \
 
 *AES67 protocol:* \
-For the audio streaming, we use AE67. AES67 is an open standard for audio-over-IP and audio-over-Ethernet
+For the audio streaming, we use AES67. AES67 is an open standard for audio-over-IP and audio-over-Ethernet
 interoperability. It provides a common set of rules and guidelines for the transport of audio over IP networks, allowing
 different devices and systems to communicate with each other seamlessly. It can transport audio with a maximum sample
 rate of 96 kHz. As it is an open standard, a lot of devices support it out of the box. \

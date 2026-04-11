@@ -32,9 +32,9 @@ window of 0.5 seconds, which is the same as the window used for training the mod
 score, timestamp, audio data, and channel, are pushed to a strategy class. The strategy class is responsible for
 determining the angle of arrival (AoA) of the sound source. It may also apply smoothing techniques and filtering on the
 input data before outputting the final AoA estimation. The strategy class can be implemented in various ways. It is
-important to note that all the implemented strategies are explained below focus on providing at most one source, which
-can introduce noise and inaccuracy in the angle estimation when multiple sources are present. The strategies implemented
-are as follows:
+important to note that all the implemented strategies focus on providing at most one source, which can introduce noise
+and inaccuracy in the angle estimation when multiple sources are present. The strategies and methods implemented are the
+following:
 
 #box()[
 
@@ -74,8 +74,7 @@ are as follows:
   AoA. The audio signals from all microphones are transformed into the frequency domain via STFT. A windowed subset of
   frames around the central frame is passed to the NormMUSIC algorithm, which performs eigen decomposition of the
   spatial covariance matrix to separate the signal subspace from the noise subspace. The number of sources searched is
-  determined dynamically by the count of microphones reporting a positive drone inference. The estimated azimuths are
-  returned in degrees. \
+  determined dynamically by the count of microphones reporting a positive drone inference. \
 ]
 
 #box()[
@@ -273,7 +272,7 @@ such as 34° then 200° in 0.01 s, which is too much for a drone, even more in t
 were not flying rapidly. We can however see that there is a form of consistency in the direction estimation. In the
 scenario for the center, it stays close to 30°, for the left scenario it is not close to 0 at all, but stays within
 12-17°. The scenario that displays the worst outputs is the right scenario. The angle should be near 60°, but
-considering the the data of left scenario, one could think that the angle could be around 15° instead. Nonetheless, the
+considering the data of left scenario, one could think that the angle could be around 45° instead. Nonetheless, the
 angle estimation is near 35°.
 
 === Issues
@@ -281,7 +280,7 @@ angle estimation is near 35°.
 The whole point of Sound Event Localisation and Detection (SELD) is to be able to detect and localise a source in a wide
 variety of environments. However, most of the SELD techniques miss an important and practical aspect of the problem,
 which is the the presence of a particular source. Common SELD techniques do not discriminate the type of source, and
-that is a problem in our case. The system maybe setup in a lot of different environments, with many different types of
+that is a problem in our case. The system maybe set up in a lot of different environments, with many different types of
 sources that can be present concurrently, and will give us a lot of false positives due to the missing classification.
 It is possible to integrate a sound event detection (SED) model to perform the classification, but that is not a trivial
 task. Another possibility is to directly "integrate" the mathematical model of the source we want to detect into the
@@ -289,11 +288,10 @@ localisation process, but that is also not trivial, and it will most likely lead
 proposed previously are easy to implement, but are not the most robust for our use case. Considering this, we came to
 the conclusion that the best approach would be to train an AI/ML model to perform the localisation, as it can learn to
 discriminate the source we want to detect, and it can also learn to be robust to the different environments. This
-approach has beeen tried by other researchers, and it has been shown to be effective in many cases. The main challenge
-of this approach is to have enough data to train the model, and to have a good model architecture that can learn the
-localisation task. Currently, we do not have the corresponding data to train such a model, but it is something more than
-worth looking into in the future, as it can potentially give us a much better performance than the traditional
-approaches.
+approach has been tried by other researchers, and has showed to be effective in many cases. The main challenge of this
+approach is to have enough data to train the model and a good model architecture that can learn the localisation task.
+Currently, we do not have the corresponding data to train such a model, but it is something more than worth looking into
+in the future, as it can potentially give us a much better accuracy than the traditional approaches.
 
 #box()[
 
@@ -382,7 +380,7 @@ approaches.
 ]
 
 The distance between the target microphone has not been the same for all the recordings, but it does not explain the
-fact the values have this much scattered. During the recordings, the same configuration has been used, the only
+fact that the values have this much scattered. During the recordings, the same configuration has been used, the only
 difference is the microphones themselves. This requires that the hardware be checked upon continuing the project.
 Although we have this major discrepancy, there is still a an issue with the angle estimation when the source is on the
 edge parabolas, at least before checking the hardware.
