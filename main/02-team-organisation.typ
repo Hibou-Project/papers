@@ -17,7 +17,7 @@ Below is how we mainly split the job for each team member:
 
 - *Nicolas BADIN:* Mainly working on audio AI, pipelines and general.
 - *Adrien DERACHE:* Mainly working on the general code base and computer vision.
-- *Timothé DURAND: * Computer vision, documentation and tests.
+- *Timothé DURAND: * Documentation and tests.
 - *Pierre GOUBAUD:* Mainly working on audio AI and general.
 
 If we had to start over, we would probably opt for the same options, as far as they were very productive and efficient.
