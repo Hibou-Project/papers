@@ -74,8 +74,8 @@ We are able to train on multiple A10 GPUs.
 === Wandb
 
 For our project, we integrated Weights & Biases (Wandb) as our experiment tracking and model monitoring platform.
-Wandb’s intuitive interface and powerful features allow us to log, visualize, and compare experiments in real time,
-making it easier to track model performance, hyperparameters, and training metrics.
+Wandb’s intuitive interface and powerful features allow us to log, visualize, and compare experiments, making it easier
+to track model performance, hyperparameters, and training metrics.
 
 *Link:* #link("https://wandb.ai/cqsv20ajs")[Wandb]
 
@@ -226,14 +226,11 @@ more information about it, and saves the video for later inspections if needed.
 
 ==== Decision Making
 
-The decision module is the core of the software, as it is responsible for taking the decisions based on the information
-received from the audio and vision components. It also handles commands that the user requests through the client, so
-that it can override some decisions if needed, or perform some actions on demand. For instance, the user can ask the
-system to record the video even if the audio component did not detect any drone, or to move the camera to a specific
-angle, etc.
+The decision module is responsible for taking the decisions based on the information received from the audio and vision
+components. It also handles commands that the user requests through the client, so that it can override some decisions
+if needed, or perform some actions on demand.
 
 ==== Interface
 
 The interface (client) component is a web server that provides a user interface to interact with the system. It allows
-the user to see the status of the system, get real-time feedback on the detections and angles, and send commands to the
-decision module.
+the user to see the status of the system, get real-time feedback on the detections and angles.

@@ -4,8 +4,7 @@
 
 = Team Organisation
 
-We use modern practices like Agile methodologies and hold daily meetings to break down tasks, which are then tracked as
-GitHub issues.
+We use modern practices like Agile methodologies and hold daily meetings to break down tasks.
 
 We have started to split the workload in issues that have been assigned to the team members depending on what they want
 to do and like. To avoid a bottleneck, we were cautious about working on something different without a prior work

@@ -362,8 +362,7 @@ recorder (NVR) or video management system (VMS) from another vendor without requ
 software.
 
 Although the current camera supports the ONVIF protocol, it has not been developed to take full advantage of it.
-Integrating ONVIF more thoroughly would simplify camera management, improve compatibility, and enhance overall system
-scalability.
+Integrating ONVIF would simplify camera management, improve compatibility, and enhance overall system scalability.
 
 == Summary
 
