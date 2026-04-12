@@ -1,4 +1,5 @@
 #import "@preview/lilaq:0.6.0" as lq
+#import "components/matrix.typ": matrix_conf
 #pagebreak()
 
 
@@ -112,7 +113,7 @@ Here are the other sources of data that we used:
   [Deep Acoustic Learning on Unmanned Aerial Vehicles for Real-Time Human and Drone Detection, Scenario 1 and 2],
   [Drone],
   [Drone audios clips. Scenario 1 is for human/non-human classification, and scenario 2 is for drone type
-  classification.],
+    classification.],
 
   [AIRA UAS], [Drone, Non-drone], [Urban and operational settings sounds for drone detection.],
   [DroneDetectionThesis/Drone-detection-dataset],
@@ -124,9 +125,7 @@ Here are the other sources of data that we used:
   [Includes various drone flights and backgrounds sounds, each class well-balanced.],
 
   [agkphysics/AudioSet], [Non-drone], [Various environmental sounds, such as voice, music, and noises.],
-  [FluidInference/musan],
-  [Non-drone],
-  [Large dataset of music, speech, noise recordings, and other types of audio.],
+  [FluidInference/musan], [Non-drone], [Large dataset of music, speech, noise recordings, and other types of audio.],
 )
 
 All the datatsets that we have gathered are sampled at 16 kHz or more, which is a good thing. This does not represent a
@@ -149,7 +148,8 @@ have with our microphones.
   ]
 ]
 
-The last created dataset, tingli, contains 239,435 elements, roughly 88.8 GB of data. After the creation of the dataset, a new one is created where the audios are splitted to 0.5 s clips, labels are balanced or not and augmented.
+The last created dataset, tingli, contains 239,435 elements, roughly 88.8 GB of data. After the creation of the dataset,
+a new one is created where the audios are splitted to 0.5 s clips, labels are balanced or not and augmented.
 
 As we said, we transform the raw audios into spectograms, mel spectograms or MFCCs, which are more suitable for the
 training of the model. This is a common practice in audio processing, as it allows us to capture the spectral and
@@ -224,11 +224,19 @@ effectively detect drones in the conditions it will be deployed in.
   because we observed high accuracy on the test split. We are aware of the fact that, in a way, it means fitting the
   model to the data that we have recorded, but we also consider that compared to the data the model has seen before, it
   will not hurt the generalization capabilities of the model, and it will be a good way to evaluate the performance of
-  the model on real-world data. Here some confusion matrices of the model performance on multiple real-data test datasets:
+  the model on real-world data. Here some confusion matrices of the model performance on multiple real-data test
+  datasets:
 
-  #align(center)[
-    #image("../resources/img/matrics.png", width: 100%)
-  ]
+  #grid(
+    align: center,
+    columns: (1fr, 1fr),
+    gutter: 20pt,
+    matrix_conf(title: "Parabole 2", values: (0.19, 0.12, 0, 0.69)),
+    matrix_conf(title: "Parabole 3", values: (0.19, 0, 0.39, 0.43)),
+
+    matrix_conf(title: "Parabole 5", values: (0.92, 0, 0.08, 0)),
+    matrix_conf(title: "Parabole 6", values: (0.66, 0, 0.20, 0.13)),
+  )
 ]
 
 We also performed outdoor tests (on the school grounds) with the overall system to see how it performs in real
