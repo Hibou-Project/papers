@@ -104,13 +104,12 @@ the papers we based some of our work on, and share them with others if needed.
   #image("../resources/svg/HW_Chain_Schema.svg", width: 100%)
 ]
 
-Our current architecture works as follows: The Yamaha Tio1608-D audio receiver gives power to the parabolic microphones
-through the Phantom Power (+48V). The signal is amplified and then converted to digital by the internal Analog to
-Digital Converter (ADC).
+Our current architecture works as follows: The Yamaha Tio1608-D audio receives the analog signal of the microphones. The
+signal is amplified and then converted to digital by the internal Analog to Digital Converter (ADC).
 
-The digital data is then sent to the decision server by using the open AES67 protocol. The audio enters into a process
-that tells if a drone has been detected, as explained earlier above. Once an angle has been estimated by the software
-part, the decision server sends an HTTPS/POST request to the PTZ camera by using traditional network wires.
+The digital data is then sent to the audio module. The audio enters into a process that tells if a drone has been
+detected, as explained earlier above. Once an angle has been estimated by the software part, the decision server sends
+a request to the PTZ camera over the network.
 
 #pagebreak()
 
