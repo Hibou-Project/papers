@@ -38,6 +38,13 @@ assigned a priority level with the following meanings:
   status: "p1",
 )
 
+#show: work.with(
+  title: "Deeper Dante integration",
+  description: "Add more Dante features by contributing to the used lib: https://github.com/chris-ritsen/network-audio-controller. Add ability to restart Dante server, configure inputs as Dante with the right parameters. For now it has been configured through Dante controller by using Windows",
+  status: "p2",
+)
+
+
 == Computer Vision
 
 #show: work.with(
@@ -53,8 +60,8 @@ assigned a priority level with the following meanings:
 )
 
 #show: work.with(
-  title: "Use the OVINF protocol",
-  description: "Implement the ONVIF protocol to control the camera. It will improve the overall system scalability by using the same protocol, which is supported by most PTZ cameras.",
+  title: "Use the OVINF protocol and websocket",
+  description: "Implement the ONVIF protocol to control the camera. It will improve the overall system scalability by using the same protocol, which is supported by most PTZ cameras. Websocket would be used to get the camera postion in real time. For now we fetch this formation by using HTTP/POST request which is not ideal.",
   status: "p2",
 )
 
