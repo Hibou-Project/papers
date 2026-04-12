@@ -224,19 +224,20 @@ effectively detect drones in the conditions it will be deployed in.
   because we observed high accuracy on the test split. We are aware of the fact that, in a way, it means fitting the
   model to the data that we have recorded, but we also consider that compared to the data the model has seen before, it
   will not hurt the generalization capabilities of the model, and it will be a good way to evaluate the performance of
-  the model on real-world data. Here some confusion matrices of the model performance on multiple real-data test
-  datasets:
+  the model on real-world data.
+  // Here some confusion matrices of the model performance on multiple real-data test
+  // datasets:
 
-  #grid(
-    align: center,
-    columns: (1fr, 1fr),
-    gutter: 20pt,
-    matrix_conf(title: "Parabole 2", values: (0.19, 0.12, 0, 0.69)),
-    matrix_conf(title: "Parabole 3", values: (0.19, 0, 0.39, 0.43)),
+  // #grid(
+  //   align: center,
+  //   columns: (1fr, 1fr),
+  //   gutter: 20pt,
+  //   matrix_conf(title: "Audios from parabole, split 2", values: (0.19, 0.12, 0, 0.69)),
+  //   matrix_conf(title: "Audios from parabole 3", values: (0.19, 0, 0.39, 0.43)),
 
-    matrix_conf(title: "Parabole 5", values: (0.92, 0, 0.08, 0)),
-    matrix_conf(title: "Parabole 6", values: (0.66, 0, 0.20, 0.13)),
-  )
+  //   matrix_conf(title: "Audios from parabole 5", values: (0.92, 0, 0.08, 0)),
+  //   matrix_conf(title: "Audios from parabole 6", values: (0.66, 0, 0.20, 0.13)),
+  // )
 ]
 
 We also performed outdoor tests (on the school grounds) with the overall system to see how it performs in real
