@@ -25,13 +25,13 @@ Here are listed the repos:
 - *AI*: AI work and draft, notebooks for training, etc.
 - *simulations*: Unity project to simulate PTZ camera motions.
 - *documentation*: Repository for the documentation. Available at #link(
-    "https://pst4hibou.github.io/documentation/",
-  )[https://pst4hibou.github.io/documentation/]
+    "https://hibou-project.github.io/documentation/",
+  )[Hibou Documentation]
 - *.github*: GitHub repository configuration.
 - *guignol*: Used for moving drone in the PST room.
 - *papers*: Where this document is tracked.
 
-*Link:* #link("https://github.com/PST4Hibou")[Hibou-Project]
+*Link:* #link("https://github.com/Hibou-Project")[Hibou-Project]
 
 === Vaultwarden
 
@@ -48,8 +48,8 @@ various services (i.e.: HikVision, Dante...).
 
 For our project, we selected Hugging Face as our platform for storing and managing our custom machine learning models
 and datasets. Hugging Face’s robust infrastructure and user-friendly interface provide a seamless experience for
-hosting, versioning, and deploying models at scale. For the firsts month we uploaded more than 1 TB of data without
-any issue.
+hosting, versioning, and deploying models at scale. For the firsts month we uploaded more than 1 TB of data without any
+issue.
 
 Hugging Face has proven to be very reliable, while being free and offering a large storage for datasets and models
 hosting. Thanks to its usage, we were able to easily share datasets, and reuse them on different platforms (locally,
@@ -108,8 +108,8 @@ Our current architecture works as follows: The Yamaha Tio1608-D audio receives t
 signal is amplified and then converted to digital by the internal Analog to Digital Converter (ADC).
 
 The digital data is then sent to the audio module. The audio enters into a process that tells if a drone has been
-detected, as explained earlier above. Once an angle has been estimated by the software part, the decision server sends
-a request to the PTZ camera over the network.
+detected, as explained earlier above. Once an angle has been estimated by the software part, the decision server sends a
+request to the PTZ camera over the network.
 
 #pagebreak()
 
