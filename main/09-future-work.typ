@@ -68,7 +68,6 @@ assigned a priority level with the following meanings:
   status: "p2",
 )
 
-
 #show: work.with(
   title: "Thermal Imaging Integration",
   description: "Integrate a thermal camera into the system to extend sensing capabilities, enabling operation in low-visibility conditions and enhancing detection robustness.",
@@ -94,11 +93,16 @@ assigned a priority level with the following meanings:
 == Hardware
 
 #show: work.with(
+  title: "Microphones state",
+  description: "After tests on real-world audio some disparities have been found between the microphones, which can be due to a hardware issue. To solve this problem, the microphones need to be tested and see if they need to be replaced.",
+  status: "p0",
+)
+
+#show: work.with(
   title: "Parabolic Micro",
   description: "Considering that the parabolas generate reverberations, it makes the audio detection harder and less accurate. Even if we decide to use an AI/ML model to enhance the angle estimation, the reverberations will still be present and will make the training of the model harder. To avoid this problem, research for using a different type of reflector must be done. A solution could be to even simply use a hard material instead of the current plastic one.",
   status: "p2",
 )
-
 
 #show: work.with(
   title: "Integrate on Jetson Orin Nano or Raspberry Pi",
