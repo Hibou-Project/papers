@@ -9,14 +9,17 @@ discoveries or purely due to choices made from us. These span accross the whole 
 to enhance it. To make things easier, the to-do list has been split into different sections, and each task has been
 assigned a priority level with the following meanings:
 
-- #text(fill: red, weight: "bold")[P0]: Priority 0 – This is the highest priority and must be addressed first. These
-  tasks are critical to the project's success and may impact core functionality or scalability.
-- #text(fill: orange, weight: "bold")[P1]: Priority 1 – This is a high priority. While not as urgent as Priority 0
-  tasks, they are still very important to ensure reliability.
-- #text(fill: yellow, weight: "bold")[P2]: Priority 2 – These tasks are medium priority and should be addressed after
-  the higher priority items are completed.
-- #text(fill: purple, weight: "bold")[Optional]: Optional – These are non-critical tasks that can be done later. They
-  are nice-to-have features or improvements that will add value, but they do not need to be completed immediately.
+#let color = rgb("#C7A624")
+
+- #text(fill: color.lighten(0%), weight: "bold")[P0]: Priority 0 – This is the highest priority and must be addressed
+  first. These tasks are critical to the project's success and may impact core functionality or scalability.
+- #text(fill: color.lighten(40%), weight: "bold")[P1]: Priority 1 – This is a high priority. While not as urgent as
+  Priority 0 tasks, they are still very important to ensure reliability.
+- #text(fill: color.lighten(60%), weight: "bold")[P2]: Priority 2 – These tasks are medium priority and should be
+  addressed after the higher priority items are completed.
+- #text(fill: color.lighten(60%), weight: "bold")[Optional]: Optional – These are non-critical tasks that can be done
+  later. They are nice-to-have features or improvements that will add value, but they do not need to be completed
+  immediately.
 
 == Audio
 

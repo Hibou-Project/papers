@@ -10,15 +10,16 @@
     message: "status must be either 'wip' or 'done' or 'improving'",
   )
 
-  let color = if status == "p0" {
-    red
+  let lighten = if status == "p0" {
+    0%
   } else if status == "p1" {
-    orange
+    40%
   } else if status == "p2" {
-    yellow
+    80%
   } else if status == "optional" {
-    purple
+    90%
   }
+  let color = rgb("#C7A624")
 
   let status_text = if status == "p0" {
     text(size: 10pt)[*P0*]
@@ -37,7 +38,7 @@
           #title
           #h(0.7em)
           #box(
-            fill: color.lighten(60%),
+            fill: color.lighten(lighten),
             stroke: none,
             radius: 5pt,
             outset: (x: 8pt, y: 5pt),

@@ -299,10 +299,15 @@ in the future, as it can potentially give us a much better accuracy than the tra
   performed. The discrepancies in angle estimation can be due to a hardware issue, or the exploitation of the data does
   not work properly with the algorithms used. Here are the measurements:
 
+  #let primary = rgb("#C7A624")
+  #let secondary = rgb("#E6CF75")
+  #let tertiary = rgb("#635312")
 
   #let x = (0.008, 0.0085, 0.009, 0.012, 0.015, 0.021, 0.0225, 0.031, 0.08)
   #let y = (0.008, 0.0085, 0.009, 0.012, 0.015, 0.021, 0.0225, 0.031, 0.08)
-  #let colors = (blue, orange, blue, green, green, orange, orange, green, blue)
+  #let colors = (primary, secondary, primary, tertiary, tertiary, secondary, secondary, tertiary, primary)
+
+  // fill: (rgb("#C7A624"), rgb("#E6CF75"), rgb("#635312")),
 
   #columns(2, gutter: 20pt)[
 
@@ -331,7 +336,7 @@ in the future, as it can potentially give us a much better accuracy than the tra
         ),
         ylim: (0.01, 0.04),
         lq.bar(
-          fill: (blue, orange, green),
+          fill: (primary, secondary, tertiary),
           range(3),
           (0.032, 0.016, 0.018),
         ),
@@ -351,7 +356,7 @@ in the future, as it can potentially give us a much better accuracy than the tra
         ),
         ylim: (0.01, 0.04),
         lq.bar(
-          fill: (blue, orange, green),
+          fill: (primary, secondary, tertiary),
           range(3),
           (0.032, 0.016, 0.018),
         ),
@@ -370,7 +375,7 @@ in the future, as it can potentially give us a much better accuracy than the tra
         ),
         ylim: (0, 0.7),
         lq.bar(
-          fill: (blue, orange, green),
+          fill: (primary, secondary, tertiary),
           range(3),
           (0.62, 0.1, 0.45),
         ),

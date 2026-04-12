@@ -156,6 +156,7 @@ to a single class (e.g., “drone”) or extended to two classes and more (e.g.,
     lq.bar(
       range(2),
       (0.8, 0.75),
+      fill: (rgb("#E6CF75")),
     ),
   )
 
@@ -239,6 +240,7 @@ prepare the data in a way that best supports the detection task.
     lq.bar(
       range(4),
       (0.82, 0.80, 0.8, 0.67),
+      fill: (rgb("#E6CF75")),
     ),
   )
 ]
