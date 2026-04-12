@@ -55,13 +55,10 @@ and white scale instead of RGB.
   [MIC Frequency Range], [100 Hz - 20 kHz],
 )
 
-#box()[
+The response of the microphones is the following, as per the datasheet:
 
-  The response of the microphones is the following, as per the datasheet:
-
-  #align(center)[
-    #image("../resources/img/AOM-5024L-HD-R_Output_Response.png", width: 70%)
-  ]
+#align(center)[
+  #image("../resources/img/AOM-5024L-HD-R_Output_Response.png", width: 70%)
 ]
 
 #box()[
