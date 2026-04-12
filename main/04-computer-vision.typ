@@ -117,8 +117,8 @@ vision pipeline.
 
 === Dataset Source and Labeling Tools
 
-Now know what kind of image we want we can start looking for pre-existing datasets. For that we can use tools like
-#link("https://datasetsearch.research.google.com/")[Dataset Search] or Kaggle. Even if pre-made online datasets are
+Now, we know what kind of image so we want we can start looking for pre-existing datasets. For that we can use tools
+like #link("https://datasetsearch.research.google.com/")[Dataset Search] or Kaggle. Even if pre-made online datasets are
 rougly good, it doesn't always match our expectations. Too small, picture of drone in the dark (not suitable)... To
 solve those issues we made our own #link("https://huggingface.co/datasets/Hibou-Foundation/computer-vision")[dataset]
 with images that has been checked. We have 64k images of drones and others.
@@ -137,8 +137,8 @@ to a single class (e.g., “drone”) or extended to two classes and more (e.g.,
 #columns(2, gutter: 15pt)[
 
   The graph on the right shows that the model trained with a single label achieves higher accuracy (mAP50–95#footnote[A
-  metric that measures the model’s ability to correctly locate the drone in an image across different intersections over
-  unions (IoU) thresholds (0.50–0.95),]) compared to the model trained with two labels (“drone” and “other”). In
+    metric that measures the model’s ability to correctly locate the drone in an image across different intersections
+    over unions (IoU) thresholds (0.50–0.95),]) compared to the model trained with two labels (“drone” and “other”). In
   addition, during real-time video processing, the single-label model provides more stable predictions and does not
   switch between classes. This stability simplifies object tracking and improves the consistency of tracking IDs.
   #colbreak()
@@ -287,9 +287,9 @@ drive the camera motion.
 
 === Vision Control
 
-The goal of vision-based control is to keep the drone centered in the camera’s image. To achieve this, an error must be
-computed, which represents how far the drone is from the center of the image. In addition, zoom control must be managed
-to improve tracking performance, especially when the drone is far away.
+The goal of vision-based control is to keep the drone centered in the image. To achieve this, an error must be computed,
+which represents how far the drone is from the center of the image. In addition, zoom control must be managed to improve
+tracking performance, especially when the drone is far away.
 
 Based on this information, motion and zoom commands are sent to the camera to maintain continuous tracking. So far, we
 have tested two control approaches: the widely used PID controller and Image-Based Visual Servoing (IBVS).
@@ -327,9 +327,9 @@ $
   )
 $
 
-with $Beta_i$ the output box given by the vision AI model. $alpha$ and $beta$ are only coefficients. In order to get
-something smoother we apply a low pass filter. By using IBVS instead of direct PID we significantly improved our
-tracking system. It's not perfect since the zoom and position estimation has not been implemented yet.
+with $Beta_i$ the output box given by the vision AI model (relative position). $alpha$ and $beta$ are only coefficients.
+In order to get something smoother we apply a low pass filter. By using IBVS instead of direct PID we significantly
+improved our tracking system. It's not perfect since the zoom and position estimation has not been implemented yet.
 
 
 === Simulation with Unity
