@@ -61,7 +61,6 @@
     #counter(heading).update(0)
     #set heading(numbering: "A")
     = #i18n("annex-title") <sec:appendix>
-    //#include "/tail/a-annex.typ"
   ]
 }
 

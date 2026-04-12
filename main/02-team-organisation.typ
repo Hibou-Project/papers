@@ -16,7 +16,7 @@ The main difficulty was to split the job to do for everyone in the team to maxim
 Below is how we mainly split the job for each team member:
 
 - *Nicolas BADIN:* Mainly working on audio AI, pipelines and general.
-- *Adrien DERACHE:* Mainly working on the general code base and computer vision.
+- *Adrien DERACHE:* Mainly working on the general code base and computer vision (team leader).
 - *Timothé DURAND: * Documentation and tests.
 - *Pierre GOUBAUD:* Mainly working on audio AI and general.
 
