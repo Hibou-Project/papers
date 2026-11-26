@@ -28,3 +28,4 @@ To build the document, you can choose between different options:
 - [Other options](https://myriad-dreamin.github.io/tinymist/)
 
 If you are using VS Code Typst, press CTRL + SHIFT + P and run `Typst Preview`.
+
