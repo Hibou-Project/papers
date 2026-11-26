@@ -8,8 +8,7 @@ Technical view of the Hibou Project.
 
 | Version | Year | Description        | Link                                                                                          |
 |---------|------|--------------------|-----------------------------------------------------------------------------------------------|
-| v1.0.0  | 2026 | Final              | [Download](https://github.com/Hibou-Project/papers/actions/runs/24309057996/artifacts/6393313287)                                                                                  |
-| v0.1.0  | 2025 | Draft/Intermediate | [Download](https://github.com/Hibou-Project/papers/actions/runs/22361436002/artifacts/5639199171) |
+| v1.0.0  | 2026 | Final              | [Download](https://github.com/Hibou-Project/papers/actions/runs/45904442314/artifacts/15157431686)                                                 |
 
 #### Versioning Guidelines
 
